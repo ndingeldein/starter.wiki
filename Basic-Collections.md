@@ -20,7 +20,7 @@ Here you can find links to the individual wiki pages for each Basic Collection a
 ## Home Page Content
 Usually the home page has a [type](Page-Type) of [section](Page-Type#section) so this collection is already created to make it easier to start adding content to the home page.
 
-You can learn more about creating other pages with [sections](Sections)by creating pages of type [section](Page-Type#section) on the [Page Type](Page-Type) page.
+You can learn more about creating other pages with [sections](Sections) by creating pages of type [section](Page-Type#section) on the [Page Type](Page-Type) page.
 
 # Creating Basic Collections
 This section will provide the instructions for creating the basic collections. To view the individual wiki pages for a more detailed information please see the [Basic Collections Wiki Pages](#basic-collections-wiki-pages) section.
