@@ -6,9 +6,9 @@
 - [Website Settings](Website-Settings)
 - [Assets](Assets)
 
-[Change-Wesbite](Change-Website)
+[Change Wesbite](Change-Website)
 
-[Page-Type](Page-Type)
+[Page Type](Page-Type)
 
 [CSS & Fonts](CSS-&-Fonts)
 
