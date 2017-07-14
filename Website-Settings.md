@@ -1,4 +1,4 @@
-> **Note:** _This page refers to the Settings collection. For editing the website view please visit the [Website](Website) page._
+> **Note:** _This page refers to the Settings collection. For editing the website view please visit the [Change Website](Change-Website) page._
 
 Generic items collection that is used for configuration and other miscellaneous settings.
 

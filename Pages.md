@@ -127,9 +127,9 @@ Sets the [target](https://www.w3schools.com/tags/att_a_target.asp) for navigatio
 
 ## Meta Title
 - Sets the Meta Title that is read in by search engines.
-- If blank will default to **[Default Meta Title Field](Website#default-meta-title)** defined in the [Website](Website) edit view.
+- If blank will default to **[Default Meta Title Field](Change-Website#default-meta-title)** defined in the [Change Website](Change-Website) edit view.
 
-**Note:** _Meta Title is independent of **[Title Field](#title)** field. If you want them to be the same then you must enter text into both fields. Also keep in mind that whatever you put in this field will overrite the **[Default Meta Title Field](Website#default-meta-title)**_
+**Note:** _Meta Title is independent of **[Title Field](#title)** field. If you want them to be the same then you must enter text into both fields. Also keep in mind that whatever you put in this field will overrite the **[Default Meta Title Field](Change-Website#default-meta-title)**_
 
 ## Meta Description
 - Sets the Meta Description that is read in by search engines.

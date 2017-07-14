@@ -1,24 +1,48 @@
 The Basic Collections are the default collections that the website code is looking for to create the website layout and populate the pages with content.
 
+# Basic Collections Wiki Pages
+Here you can find links to the individual wiki pages for each Basic Collection along with a brief description.
+
+- [Settings](Website-Settings)
+- [Pages](Pages) - Holds the items
+    - [Nav](Pages#nav) - Main Navigation
+    - [Secondary Nav](Pages#secondary-nav) - secondary navigation
+    - [Extra Pages](Page#extra-pages) - contains pages that should not appear in the navigation
+- [Assets](Assets) - images such as the logo, watermark, etc
+- [CSS](CSS&Fonts#css) - contains the custom, ezedit, and wufoo css
+- [Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
+- [Locations](Locations) - local business information
+- [Call To Action](Call-To-Action) - main call to action content
+- [Social Nav](Social-Nav) - Facebook, Twitter, etc
+- [Banner Images](Banner-Images) - images that appear at top of pages
+- [Home Page Content](#home-page-content) - home page section content and parent collection.
+
+## Home Page Content
+Usually the home page has a [type](Page-Type) of [section](Page-Type#section) so this collection is already created to make it easier to start adding content to the home page.
+
+You can learn more about creating other pages with [sections](Sections)by creating pages of type [section](Page-Type#section) on the [Page Type](Page-Type) page.
+
 # Creating Basic Collections
-This section will provide the instructions for creating the basic collections.  For each collection there is a type, default, and accessibility listed along with extra instructions to be followed when creating the collection.  Some basic collection items also contain a wiki link to a more detailed explanation of how to add and edit items in that specific collection or links to relevant wiki pages.
+This section will provide the instructions for creating the basic collections. To view the individual wiki pages for a more detailed information please see the [Basic Collections Wiki Pages](#basic-collections-wiki-pages) section.
+
+For each collection there is a type, default, and accessibility listed along with extra instructions to be followed when creating the collection.
 
 > **Note:** _The names for these collections do matter._
 
 - [Settings](#settings)
-- [Pages](#pages) - Holds the items
-    - [Nav](#nav) - Main Navigation
-    - [Secondary Nav](#secondary-nav) - secondary navigation
-    - [Extra Pages](#extra-pages) - contains pages that should not appear in the navigation
-- [Assets](#assets) - images such as the logo, watermark, etc
-- [CSS](#css) - contains the custom, ezedit, and wufoo css
-- [Uploads](#uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
-- [Locations](#locations) - local business information
-- [Call To Action](#call-to-action) - main call to action content
-- [Social Nav](#social-nav) - Facebook, Twitter, etc
-- [Banner Images](#banner-images) - images that appear at top of pages
+- [Pages](#pages)
+    - [Nav](#nav)
+    - [Secondary Nav](#secondary-nav)
+    - [Extra Pages](#extra-pages)
+- [Assets](#assets)
+- [CSS](#css)
+- [Uploads](#uploads)
+- [Locations](#locations)
+- [Call To Action](#call-to-action)
+- [Social Nav](#social-nav)
+- [Banner Images](#banner-images)
 - [Client Image Uploads](#client-image-uploads)
-- [Home Page Content](#home-page-content) - home page section content and parent collection
+- [Home Page Content](#home-page-content)
 
 ## Settings
 - **Type:** Generic
@@ -35,7 +59,7 @@ This section will provide the instructions for creating the basic collections.  
 - **Accessibilty:** Basic
 
 ### Additional Instructions
-- After creating the other pages collections nest them under this collection.
+- After creating the other pages collections nest them under this collection in the [Change Website](Change-Website) view..
 
 ## Nav
 - **Type:** HTML Pages
@@ -55,7 +79,7 @@ This section will provide the instructions for creating the basic collections.  
 
 ![Hero](https://flux.modiphy.com/api/196?img=hero)
 
-Click on the options (Gear Icon) for the `Content` field and then click save.
+Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) on the [content field](Pages#content) and then click save.
 
 ![Hero](https://flux.modiphy.com/api/196?img=section-content)
 
@@ -98,7 +122,7 @@ You can visit the [Assets](Assets) page to find a detailed list of all the asset
 You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to the Rich Text Editor and how to add your own custom styles.
 
 ### Additional Instructions
-- Add ezedit css url from the website edit view using the website id number
+- Add ezedit css url from the [Change Website](Change-Website) view. using the website id number
 
 `https://flux.modiphy.com/api/184?css=ezedit`
 
@@ -110,7 +134,7 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 - **Accessibilty:** Basic
 
 ### Additional Instructions
-- Set as uploads collection from the website edit view using the radio button in the `Upload` column 
+- Set as uploads collection from the [Change Website](Change-Website) view. using the radio button in the `Upload` column 
 
 ![Hero](https://flux.modiphy.com/api/196?img=uploads)
 
@@ -145,8 +169,7 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 - **Accessibilty:** Basic
 
 ### Additional Instructions
-- Click on the options (Gear Icon) for the `Content` field
-- And then click save.
+- Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) on the [content field](Pages#content) and then click save.
 
 ![Hero](https://flux.modiphy.com/api/196?img=section-content)
 
