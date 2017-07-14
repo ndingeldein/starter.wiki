@@ -4,7 +4,7 @@ Here is where we maintain the current set up and structure for the websites in t
 # A few things that this guide will cover...
 - A review of [Flux CMS Basics](Flux-CMS-Basics).
 - Defining the required [Basic Collections](Basic-Collections) that serve as the basis for a website.
-- Editing the website with the [Change-Website](Change-Website) view.
+- Editing the website with the [Change Website](Change-Website) view.
 - Creating pages, sections, and other website content.
 - Adding, uploading, and creating CSS that will be applied to both the Rich Text Editor and the actual website.
 
