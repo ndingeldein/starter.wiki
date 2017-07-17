@@ -9,7 +9,7 @@ Here you can find links to the individual wiki pages for each Basic Collection a
     - [Secondary Nav](Pages#secondary-nav) - secondary navigation
     - [Extra Pages](Page#extra-pages) - contains pages that should not appear in the navigation
 - [Assets](Assets) - images such as the logo, watermark, etc
-- [CSS](CSS&Fonts#css) - contains the custom, ezedit, and wufoo css
+- [CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
 - [Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
 - [Locations](Locations) - local business information
 - [Call To Action](Call-To-Action) - main call to action content
@@ -38,7 +38,7 @@ For each collection there is a type, default, and accessibility listed along wit
 - [CSS](#css)
 - [Uploads](#uploads)
 - [Locations](#locations)
-- [Call To Action](#call-to-action)
+- [Call To Action](#Call-To-Action)
 - [Social Nav](#social-nav)
 - [Banner Images](#banner-images)
 - [Client Image Uploads](#client-image-uploads)
@@ -138,7 +138,7 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 - **Accessibilty:** Basic
 
 ### Additional Instructions
-- Set as uploads collection from the [Change Website](Change-Website) view. using the radio button in the `Upload` column 
+- Set as uploads collection from the [Change Website](Change-Website) view using the radio button in the `Upload` column 
 
 ![Hero](https://flux.modiphy.com/api/196?img=uploads)
 

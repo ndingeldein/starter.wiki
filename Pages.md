@@ -22,7 +22,7 @@
     - [Icon](#icon)
     - [Banner Size](#banner-size)
     - [Hide Banner](#hide-banner)
-    - [Hide Call to Action](#hide-call-to-action)
+    - [Hide Call to Action](#hide-Call-To-Action)
     - [Hide Footer](#hide-footer)
     - [Always Show Scroll Nav](#always-show-scroll-nav)
 
@@ -57,7 +57,7 @@ The Page Layout is fairly consistent from site to site and will have these parts
 
 - Responsive [Header](Header) at the top that will either show a [Mobile Nav](Mobile) for smaller screens and touch devices and the [Main Nav](Main-Nav) on larger screens. The breakpoint for showing the Main Nav is 1192px.
 - Page Content will appear below or behind header and will vary depending on the [page type](Page-Type). View the [page type](Page-Type) for a more in depth look at the parts of a [default page](Page-Type#default) type layout.
-- Main [Call To Action](Call-To-Action) which can be hidden using the [Hide Call to Action](#hide-call-to-action) field.
+- Main [Call To Action](Call-To-Action) which can be hidden using the [Hide Call to Action](#hide-Call-To-Action) field.
 - [Footer](Footer) which normally contains [Location](Locations) information, [Social Nav](Social-Nav), and the [Copyright](Copyright) 
 
 # Adding Subnav

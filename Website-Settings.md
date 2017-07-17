@@ -25,7 +25,7 @@ If Checked will specify that the Mobile Logo from the [Assets](Assets) collectio
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=check-show-scroll-logo)
 
 ## Unchecked
-![Check Starter Site](http://flux.modiphy.com/api/196?img=show-call-to-action)
+![Check Starter Site](http://flux.modiphy.com/api/196?img=show-Call-To-Action)
 ## Checked
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=show-scroll-logo)
 

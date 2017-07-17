@@ -10,6 +10,10 @@ A review of creating collections and loading defaults.
         * [Collection](#collection)
         * [Item](#item)
 - [Creating Collections](#creating-collections)
+    + [Name](#name)
+    + [Accessibility](#accessibility)
+    + [Type](#type)
+    + [Defaults](#defaults)
 
 # Views
 Websites in the Flux are are managed in two different parts, the [Admin](#admin) views and the [CMS](#cms) views. 
@@ -29,12 +33,12 @@ The main website admin view. Currently this view does not have much functionalit
 
 This view is separated into the [General Information](#general-information-section) and [Collections](#collections-section) sections.
 
-**Note** _This is the preferred view to [create collections](#create-collections) from_
+> **Note** _This is the preferred view to [create collections](#create-collections) from_
 
 ![Main Website View](https://flux.modiphy.com/api/196?img=website)
 
 #### General Information Section
-- You can click on the ![CMS Icon](http://flux.modiphy.com/resources/layout/default/images/icons/cms.png) icon to get to the CMS[#cms]
+- You can click on the ![CMS Icon](http://flux.modiphy.com/resources/layout/default/images/icons/cms.png) icon to get to the [CMS](#cms)
 - You can click on the ![Edit Icon](http://flux.modiphy.com/resources/layout/default/images/icons/edit.png) icon to edit the website in the [Change Website](Change-Website) view.
 
 
@@ -69,7 +73,7 @@ Select the collection you want to add or manage items using the collection dropd
 
 ![Collection Dropdown](https://flux.modiphy.com/api/196?img=cms)
 
-    **Note** _Each collection will display differently according to its [collection type](#type)._
+> **Note** _Each collection will display differently according to its [collection type](#type)._
 
 ### Item
 
@@ -109,7 +113,7 @@ Collection Type determines the file type for the items of a collection. You have
 
 Each collection type also has properties that are made available once you select a type that are only available from the [collection edit](#collection-edit) view and will change depending on what type you select.
 
-    **Note** _Only the HTML Pages and Generic Items collection types allow the nesting of items._
+> **Note** _Only the HTML Pages and Generic Items collection types allow the nesting of items._
 
 ![Collection Type Dropdown](https://flux.modiphy.com/api/196?img=collection-type)
 
