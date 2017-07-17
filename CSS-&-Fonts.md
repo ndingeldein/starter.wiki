@@ -1,5 +1,5 @@
 # On This page
-- [CSS](CSS)
+- [CSS](#css)
     - [Typical Set Up](#typical-set-up)
     - [Ezedit CSS](#ezedit-css)
     - [Custom CSS](#custom-css)
