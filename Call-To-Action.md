@@ -7,6 +7,9 @@ View the [Call To Action](Basic-Collections#call-to-action) section on the [Basi
     + [Title](#title)
     + [Description](#description)
     + [Link][#link]
+        * [Link Text][#link-text]
+        * [Link URL][#link-url]
+        * [Link Target][#link-target]
     + [Image][#image]
     + [Form][#form]
 - [Implementation](#implementation)
@@ -28,16 +31,16 @@ Title text for the Call To Action [Featured Banner](#featured-banner).
 Description text for the Call To Action [Featured Banner](#featured-banner).
 
 ## Link
-Link fields for the Call To Action button which appears in both [Featured Banner](#featured-banner) and the .
+Link fields for the Call To Action button which appears in all [implementations](#implementations) of the Call To Action.
 
 ### Link Text
-Button text
+Button text.
 
 ### Link URL
-Button link
+Button link.
 
 ### Link Target
-Button link [target](https://www.w3schools.com/tags/att_a_target.asp)
+Button link [target](https://www.w3schools.com/tags/att_a_target.asp).
 
 ## Image
 Optional image that will appear as background image on [Featured Banner](#featured-banner). By default this image will be aligned to the right grid line of the Content Container and be centered vertically.

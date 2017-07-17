@@ -30,7 +30,4 @@
 - [Home Page Content](Basic-Collections#home-page-content)
 
 
-[Page Type](Page-Type)
-
-
 
