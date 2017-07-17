@@ -104,10 +104,11 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 
 ### Additional Instructions
 - Select the Hero radio button for the `Active` field.
+- Upload **Thank You** page used for form validation.
 
 > **Note:** _The name of the Extra Pages collection does not matter._
 
-> **Note:** _Extra Pages and any other pages collection you create underneath the Pages collection should use the same setup. You can add as many collections as you want. All the items will create pages available to visit_
+> **Note:** _Extra Pages and any other pages collection you create underneath the Pages collection should use the same setup (Except you do not have to upload a thank you page. You can add as many collections as you want. All the items will create pages available to visit_
 
 
 ## Assets

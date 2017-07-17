@@ -1,4 +1,7 @@
+[Admin](#Flux-CMS-Basics#admin) view where you can edit the website level properties.
+
 # On This Page
+- [Screenshot](#screenshot)
 - [Fields](#fields)
     + [Name](#name)
     + [URL](#url)
@@ -9,6 +12,10 @@
     + [Editor Typekit ID](#editor-typekit-id)
 - [Collections](#collections)
 
+# Screenshot
+Screenshot of the Change Website view.
+
+![Change Website View](https://flux.modiphy.com/api/196?img=change-website)
 
 # Fields
 The website fields can be found underneath the General Collection section on the [Change Website](Change-Website) view..
@@ -61,5 +68,5 @@ The collections section of the [Change Website](Change-Website) view. is used to
 - delete collections with the ![X](http://flux.modiphy.com/resources/layout/default/images/icons/delete.png) icon.
 - add new collections by clicking the ![+](http://flux.modiphy.com/resources/layout/default/images/icons/add.png) icon located on the right of the Collections heading.
 
-> **Note** _When adding collections from this view you will remain on the [Change Website](Change-Website) view. page and not have the ability to select a [type](Flux-CMS-Basics#type) or [load defaults](Flux-CMS-Basics#defaults).  It is recommended that you add collections from the _
+> **Note** _When adding collections from this view you will remain on the [Change Website](Change-Website) view. page and not have the ability to select a [type](Flux-CMS-Basics#type) or [load defaults](Flux-CMS-Basics#defaults).  It is recommended that you add collections from the_
 
