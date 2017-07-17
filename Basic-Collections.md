@@ -68,7 +68,8 @@ For each collection there is a type, default, and accessibility listed along wit
 
 ### Additional Instructions
 - Check `Yes` for Nesting
-- Set the `Max Depth` to 2.  
+- Set the `Max Depth` to 2.
+- Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
 > **Note:** _These options will only show after selecting `Generic Items` from the `Type` dropdown_.
 
@@ -76,6 +77,7 @@ For each collection there is a type, default, and accessibility listed along wit
 
 ### Additional Instructions
 - Select the Hero radio button for the `Active` field.
+- Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
 ![Hero](https://flux.modiphy.com/api/196?img=hero)
 
@@ -91,6 +93,7 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 
 ### Additional Instructions
 - Select the Hero radio button for the `Active` field.
+- Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
 > **Note:** _Secondary Nav, Extra Pages, and any other pages collection you create underneath the Pages collection should use the same setup._
 
