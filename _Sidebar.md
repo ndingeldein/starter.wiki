@@ -29,6 +29,8 @@
 - [Banner Images](Banner-Images)
 - [Home Page Content](Basic-Collections#home-page-content)
 
+## [Creating Basic Collections](Basic-Collections#creating-basic-collections)
+
 # [CSS & Fonts](CSS-&-Fonts)
 - [CSS](CSS-&-Fonts#css)
     - [Typical Set Up](CSS-&-Fonts#typical-set-up)
