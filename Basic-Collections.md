@@ -1,5 +1,9 @@
 The Basic Collections are the default collections that the website code is looking for to create the website layout and populate the pages with content.
 
+# On This Page
+- [Basic Collections Wiki Pages](#basic-collections-wiki-pages)
+- [Creating Basic Collections](#creating-basic-collections)
+
 # Basic Collections Wiki Pages
 Here you can find links to the individual wiki pages for each Basic Collection along with a brief description.
 
