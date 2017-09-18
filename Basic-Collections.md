@@ -5,21 +5,23 @@ The Basic Collections are the default collections that the website code is looki
 - [Creating Basic Collections](#creating-basic-collections)
 
 # Basic Collections Wiki Pages
-Here you can find links to the individual wiki pages for each Basic Collection along with a brief description. Items in **bold** denote that the collection is also a Landing Page basic collection.
+Here you can find links to the individual wiki pages for each Basic Collection along with a brief description.
 
-- **[Settings](Website-Settings)**
-- **[Pages](Pages)** - Holds the items
+* Denotes a [Landing Page](Landing-Page) basic collection.
+
+- *[Settings](Website-Settings)
+- *[Pages](Pages) - Holds the items
     - [Navigation](Pages#navigation) - Main Navigation
     - [Secondary Navigation](Pages#secondary-navigation) - Secondary Navigation
-    - **[Free-Standing Pages](Page#free-standing-pages) **- contains pages that should not appear in the navigation
-- **[Assets](Assets)** - images such as the logo, watermark, etc
-- **[CSS](CSS-&-Fonts#css)** - contains the custom, ezedit, and wufoo css
-- **[Uploads](Uploads)** - allows Basic Users to upload content to be used in the Rich Text Editor
-- **[Locations](Locations)** - local business information
+    - *[Free-Standing Pages](Page#free-standing-pages) - contains pages that should not appear in the navigation
+- *[Assets](Assets) - images such as the logo, watermark, etc
+- *[CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
+- *[Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
+- [Locations](Locations) - local business information
 - [Call To Action](Call-To-Action) - main call to action content
 - [Social Media](Social-Media) - Facebook, Twitter, etc
-- **[Banner Images](Banner-Images)** - images that appear at top of pages
-- [Home Page Sections](#home-page-sections) - home page section content and parent collection.
+- *[Banner Images](Banner-Images) - images that appear at top of pages
+- *[Home Page Sections](#home-page-sections) - home page section content and parent collection.
 
 ## Home Page Sections
 Usually the home page has a [type](Page-Type) of [section](Page-Type#section) so this collection is already created to make it easier to start adding content to the home page.
