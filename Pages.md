@@ -28,9 +28,9 @@
 
 # Pages Collection
 No Items collections that contains the other pages collections including but not limited to...
-- [Nav](#nav) - main navigation
-- [Secondary Nav](#secondary-nav) - secondary navigation
-- [Extra Pages](#extra-pages) - pages that do not appear in the navigation
+- [Navigation](#navigation) - main navigation
+- [Secondary Navigation](#secondary-navigation) - Secondary Navigation
+- [Free-Standing Pages](#free-standing-pages) - pages that do not appear in the navigation
 
 > **Note:** _By default pages are not [active](#activating-pages)._
 
@@ -40,16 +40,16 @@ No Items collections that contains the other pages collections including but not
 
 
 
-## Nav
+## Navigation
 The main navigation for the website.
 - Has a nesting level of 2 by default, allowing you to add a subnav
 
-## Secondary Nav
-Optional secondary navigation of website that will only appear if there is at least one active item in this collection.
+## Secondary Navigation
+Optional Secondary Navigation of website that will only appear if there is at least one active item in this collection.
 
-> **Note:** _This collection is optional. If your website does not need a Secondary Nav then you don't have to create it._
+> **Note:** _This collection is optional. If your website does not need a Secondary Navigation then you don't have to create it._
 
-## Extra Pages
+## Free-Standing Pages
 Optional collection that contains pages that you do not want to appear in the navigation.
 
 # Page Layout
@@ -58,7 +58,7 @@ The Page Layout is fairly consistent from site to site and will have these parts
 - Responsive [Header](Header) at the top that will either show a [Mobile Nav](Mobile) for smaller screens and touch devices and the [Main Nav](Main-Nav) on larger screens. The breakpoint for showing the Main Nav is 1192px.
 - Page Content will appear below or behind header and will vary depending on the [page type](Page-Type). View the [page type](Page-Type) for a more in depth look at the parts of a [default page](Page-Type#default) type layout.
 - Main [Call To Action](Call-To-Action) which can be hidden using the [Hide Call to Action](#hide-Call-To-Action) field.
-- [Footer](Footer) which normally contains [Location](Locations) information, [Social Nav](Social-Nav), and the [Copyright](Copyright) 
+- [Footer](Footer) which normally contains [Location](Locations) information, [Social Media](Social-Media), and the [Copyright](Copyright) 
 
 # Adding Subnav
 Simply nest an item by dragging and dropping to the right and underneath the desired parent item.

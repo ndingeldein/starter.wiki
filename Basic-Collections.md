@@ -9,15 +9,15 @@ Here you can find links to the individual wiki pages for each Basic Collection a
 
 - [Settings](Website-Settings)
 - [Pages](Pages) - Holds the items
-    - [Nav](Pages#nav) - Main Navigation
-    - [Secondary Nav](Pages#secondary-nav) - secondary navigation
-    - [Extra Pages](Page#extra-pages) - contains pages that should not appear in the navigation
+    - [Navigation](Pages#navigation) - Main Navigation
+    - [Secondary Navigation](Pages#secondary-navigation) - Secondary Navigation
+    - [Free-Standing Pages](Page#free-standing-pages) - contains pages that should not appear in the navigation
 - [Assets](Assets) - images such as the logo, watermark, etc
 - [CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
 - [Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
 - [Locations](Locations) - local business information
 - [Call To Action](Call-To-Action) - main call to action content
-- [Social Nav](Social-Nav) - Facebook, Twitter, etc
+- [Social Media](Social-Media) - Facebook, Twitter, etc
 - [Banner Images](Banner-Images) - images that appear at top of pages
 - [Home Page Content](#home-page-content) - home page section content and parent collection.
 
@@ -35,15 +35,15 @@ For each collection there is a type, default, and accessibility listed along wit
 
 - [Settings](#settings)
 - [Pages](#pages)
-    - [Nav](#nav)
-    - [Secondary Nav](#secondary-nav)
-    - [Extra Pages](#extra-pages)
+    - [Navigation](#navigation)
+    - [Secondary Navigation](#secondary-navigation)
+    - [Free-Standing Pages](#free-standing-pages)
 - [Assets](#assets)
 - [CSS](#css)
 - [Uploads](#uploads)
 - [Locations](#locations)
 - [Call To Action](#Call-To-Action)
-- [Social Nav](#social-nav)
+- [Social Media](#social-media)
 - [Banner Images](#banner-images)
 - [Client Image Uploads](#client-image-uploads)
 - [Home Page Content](#home-page-content)
@@ -65,7 +65,7 @@ For each collection there is a type, default, and accessibility listed along wit
 ### Additional Instructions
 - After creating the other pages collections nest them under this collection in the [Change Website](Change-Website) view..
 
-## Nav
+## Navigation
 - **Type:** HTML Pages
 - **Default:** Page
 - **Accessibilty:** Basic
@@ -90,7 +90,7 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 ![Hero](https://flux.modiphy.com/api/196?img=section-content)
 
 
-## Secondary Nav
+## Secondary Navigation
 - **Type:** HTML Pages
 - **Default:** Page
 - **Accessibilty:** Basic
@@ -99,9 +99,9 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 - Select the Hero radio button for the `Active` field.
 - Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
-> **Note:** _Secondary Nav, Extra Pages, and any other pages collection you create underneath the Pages collection should use the same setup._
+> **Note:** _Secondary Navigation, Free-Standing Pages, and any other pages collection you create underneath the Pages collection should use the same setup._
 
-## Extra Pages
+## Free-Standing Pages
 - **Type:** HTML Pages
 - **Default:** Page
 - **Accessibilty:** Basic
@@ -110,9 +110,9 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 - Select the Hero radio button for the `Active` field.
 - Upload **Thank You** page used for form validation.
 
-> **Note:** _The name of the Extra Pages collection does not matter._
+> **Note:** _The name of the Free-Standing Pages collection does not matter._
 
-> **Note:** _Extra Pages and any other pages collection you create underneath the Pages collection should use the same setup (Except you do not have to upload a thank you page. You can add as many collections as you want. All the items will create pages available to visit_
+> **Note:** _Free-Standing Pages and any other pages collection you create underneath the Pages collection should use the same setup (Except you do not have to upload a thank you page. You can add as many collections as you want. All the items will create pages available to visit_
 
 
 ## Assets
@@ -156,9 +156,9 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 - **Default:** Call To Action
 - **Accessibilty:** Admin
 
-## Social Nav
+## Social Media
 - **Type:** Generic
-- **Default:** Social Nav
+- **Default:** Social Media
 - **Accessibilty:** Basic
 
 ## Banner Images

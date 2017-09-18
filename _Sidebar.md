@@ -25,7 +25,7 @@
 - [Uploads](Uploads)
 - [Locations](Locations)
 - [Call To Action](Call-To-Action)
-- [Social Nav](Social-Nav)
+- [Social Media](Social-Media)
 - [Banner Images](Banner-Images)
 - [Home Page Content](Basic-Collections#home-page-content)
 
