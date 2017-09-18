@@ -5,10 +5,10 @@ View the [Social Media](Basic-Collections#social-media) section on the [Basic Co
 # On this Page
 - [Fields](#fields)
     + [Platform](#platform)
-    + [Link][#link]
-        * [Link Text][#link-text]   
-        * [Link URL][#link-url]
-        * [Link Target][#link-target]
+    + [Link](#link]
+        * [Link Text](#link-text)   
+        * [Link URL](#link-url) 
+        * [Link Target](#link-target)
 - [Implementation](#implementation)
 
 # Fields
