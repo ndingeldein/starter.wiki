@@ -39,7 +39,7 @@ The section page type allows you to create a [Page](Pages) made of [sections](Se
     - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
     - Click Save.
 
-    **Note** _The [Home Page Content] collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
+    **Note** _The [Home Page Sections](Basic-Collections#home-page-sections) collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
 
 ### Section Page Example:
 ![Section Page Example](http://flux.modiphy.com/api/196?img=sections-page)

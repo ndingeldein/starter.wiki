@@ -27,7 +27,7 @@
 - [Call To Action](Call-To-Action)
 - [Social Media](Social-Media)
 - [Banner Images](Banner-Images)
-- [Home Page Content](Basic-Collections#home-page-content)
+- [Home Page Sections](Basic-Collections#home-page-sections)
 
 # [CSS & Fonts](CSS-&-Fonts)
 - [CSS](CSS-&-Fonts#css)
