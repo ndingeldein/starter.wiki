@@ -11,7 +11,7 @@ Listed below are the default page types that are available with sites that are c
 With each page type section you will find the following...
 - A brief description
 - Directions for setting up a [Page](Pages) of that [Type](Pages#type)
-- An example what that page type looks like
+- A link to an example on [http://starter.modiphy.com]
 
 > **Note** _Most of page types besides **default** require the [Content field](Pages#content) field to specify which collection contains the extra page content._
 
@@ -42,7 +42,7 @@ The section page type allows you to create a [Page](Pages) made of [sections](Se
     **Note** _The [Home Page Sections](Basic-Collections#home-page-sections) collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
 
 ### Section Page Example:
-![Section Page Example](http://flux.modiphy.com/api/196?img=sections-page)
+[http://starter.modiphy.com/section]
 
 # Google Map
 
@@ -51,17 +51,48 @@ The section page type allows you to create a [Page](Pages) made of [sections](Se
 The accordion page type allows you to create a [Page](Pages) with an accordion with expandable items.
 
 ### Follow these steps to create a page of `accordion` type.
-1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the Sections.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the accordion items.
     - Select `HTML Pages` from the [type](Flux-CMS-Basics#type) dropwdown field.
-    - Add an image field
+    - Add an image field (this is optional and will be read in above the text content)
     - Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) on the [image field](Sections#content) and select 'Images' and click save.
     - Click Save on the collection.
-2. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make a section page.
-    - Select `section` in the [Type](Pages#type) dropdown field.
+2. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make an accordion page.
+    - Select `accordion` in the [Type](Pages#type) dropdown field.
     - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
     - Click Save.
 
 > **Note** _The image field is optional._
 
 ### Accordion Page Example:
-![Accordion Page Example](http://flux.modiphy.com/api/196?img=accordion)
+[http://starter.modiphy.com/accordion]
+
+# Photo Gallery
+The photo gallery page type allows you to create a [Page](Pages) with a photo gallery. The default behavior is to only have one collection of images. Currently thinking if we should have a *Photo Album* type for one collection and a *Photo Gallery* type for multiple collections.
+
+### Follow these steps to create a page of `photo-gallery` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the photo gallery images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropwdown field.
+    - Click Save on the collection.
+2. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make an accordion page.
+    - Select `photo-gallery` in the [Type](Pages#type) dropdown field.
+    - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
+    - Click Save.
+
+
+### Photo Gallery Page Example:
+[http://starter.modiphy.com/photo-gallery]
+
+
+# Facebook Gallery
+The Facebook Gallery page type allows you to create a [Page](Pages) with a photo gallery read in from a Facebook page.
+
+### Follow these steps to create a page of `accordion` type.
+1. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make an Facebook Gallery page.
+    - Select `facebook-gallery` in the [Type](Pages#type) dropdown field.
+    - In the .
+    - Click Save.
+
+> **Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
+
+### Accordion Page Example:
+[http://starter.modiphy.com/accordion]
