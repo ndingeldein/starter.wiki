@@ -7,6 +7,9 @@ Sites using thes starter files locally cache API requests made to the Flux. Use 
     + [Refresh Basic Collections](#refresh-basic-collections)
     + [Refresh Specific Page Content](#refresh-specific-page-content)
 - [Do not require refresh](#do-not-require-refresh)
+    + [Rich Text Editor](#rich-text-editor)
+    + [CSS](#css)
+    + [Landing Pages](#landing-pages)
 - [Require refresh](#require-refresh)
 
 # How to use Refresh
@@ -58,6 +61,8 @@ When you have edited any of the items or collections in a [page content](Pages#c
 # Do not require refresh
 ## Rich Text Editor
 Any edits made to the rich text editor of an HTML Pages collection do not require `/refresh` because they are not cached locally.
+
+> **Note** _Edits made to an HTML Field do require `./refresh`._
 
 ## CSS
 Any edits made to the CSS do not require `/refresh` because they are not cached locally.
