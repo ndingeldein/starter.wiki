@@ -197,7 +197,7 @@ Westeros, Castle Black, the-wall
 Tags will be converted to [slug](https://en.wikipedia.org/wiki/Semantic_URL#Slug) so `the-wall`, `The Wall`, and `the wall` will all be grouped as one `the-wall` tag.
 
 
-### Follow these steps to create a page of `blog` type.
+## Follow these steps to create a page of `blog` type.
 1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the blog posts.
     - Select `HTML Pages` from the [type](Flux-CMS-Basics#type) dropdown field.
     - Click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Blog [default](Flux-CMS-Basics#default) fields.
