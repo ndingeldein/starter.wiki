@@ -3,7 +3,16 @@
     + [Default](#default)
     + [Section](#section)
     + [Google Map](#google-map)
+    + [Photo Gallery](#photo-gallery)
+    + [Facebook gallery](#facebook-gallery)
+    + [Facebook Album](#facebook-album)
+    + [Facebook Feed](#facebook-feed)
     + [Accordion](#accordion)
+    + [Blog](#blog)
+    + [Vlog](#vlog)
+    + [Events](#events)
+    + [News](#news)
+    + [Team](#team)
 
 # Page Types
 Listed below are the default page types that are available with sites that are created with the Starter Files. 
