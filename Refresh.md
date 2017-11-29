@@ -1,13 +1,13 @@
 Sites using thes starter files locally cache API requests made to the Flux. Use `/refresh` to clear the cache to view the updates made to the CMS.
 
 # On This Page
-- [How to use refresh](how-to-use-refresh)
+- [How to use refresh](#how-to-use-refresh)
     + [Refresh Everything](#refresh-everything)
     + [Refresh Pages](#refresh-pages)
     + [Refresh Basic Collections](#refresh-basic-collections)
     + [Refresh Specific Page Content](#refresh-specific-page-content)
 - [Do not require refresh](#do-not-require-refresh)
-- [Things that require refresh](#require-refresh)
+- [Require refresh](#require-refresh)
 
 # How to use Refresh
 To use `/refresh` simply visit the domain of the website with `/refresh` appended to the end.
@@ -19,7 +19,7 @@ To use `/refresh` simply visit the domain of the website with `/refresh` appende
     + `http://starter.modiphy.com/refresh/home`
     + `http://starter.modiphy.com/refresh/path/to/page`
 
-> **Note** _For better performanc avoid using just `/refresh` and only refresh the specific collections that have been updated._
+> **Note** _For better performance avoid using just `/refresh` and only refresh the specific collections that have been updated._
 
 ## [Refresh Everything](#refresh-everything)
 To refresh all the collections use `/refresh`
@@ -55,7 +55,7 @@ So if you wanted to refresh the blog content you would use `/refresh/blog`. You 
 When you have edited any of the items or collections in a [page content](Pages#content) collection such as a blog or events page.
 
 
-# Things that do not require refresh
+# Do not require refresh
 ## Rich Text Editor
 Any edits made to the rich text editor of an HTML Pages collection do not require `/refresh` because they are not cached locally.
 
@@ -64,3 +64,6 @@ Any edits made to the CSS do not require `/refresh` because they are not cached 
 
 ## Landing Pages
 Landing Pages websites do not cache anything locally so there is no need to use `/refresh`!
+
+# Require Refresh
+Everything Else!
