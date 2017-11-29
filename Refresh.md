@@ -22,7 +22,7 @@ examples:
 > **Note** _For better performanc avoid using just `/refresh` and only refresh the specific collections that have been updated._
 
 ## [Refresh Everything](#refresh-everything)
-To refresh all the collections use '/refresh'
+To refresh all the collections use `/refresh`
 ### When to Use
 When in doubt use `/refresh`. The goal would be to use this as infrequently as possible!
 
