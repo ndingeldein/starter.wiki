@@ -12,12 +12,12 @@ Sites using thes starter files locally cache API requests made to the Flux. Use 
 # How to use Refresh
 To use `/refresh` simply visit the domain of the website with `/refresh` appended to the end.
 
-examples:
-    - `http://starter.modiphy.com/refresh`
-    - `http://starter.modiphy.com/refresh/pages`
-    - `http://starter.modiphy.com/refresh/basic`
-    - `http://starter.modiphy.com/refresh/home`
-    - `http://starter.modiphy.com/refresh/path/to/page`
+- examples:
+    + `http://starter.modiphy.com/refresh`
+    + `http://starter.modiphy.com/refresh/pages`
+    + `http://starter.modiphy.com/refresh/basic`
+    + `http://starter.modiphy.com/refresh/home`
+    + `http://starter.modiphy.com/refresh/path/to/page`
 
 > **Note** _For better performanc avoid using just `/refresh` and only refresh the specific collections that have been updated._
 
