@@ -109,7 +109,7 @@ Use [JSCompress](https://jscompress.com/) to minify the javascript if the styles
 If you are feeling inspired check out the official [Style Reference](https://developers.google.com/maps/documentation/javascript/style-reference) for Google Maps.
 
 # Google Map Zoom
-Controls the default zoom level of google maps throughout the website.  Can be an integer between 0 and 20
+Controls the default zoom level of google maps throughout the website.  Can be an integer between 0 and 20.
 
 ## Details
 From the official [Google Map Reference](https://developers.google.com/maps/documentation/javascript/tutorial#zoom-levels)

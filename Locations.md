@@ -3,6 +3,7 @@
 View the [locations](Basic-Collections#locations) section on the [Basic Collections](Basic-Collections) page for directions on creating the locations collection.
 
 # On this Page
+- [Main Location](#main-location)
 - [Fields](#fields)
     + [Telephone](#telephone)
     + [Toll Free](#toll-free)
@@ -14,6 +15,9 @@ View the [locations](Basic-Collections#locations) section on the [Basic Collecti
     + [Longitude](#longitude)
     + [Google Place Id](#google-place-id)
     + [Google Map Url](#google-map-url)
+
+# Main Location
+The main location is the first location item in the locations collection.
 
 # Fields
 
@@ -71,4 +75,4 @@ _From [Google Maps](https://developers.google.com/places/place-id)_
 You can use the Google [Place ID Finder](https://developers.google.com/maps/documentation/javascript/examples/places-placeid-finder) to locate the id for the corresponding location.
 
 ## Google Map Url
-Url for the location's [google map](https://www.google.com/maps) link.
+Url for the location's [google map](https://www.google.com/maps) link. It is recommended to use the Directions Google Map link.
