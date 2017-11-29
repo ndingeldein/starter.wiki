@@ -311,7 +311,7 @@ Job Title of the team member.
 #### Image
 Image for the team member that will be displayed on the Team Page, Team Member Page, and also included when sharing the page on Social Media.
 
-### Group
+#### Group
 Dropdown field that can be used to group team members is different categories such as `Executives` or `Staff`. Default implementation is to have team members grouped under their corresponding 'Group' heading.
 
 > **Note** _If no group is selected or if all the members are in the same group the group headings will not be shown._
