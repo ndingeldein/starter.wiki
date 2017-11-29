@@ -12,6 +12,8 @@ Here is where we maintain the current set up and structure for the websites in t
 - [Flux CMS Basics](Flux-CMS-Basics) - Review the fundamentals of using the Flux CMS.
 - [Change Website](Change-Website) - Reference for the website edit view in the flux.
 - [Basic Collections](Basic-Collections) - Reference for creating the default collections and understanding the default collections used on every website.
+- [Page Types](Page-Types) - Reference for creating different page types including [blog](Page-Types#blog), [events](Page-Types#events), [team](Page-Types#team), [facebook feed](Page-Types#facebook-feed), etc.
+- [Refresh](Refresh) - reference for how and when to use '/refresh'.
 
 
 
