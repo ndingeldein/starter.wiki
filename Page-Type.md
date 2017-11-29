@@ -1,20 +1,3 @@
-# On This Page
-- [Page Types](#page-types)
-    + [Default](#default)
-    + [Section](#section)
-    + [Google Map](#google-map)
-    + [Photo Gallery](#photo-gallery)
-    + [Facebook gallery](#facebook-gallery)
-    + [Facebook Album](#facebook-album)
-    + [Facebook Feed](#facebook-feed)
-    + [Accordion](#accordion)
-    + [Blog](#blog)
-    + [Vlog](#vlog)
-    + [Events](#events)
-    + [News](#news)
-    + [Team](#team)
-
-# Page Types
 Listed below are the default page types that are available with sites that are created with the Starter Files. 
 
 With each page type section you will find the following...
@@ -25,6 +8,21 @@ With each page type section you will find the following...
 > **Note** _Most of page types besides **default** require the [Content field](Pages#content) field to specify which collection contains the extra page content._
 
 > **Note** _Custom page types can be added to sites on an individual basis._
+
+# On This Page
+- [Default](#default)
+- [Section](#section)
+- [Google Map](#google-map)
+- [Photo Gallery](#photo-gallery)
+- [Facebook gallery](#facebook-gallery)
+- [Facebook Album](#facebook-album)
+- [Facebook Feed](#facebook-feed)
+- [Accordion](#accordion)
+- [Blog](#blog)
+- [Vlog](#vlog)
+- [Events](#events)
+- [News](#news)
+- [Team](#team)
 
 # Default
 The default page layout will vary from site to site based on the design that has been implemented but usually consists of the following...
