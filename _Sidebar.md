@@ -1,5 +1,7 @@
 # [Home](Home)
 
+# [Refresh](Refresh)
+
 # [Flux CMS Basics](Flux-CMS-Basics)
 - [Views](#views)
     + [Admin](#admin)
