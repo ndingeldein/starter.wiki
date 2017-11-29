@@ -24,14 +24,14 @@ To use `/refresh` simply visit the domain of the website with `/refresh` appende
 
 > **Note** _For better performance avoid using just `/refresh` and only refresh the specific collections that have been updated._
 
-## [Refresh Everything](#refresh-everything)
+## Refresh Everything
 To refresh all the collections use `/refresh`
 ### When to Use
 When in doubt use `/refresh`. The goal would be to use this as infrequently as possible!
 
 ex: `http://starter.modiphy.com/refresh`
 
-## [Refresh Pages](#refresh-pages)
+## Refresh Pages
 To refresh only the [pages](Pages) collections use `/refresh/pages`.
 ### When to Use
 When you edit a page field, make a page active, or rearrange the order of pages.
@@ -40,14 +40,14 @@ ex: `http://starter.modiphy.com/refresh/pages`
 
 > **Note** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor)._
 
-## [Refresh Basic Collections](#refresh-basic-collections)
+## Refresh Basic Collections
 To refresh only the [basic collections](Basic-Collections) use `/refresh/basic`.
 ### When to Use
 When you have edited any of the items or collections in the [basic collections](Basic-Collections).
 
 > **Note** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor) of an item._
 
-## [Refresh Specific Page Content](#refresh-specific-page-content)
+## Refresh Specific Page Content
 To refresh the [content collection](Pages#content) of a specific [page](Pages) use `/refresh` plus the path to that page.
 
 So if you wanted to refresh the blog content you would use `/refresh/blog`. You can even refresh child pages by using the full path to the content like `/refresh/parent-page/child-page`
