@@ -1,4 +1,4 @@
-Sites using thes starter files locally cache API requests made to the Flux. Use `/refresh` to clear the cache to view the updates made to the CMS.
+Sites using thes starter files locally cache API requests made to the Flux. Use `/refresh` to clear the cache to view the updates made using the CMS.
 
 # On This Page
 - [How to use refresh](#how-to-use-refresh)
