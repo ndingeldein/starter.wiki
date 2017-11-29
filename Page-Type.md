@@ -9,7 +9,7 @@ With each page type section you will find the following...
 
 > **Note** _Custom page types can be added to sites on an individual basis._
 
-# On This Page
+# Page Types
 - [Default](#default)
 - [Section](#section)
 - [Google Map](#google-map)
