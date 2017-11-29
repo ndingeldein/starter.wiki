@@ -25,6 +25,8 @@
     - [Hide Call to Action](#hide-Call-To-Action)
     - [Hide Footer](#hide-footer)
     - [Always Show Scroll Nav](#always-show-scroll-nav)
+    - [Facebook Id](#facebook-id)
+    - [Youtube Id](#youtube-id)
 
 # Pages Collection
 No Items collections that contains the other pages collections including but not limited to...
@@ -181,3 +183,9 @@ Hides the [Footer](Footer) on this page.
 
 ## Always Show Scroll Nav
 Will show the [On Scroll Nav](On-Scroll-Nav) always even before the user begins scrolling on this page.
+
+## Facebook Id
+String Field that is used for the [Facebook Gallery](Page-Type#facebook-gallery), [Facebook Album](Page-Type#facebook-album), and [Facebook Feed](Page-Type#facebook-feed) page types.
+
+## Youtube Id
+Contains the Youtube playlist id for the [Vlog](Page-Type#vlog) page type.

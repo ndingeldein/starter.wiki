@@ -89,7 +89,7 @@ The Facebook Gallery page type allows you to create a [Page](Pages) with a photo
 ### Follow these steps to create a page of `accordion` type.
 1. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make an Facebook Gallery page.
     - Select `facebook-gallery` in the [Type](Pages#type) dropdown field.
-    - In the .
+    - Add the Facebook Page Id to the [Facebook Id](Pages#facebook-id) field .
     - Click Save.
 
 > **Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
