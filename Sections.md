@@ -1,7 +1,15 @@
+This page contains a reference for all the [default](Flux-CMS-Basics#defaults) section fields.
+
+Steps to create a [section page](Page-Type#section) can be found [here](Page-Type#Follow-these-steps-to-create-a-page-of-section-type).
+
+Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used.
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
 
 # On This Page
-- [Section Fields](#section-fields)
+- [Section Fields](#section-fields)    
     - [Name](#name)
+    - [Active](#active)
     - [Type](#type)
     - [Content](#content)
     - [Title](#title)
@@ -12,20 +20,409 @@
     - [Image](#image)
     - [BG Image](#bg-image)
     - [BG Color](#bg-color)
+    - [Facebook Id](#facebook-id)
+    - [Youtube Id](#youtube-id)
     - [Responsive Helper](#responsive-helper)
 
 # Section Fields
+These are default section fields for both websites and [Landing Pages](Landing-Pages)
+
 
 ## Name
+Name of the section. This field is not displayed anywhere to the website user but is used to create a class on the section html element. The name is converted to a slug and prepended with `is-`.
+
+So a section with the name of `Purple Wedding` would produce a section element with a class `is-purple-wedding`. This allows you to apply CSS styles only to this specific section. Always practice semantics!
+
+``` css
+
+.is-purple-wedding{
+    border-top: 1px solid purple;
+}
+
+```
+
+### **PROTIP**_This name should be semantic. From the [CMS Collection View](Flux-CMS-Basics#collection) you can only see this name and not the [title.](#title)._
+
+
+## Active
+Toggle button field that specifies whether the section is [active](#activating-pages) and is displayed on the website.
+
+You can decide to make inactive sections display by adding a `t=1` url parameter to the url.
+
+ex: `/about?t=1`
+
+This is good for testing sections after the site is live.
+
 ## Type
+- Dropdown field that specifies the [Section Type](Section-Type) of the section.
+- If nothing is selected the [default](Section-Type#default) section type will be used.
+
+Visit the [Section Type](Section-Type) page to view the different section types available and instructions on how to set them up.
+
+> **Note** _Many of the [Section Types](Section-Type) require the [Content field](#content) to specify which collection contains the extra section content._
+
+### Type CSS
+The type is also used to apply a CSS class to the section. The type is converted to a slug and prepended with `is-`.
+
+So a section with a type of `image-series` would produce a section element with a class `is-image-series`. This allows you to apply CSS styles that will apply to all sections of this type.
+
+``` css
+
+.is-image-series .section-body{
+    font-size: 1.5em;
+}
+
+```
+
 ## Content
+Dropdown field that specifies a collection that contains extra section content such as [Image Series](Section-type#image-series), [Photo Gallery](Section-type#photo-gallery), or a [Grid 4 Column](Section-type#grid-4-column).
+
+### **PROTIP** _When you are creating a section of a type that requires the content field, **create the content collection first** so you can specifiy the [Section Type](#type) and Content collection at the same time._
+
 ## Title
+Title of the section.  This is a Mulitple Input String field so the title can be broken up into pieces to make it easier to apply different styles to different parts of the title.
+
+You can change the number of title fields in the [Collection Edit View](Flux-CMS-Basics#collection-edit).
+
+### Change number of title input fields    
+1. Click the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) and change the number of inputs to desired amount and click Save.
+2. Click Save on the collection.
+
+### Title Element and Classes
+The title class is determined by wheter the section has the `section` or `banner` class. The `section` and `banner` classes give the designer the ability to have different styles for each category of section.
+
+If section has class `section`
+``` html
+<h2 class="section-title">
+    <span class="section-title-text section-title-text-1 is-block">
+        Title Input Field 1
+    </span>
+    <span class="section-title-text section-title-text-2 is-block">
+        Title Input Field 2
+    </span>
+</h2>
+```
+
+If section has class `banner`
+``` html
+<h2 class="banner-title">
+    <span class="banner-title-text banner-title-text-1 is-block">
+        Title Input Field 1
+    </span>
+    <span class="banner-title-text banner-title-text-2 is-block">
+        Title Input Field 2
+    </span>
+</h2>
+```
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
+### Title Styles
+The title color by default inherits color from the section element which is determined by the [background color](#bg-color).
+
+Title styles can be overwritten...
+``` css
+
+// for sections with the 'section' class
+.section-title{
+    color: red;
+}
+
+.section-title-text-1{
+    text-transform: uppercase;
+}
+
+.section-title-text-2{
+    font-style: italic;
+}
+
+// for sections with 'banner' class
+.banner-title{
+    font-family: 'Georgia', serif;
+}
+
+.banner-title-text-1{
+    font-weight: 700;
+}
+
+```
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
 ## Body
+Rich Text field that is displayed only if this field is not empty. Almost all the section types can utilize this field.
+
+The [default](Section-Type#default) implementation is to display this beneath [title](#title).
+
+### Section Body Element
+Sections with `section` class.
+``` html
+
+<div class="section-body content">
+    {!! $section->body !!}
+</div>
+
+```
+
+Sections with `banner` class.
+``` html
+
+<div class="banner-body content">
+    {!! $section->body !!}
+</div>
+
+```
+
+### Section Body Styles
+
+Sections with `section` class...
+``` css
+
+.section-body{
+  font-size: 1rem;
+}
+
+.section-body:not(:last-child){
+    margin-bottom: 1.25em;
+}
+
+@media screen and (min-width: 768px) {
+  .section-body {
+    font-size: 1.125rem;
+  }
+}
+
+```
+
+Sections with `banner` class...
+``` css
+
+.banner-body {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+}
+
+.banner-body:not(:last-child) {
+  margin-bottom: 1em;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-body {
+    font-size: 1.5rem;
+  }
+}
+
+```
+
 ## Link Text
+[Button](Button) Text
+
+
 ## Link Url
+Link url for optional [button](Button). If this field is blank then no button is displayed. Almost all the section types can utilize this field.
+
+All section buttons have a class of `section-button`. If the section has a class of `banner` then the button also has a class of `banner-button`.
+
+The section button uses the default [button](Button) styles.  If the [BG Color](#bg-color) field is set to `is-primary` then the button background color will be changed to the `secondary` color and to the `tertiary` color on `:hover`.
+
+``` css
+
+// for sections with the 'section' class
+.section-button{
+    font-size: 2em;
+}
+
+// for sections with 'banner' class
+// the element has both classes but you only need
+// to use the "banner-button" selector
+.banner-button .button-container{
+    background-color: black;
+}
+```
+
+View the [Button](Button) wiki page for a more detailed reference on how to apply styles to buttons.
+
 ## Link Target
+Target for [button](Button) link.
+
 ## Image
+Optional image that is displayed above the title in most [Section Types](Section-Type). [Section Type](#Secton-Type) reference will specify when the image is displayed differently.
+
+### Image Element
+``` html
+<figure class="section-figure">
+    <img class="section-image" src="{{ $section->image->imageUrl }} image" aria-hidden="true">
+</figure>
+```
+
+> **Note** _The *image* and *figure* element always have the same class no matter if section has `section` or `banner` class._
+
 ## BG Image
+Optional background image for section.
+
+### BG Image Implementation
+The background image element is only added if an image is uploaded. If an image is found then a background image element and a background image cover element are added.
+
+Sections with `section` class.
+``` html
+
+<div class="section-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
+<div class="section-image-cover is-overlay"></div>
+
+```
+
+Sections with `banner` class.
+``` html
+
+<div class="banner-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
+<div class="banner-image-cover is-overlay"></div>
+
+```
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
+#### BG Image Class
+The CSS class of the background image element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class of `section` or `banner`.
+
+| Section Class | BG Image Class | BG Image Cover Class
+|:-------------:|:-------------:|:---:
+| `section`      | `section-bg` | `section-bg-cover`
+| `banner`      | `banner-bg`   | `banner-bg-cover`
+
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
+
+#### BG Image Styles
+The background image uses `is-bg-cover`, `is-bg-center`, `is-overlay` helper classes which apply the following styles.
+``` css
+// Resizes the background image to cover the entire container, even if it has
+// to stretch the image or cut a little bit off one of the edges
+// https://www.w3schools.com/cssref/css3_pr_background-size.asp
+.is-bg-cover{    
+    background-size: cover;
+}
+
+// https://www.w3schools.com/cssref/css3_pr_background-size.asp
+.is-bg-center{    
+    background-position: center center;
+}
+
+// Completely covers the first positioned parent
+.is-overlay{
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+```
+
+> **Note** _These styles can be overwritten in the [Custom CSS](CSS-&-Fonts#custom-css)._
+
+> **Note** _The background image also has the `background-repeate: no-repeat` applied by default._
+
+#### BG Image Cover
+If a [background image](#bg-image) is found then a background cover element is added. This can be used to apply a color overlay to the background image.
+
+``` css
+
+// for sections with the 'section' class
+.section-bg-cover{
+    background-color: rgba(0,0,0,.85);
+}
+
+// for sections with 'banner' class
+.banner-bg-cover{
+    background-color: rgba(255,255,255,.75);
+}
+
+```
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
+
 ## BG Color
+Dropdown field that changes the background color of the section.
+
+You have the following choices:
+
+- `is-transparent`
+- `is-primary`: 
+- `is-secondary`
+- `is-tertiary`
+
+Selection will apply the corresponding class to the section. Will default to `is-transparent`. Any option other than `is-transparent` will change the font color to white.
+
+> **Note** _If `is-transparent` is selected no styles are actually applied._
+
+The primary, secondary, and tertiary colors are determined by the design but can be overwritten...
+``` css
+// for sections with the 'section' class
+.section-bg-cover{
+.section.is-primary{
+    background-color: red;
+    color: yellow;
+}
+
+// for sections with the 'section' class
+.section.is-secondary{
+    background-color: black;
+    color: #ddd;
+}
+
+// for a section of a specific type
+
+// primary bg color applied.
+// You need to include the "is-primary" class selector!
+.is-photo-gallery.is-primary{
+    color: pink;
+}
+
+// transparent bg color
+// You don't need the "is-transparent" class selector b/c no background or color styles are applied
+.is-photo-gallery{
+    color: blue;
+}
+
+```
+
+Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+
+> **Note** _To change the `background-color`` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with at least two classes. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
+
+
+
+## Facebook Id
+String Field that is used for the [Facebook Gallery](Section-Type#facebook-gallery), [Facebook Album](Section-Type#facebook-album), and [Facebook Feed](Section-Type#facebook-feed) section types.
+
+
+## Youtube Id
+Add a valid Youtube video id to this field to add a youtube video iframe player to [Default](Section-Type#default), [Banner](Section-Type#banner), [Video Left](Section-Type#video-left), and [Video Right](Section-Type#video-right) section types.
+
+The responsive `youtube-container` class is applied maintaining a HD (16x9) ratio.
+
+| Section Type | Youtube Player Implementation
+|:-------------:|:-------------:|:---:
+| `default`     | Displayed between [body](#body) and [title](#title)
+| `banner`      | Displayed between [body](#body) and [title](#title)
+| `video-left`  | Displayed in column to left of section content column on screens tablet and larger (768px)
+| `video-right` | Displayed in column to right of section content column on screens tablet and larger (768px)
+
 ## Responsive Helper
+Dropdown field that adds the selected responsive helper class to the section to toggle visibility based on the screen size.
+
+| Class | Mobile (up to 768px) | Tablet (Between 769px and 1023px) | Desktop (Between 1024px and 1191px) | Widescreen (1192px and above)
+|:---:|:---:|:---:|:---:|:---:
+| is-hidden-mobile | hidden | visible | visible | visible
+| is-hidden-touch | hidden | hidden | visible | visible
+| is-hidden-tablet | visible | hidden | hidden | hidden
+| is-hidden-desktop | visible | visible | hidden | hidden
+| is-hidden-widescreen | visible | visible | visible | hidden
+| is-hidden-tablet-only | visible | hidden | visible | visible
+| is-hidden-desktop-only | visible | visible | hidden | visible
+
+### **PROTIP**_These responsive helper classes can be added to any html element on the website._
 

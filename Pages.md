@@ -27,6 +27,14 @@
     - [Always Show Scroll Nav](#always-show-scroll-nav)
     - [Facebook Id](#facebook-id)
     - [Youtube Id](#youtube-id)
+- [Landing Page Fields](#landing-page-fields)
+    - [Form](#form)
+    - [Form Title](#form-title)
+    - [Form Description](#form-description)
+    - [Remarketing Code](#remarketing-code)
+    - [Facebook Pixel Code](#facebook-pixel-code)
+    - [Telephone](#telephone)
+    - [Telephone Title](#telephone-title)
 
 # Pages Collection
 No Items collections that contains the other pages collections including but not limited to...
@@ -144,14 +152,14 @@ Sets the [target](https://www.w3schools.com/tags/att_a_target.asp) for navigatio
 
 ## Type
 - Dropdown field that specifies the [Page Type](Page-Type) of the page.
-- If nothing is selected the default page layout will be used.
+- If nothing is selected the [default](Page-Type#default) page layout will be used.
 
 Visit the [Page Type](Page-Type) page to view the different page types available and instructions on how to set them up.
 
 > **Note** _Most of the [Page Types](Page-Type) besides **default** require the [Content field](#content) to specify which collection contains the extra page content._
 
 ## Content
-Dropdown field that specifies a collection that contains extra page content such as [Sections](Sections), [Blog](Blog), or an [Accordion](Accordion).
+Dropdown field that specifies a collection that contains extra page content such as [Sections](Page-Type#section), [Blog](Page-Type#blog), or an [Accordion](Page-Type#accordion).
 
 ### **PROTIP** _When you are creating a page of a type that requires the content field, **create the content collection first** so you can specifiy the [Page Type](#type) and Content collection at the same time._
 
@@ -189,3 +197,29 @@ String Field that is used for the [Facebook Gallery](Page-Type#facebook-gallery)
 
 ## Youtube Id
 Contains the Youtube playlist id for the [Vlog](Page-Type#vlog) page type.
+
+# Landing Page Fields
+These are the extra fields that pertain only to [Landing Pages](Landing-Pages).
+
+## Form
+Multiline Text field for Iframe form code corresponding to this specific [Landing Page's](Landing-Pages) call to action
+
+## Form Title
+Landing Page form Title.
+
+> **Note:** _This field can be either a *String Single Line* or a *Multiple Input String* field._
+
+## Form Description
+Multiline Text Description that is displayed underneath the [form title](#form-title).
+
+## Remarketing Code
+Multiline Text field for Google Remarketing Tag Code for this specific [Landing Page's](Landing-Pages).
+
+## Facebook Pixel Code
+Multiline Text field for Facebook Pixel Code for this specific [Landing Page's](Landing-Pages).
+
+## Telephone
+Telephone number for this specific [Landing Page's](Landing-Pages). Displayed in top right of header.
+
+## Telephone Title
+Optional title that is displayed above [telephone](#telephone) number in header.
