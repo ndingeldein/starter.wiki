@@ -18,7 +18,7 @@ You can learn more about the section [title](Sections#title) field on the [Secti
 
 ## Table
 | Type | Section Class | Type Class | Can Display Image | Can Have Video | Has Body
-|:---|:---:||:---:||:---:||:---:
+|:---|:---:|:---:|:---:|:---:|:---:
 | Default | section | is-default | yes | yes | yes
 | Page HTML | section | is-page-html | no | no | no
 | Image Series | section | is-image-series | yes | no | yes
@@ -120,12 +120,11 @@ Example of the HTML for a [section](Sections) with the default type.
 
             <!-- if link url field is used -->
                 <footer class="section-footer">
-                    @include('components.button', [
-                        'class' => 'section-button',
-                        'href' => $section->link->url,
-                        'target' => $section->link->target,
-                        'text' => $section->link->text
-                    ])
+                    <a class="section-button button" href="{{ $section->link->url }}" target="{{ $section->link->target }}">
+                        <span class="button-container">
+                            <span class="button-text">{{ $section->link->text }}</span>
+                        </span>
+                    </a>
                 </footer>
             <!-- end link url field is used -->
         </div>      

@@ -409,7 +409,7 @@ Add a valid Youtube video id to this field to add a youtube video iframe player 
 The responsive `youtube-container` class is applied maintaining a HD (16x9) ratio.
 
 | Section Type | Youtube Player Implementation
-|:-------------:|:-------------:
+|:-------------:|-------------:
 | `default`     | Displayed between [body](#body) and [title](#title)
 | `banner`      | Displayed between [body](#body) and [title](#title)
 | `video-left`  | Displayed in column to left of section content column on screens tablet and larger (768px)
