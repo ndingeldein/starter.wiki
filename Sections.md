@@ -2,9 +2,9 @@ This page contains a reference for all the [default](Flux-CMS-Basics#defaults) s
 
 Steps to create a [section page](Page-Type#section) can be found [here](Page-Type#Follow-these-steps-to-create-a-page-of-section-type).
 
-Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used.
+Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used as well as various class names applied to the section elements.
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 # On This Page
 - [Section Fields](#section-fields)    
@@ -13,7 +13,7 @@ Please view the [Section Type table](Section-Type#table) to see whether the `sec
     - [Type](#type)
     - [Content](#content)
     - [Title](#title)
-    - [Body](#body)    - 
+    - [Body](#body)
     - [Link Text](#link-text)
     - [Link Url](#link-url)
     - [Link Target](#link-target)
@@ -25,13 +25,13 @@ Please view the [Section Type table](Section-Type#table) to see whether the `sec
     - [Responsive Helper](#responsive-helper)
 
 # Section Fields
-These are default section fields for both websites and [Landing Pages](Landing-Pages)
+These are the default section fields for both websites and [Landing Pages](Landing-Pages)
 
 
 ## Name
 Name of the section. This field is not displayed anywhere to the website user but is used to create a class on the section html element. The name is converted to a slug and prepended with `is-`.
 
-So a section with the name of `Purple Wedding` would produce a section element with a class `is-purple-wedding`. This allows you to apply CSS styles only to this specific section. Always practice semantics!
+So a section with the name of `Purple Wedding` would produce a section element with a class `is-purple-wedding`. This allows you to apply CSS styles only to this specific section. **Always practice semantics!**
 
 ``` css
 
@@ -41,7 +41,9 @@ So a section with the name of `Purple Wedding` would produce a section element w
 
 ```
 
-### **PROTIP**_This name should be semantic. From the [CMS Collection View](Flux-CMS-Basics#collection) you can only see this name and not the [title.](#title)._
+### **PROTIP->** _This name should be semantic. From the [CMS Collection View](Flux-CMS-Basics#collection) you can only see this name and not the [title](#title)._
+
+> **Note** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`._
 
 
 ## Active
@@ -74,10 +76,12 @@ So a section with a type of `image-series` would produce a section element with 
 
 ```
 
+> **Note** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`.
+
 ## Content
 Dropdown field that specifies a collection that contains extra section content such as [Image Series](Section-type#image-series), [Photo Gallery](Section-type#photo-gallery), or a [Grid 4 Column](Section-type#grid-4-column).
 
-### **PROTIP** _When you are creating a section of a type that requires the content field, **create the content collection first** so you can specifiy the [Section Type](#type) and Content collection at the same time._
+### **PROTIP->** _When you are creating a section of a type that requires the content field, **create the content collection first** so you can specifiy the [Section Type](#type) and Content collection at the same time._
 
 ## Title
 Title of the section.  This is a Mulitple Input String field so the title can be broken up into pieces to make it easier to apply different styles to different parts of the title.
@@ -115,7 +119,7 @@ If section has class `banner`
 </h2>
 ```
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 ### Title Styles
 The title color by default inherits color from the section element which is determined by the [background color](#bg-color).
@@ -147,7 +151,7 @@ Title styles can be overwritten...
 
 ```
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 ## Body
 Rich Text field that is displayed only if this field is not empty. Almost all the section types can utilize this field.
@@ -280,10 +284,10 @@ Sections with `banner` class.
 
 ```
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 #### BG Image Class
-The CSS class of the background image element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class of `section` or `banner`.
+The CSS class of the [background image](#bg-image) element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class of `section` or `banner`.
 
 | Section Class | BG Image Class | BG Image Cover Class
 |:-------------:|:-------------:|:---:
@@ -291,7 +295,7 @@ The CSS class of the background image element and the [background image cover](#
 | `banner`      | `banner-bg`   | `banner-bg-cover`
 
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 
 #### BG Image Styles
@@ -324,6 +328,8 @@ The background image uses `is-bg-cover`, `is-bg-center`, `is-overlay` helper cla
 
 > **Note** _The background image also has the `background-repeate: no-repeat` applied by default._
 
+> **Note** _These helper classes can be used on any element on the website._
+
 #### BG Image Cover
 If a [background image](#bg-image) is found then a background cover element is added. This can be used to apply a color overlay to the background image.
 
@@ -341,7 +347,7 @@ If a [background image](#bg-image) is found then a background cover element is a
 
 ```
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
 
 ## BG Color
@@ -350,54 +356,52 @@ Dropdown field that changes the background color of the section.
 You have the following choices:
 
 - `is-transparent`
-- `is-primary`: 
+- `is-primary`
 - `is-secondary`
 - `is-tertiary`
 
-Selection will apply the corresponding class to the section. Will default to `is-transparent`. Any option other than `is-transparent` will change the font color to white.
+Your selection will apply the corresponding class to the section. Will default to `is-transparent`. Any option other than `is-transparent` will change the font color to white.
 
 > **Note** _If `is-transparent` is selected no styles are actually applied._
 
 The primary, secondary, and tertiary colors are determined by the design but can be overwritten...
 ``` css
 // for sections with the 'section' class
-.section-bg-cover{
+
 .section.is-primary{
     background-color: red;
     color: yellow;
 }
 
-// for sections with the 'section' class
-.section.is-secondary{
+// for sections with the 'banner' class
+.banner.is-secondary{
     background-color: black;
     color: #ddd;
 }
 
 // for a section of a specific type
 
-// primary bg color applied.
+// if "is-primary" is selected on the "BG color" field.
 // You need to include the "is-primary" class selector!
 .is-photo-gallery.is-primary{
     color: pink;
 }
 
-// transparent bg color
-// You don't need the "is-transparent" class selector b/c no background or color styles are applied
+// if "is-transparent" is selected on the "BG color" field.
+// You don't need the "is-transparent" class selector
+// because no background or color styles have been applied
 .is-photo-gallery{
     color: blue;
 }
 
 ```
 
-Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections.
+_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
 
-> **Note** _To change the `background-color`` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with at least two classes. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
-
-
+> **Note** _To change the `background-color` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with the [BG Color](#bg-color) class and at least one other class. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
 
 ## Facebook Id
 String Field that is used for the [Facebook Gallery](Section-Type#facebook-gallery), [Facebook Album](Section-Type#facebook-album), and [Facebook Feed](Section-Type#facebook-feed) section types.
-
 
 ## Youtube Id
 Add a valid Youtube video id to this field to add a youtube video iframe player to [Default](Section-Type#default), [Banner](Section-Type#banner), [Video Left](Section-Type#video-left), and [Video Right](Section-Type#video-right) section types.
@@ -405,7 +409,7 @@ Add a valid Youtube video id to this field to add a youtube video iframe player 
 The responsive `youtube-container` class is applied maintaining a HD (16x9) ratio.
 
 | Section Type | Youtube Player Implementation
-|:-------------:|:-------------:|:---:
+|:-------------:|:-------------:
 | `default`     | Displayed between [body](#body) and [title](#title)
 | `banner`      | Displayed between [body](#body) and [title](#title)
 | `video-left`  | Displayed in column to left of section content column on screens tablet and larger (768px)
@@ -424,5 +428,5 @@ Dropdown field that adds the selected responsive helper class to the section to 
 | is-hidden-tablet-only | visible | hidden | visible | visible
 | is-hidden-desktop-only | visible | visible | hidden | visible
 
-### **PROTIP**_These responsive helper classes can be added to any html element on the website._
+### **PROTIP->**_These responsive helper classes can be added to any html element on the website._
 

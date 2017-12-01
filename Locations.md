@@ -62,7 +62,7 @@ Latitude of location used for placing [marker](https://developers.google.com/map
 ## Longitude
 Longitude of location used for placing [marker](https://developers.google.com/maps/documentation/javascript/markers) on a [Google Map](https://developers.google.com/maps/documentation/javascript/).
 
-### **PROTIP** _An easy way to find the coordinates is to get them from the address bar in the browser when viewing the location in google maps. latitude is the first number and longitude is the second._
+### **PROTIP->** _An easy way to find the coordinates is to get them from the address bar in the browser when viewing the location in google maps. latitude is the first number and longitude is the second._
 
 ![Google Map Coordinates](https://flux.modiphy.com/api/196?img=coordinates)
 

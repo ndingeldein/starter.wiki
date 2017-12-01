@@ -161,7 +161,7 @@ Visit the [Page Type](Page-Type) page to view the different page types available
 ## Content
 Dropdown field that specifies a collection that contains extra page content such as [Sections](Page-Type#section), [Blog](Page-Type#blog), or an [Accordion](Page-Type#accordion).
 
-### **PROTIP** _When you are creating a page of a type that requires the content field, **create the content collection first** so you can specifiy the [Page Type](#type) and Content collection at the same time._
+### **PROTIP->** _When you are creating a page of a type that requires the content field, **create the content collection first** so you can specifiy the [Page Type](#type) and Content collection at the same time._
 
 ## Active
 Toggle button field that specifies whether the page is [active](#activating-pages) and shows in the navigation on the actual website.
