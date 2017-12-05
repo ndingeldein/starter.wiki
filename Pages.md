@@ -202,7 +202,7 @@ Contains the Youtube playlist id for the [Vlog](Page-Type#vlog) page type.
 ## Scripts
 Text multiline field used to add javascript to a specific page. Outputted at the bottom of the page just above the closing `</body>` tag.
 
-example...
+#### Scripts Example
 ``` html
 <script>
 // facebook pixel events
