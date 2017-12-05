@@ -388,16 +388,20 @@ for sections with `section` class
 for sections with `banner` class
 ``` css
 
-.section.is-primary {
+.banner.is-primary {
   background-color: #222;
 }
 
-.section.is-secondary {
+.banner.is-secondary {
   background-color: #444;
 }
 
-.section.is-tertiary {
+.banner.is-tertiary {
   background-color: #aaa;
+}
+
+.banner.is-primary, .banner.is-secondary, .banner.is-tertiary {
+  color: #fff;
 }
 
 ```
