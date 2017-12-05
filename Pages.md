@@ -200,7 +200,7 @@ String Field that is used for the [Facebook Gallery](Page-Type#facebook-gallery)
 Contains the Youtube playlist id for the [Vlog](Page-Type#vlog) page type.
 
 ## Scripts
-Text multiline field used to add javascript to a specific page. I added to the bottom of the page just above the closing `</body>` tag.
+Text multiline field used to add javascript to a specific page. Outputted at the bottom of the page just above the closing `</body>` tag.
 
 example...
 ``` html
