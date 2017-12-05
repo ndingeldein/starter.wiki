@@ -27,6 +27,7 @@
     - [Always Show Scroll Nav](#always-show-scroll-nav)
     - [Facebook Id](#facebook-id)
     - [Youtube Id](#youtube-id)
+    - [Scripts](#scripts)
 - [Landing Page Fields](#landing-page-fields)
     - [Form](#form)
     - [Form Title](#form-title)
@@ -197,6 +198,19 @@ String Field that is used for the [Facebook Gallery](Page-Type#facebook-gallery)
 
 ## Youtube Id
 Contains the Youtube playlist id for the [Vlog](Page-Type#vlog) page type.
+
+## Scripts
+Text multiline field used to add javascript to a specific page. I added to the bottom of the page just above the closing `</body>` tag.
+
+example...
+``` html
+<script>
+// facebook pixel events
+fbq('track', 'ViewContent');
+</script>
+```
+
+> **Note:** _You need to explicitly add the `<script></script>` tags with the javascript. This allows you to add mutliple script blocks as well as third party scripts._
 
 # Landing Page Fields
 These are the extra fields that pertain only to [Landing Pages](Landing-Pages).

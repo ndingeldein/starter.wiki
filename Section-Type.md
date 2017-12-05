@@ -14,7 +14,7 @@ Sections will have a class of `section` or `banner` depending on the type. The f
 
 The `banner` class is used for all the _Banner_ types and the _Hero_ types. The main difference between the two types is the titles that are used. Sections with the `section` class have `section-titles` and sections with the `banner` class use `banner-titles`.
 
-All sections will add a [background image](Sections#bg-image) and background image cover if a background image is uploaded.
+All sections will add a [background image](Sections#bg-image) and [background image cover](#bg-image-cover) if a background image is uploaded.
 
 You can learn more about the section [title](Sections#title) field on the [Sections](Sections) page or view the [Banner](#banner) section type for a more detailed explanation of the [Banner Title](#banner-title).
 
@@ -142,7 +142,9 @@ Example of the HTML for a [section](Sections) with the default type.
 Consult the [Sections](Sections) page for a more detailed description on how each field is used and what styles and HTML are added for each.
 
 ## Default Section CSS
-This is the CSS that is applied to all the sections with a `section` class.
+This is the CSS that is applied to all the sections  with a `section` class.
+
+### Section Element CSS
 
 ``` css
 
@@ -176,6 +178,8 @@ If you notice there are only styles for the top and bottom padding gradually inc
 
 _Please view the [Sections](Sections) to see whether the `section` or `banner` class is used for specific sections._
 
+### Section BG Image
+View the [BG Image field](Sections#BG-Image) reference on the [Sections](Sections) page.
 
 **Note** _On non [Landing Page](Landing-Pages) websites the default section will vary depending on the design._
 
@@ -318,11 +322,11 @@ Banner section with class `banner`, `is-medium`, and `is-banner-medium`.
 ```
 This will simply double the padding of `1em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
 
+_Please view [BG color section field](Sections#BG-color) for a reference on how to change the background color of sections._
+
 > **Note** _The selector uses both the `banner` and `is-medium` classes to apply the style.__
 
 > **Note** _If the banner is the first section then a scroll arrow will be added beneath the content._
-
-> **Note** _Please view [BG color section field](Sections#BG-color) for the css reference._
 
 # Banner Fullheight
 Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`. This banner type will set the height to 100% of the viewport height at destop widths (1024px) and above.

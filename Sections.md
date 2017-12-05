@@ -266,7 +266,7 @@ Optional image that is displayed above the title in most [Section Types](Section
 Optional background image for section.
 
 ### BG Image Implementation
-The background image element is only added if an image is uploaded. If an image is found then a background image element and a background image cover element are added.
+The background image element is only added if an image is uploaded. If an image is found then a background image element and a [background image cover](#bg-image-cover) element are added.
 
 Sections with `section` class.
 ``` html
@@ -326,7 +326,7 @@ The background image uses `is-bg-cover`, `is-bg-center`, `is-overlay` helper cla
 
 > **Note** _These styles can be overwritten in the [Custom CSS](CSS-&-Fonts#custom-css)._
 
-> **Note** _The background image also has the `background-repeate: no-repeat` applied by default._
+> **Note** _The background image also has the `background-repeat: no-repeat` applied by default._
 
 > **Note** _These helper classes can be used on any element on the website._
 
@@ -337,12 +337,12 @@ If a [background image](#bg-image) is found then a background cover element is a
 
 // for sections with the 'section' class
 .section-bg-cover{
-    background-color: rgba(0,0,0,.85);
+    background-color: rgba(0,0,0,0.85);
 }
 
 // for sections with 'banner' class
 .banner-bg-cover{
-    background-color: rgba(255,255,255,.75);
+    background-color: rgba(255,255,255,0.75);
 }
 
 ```
@@ -360,9 +360,54 @@ You have the following choices:
 - `is-secondary`
 - `is-tertiary`
 
-Your selection will apply the corresponding class to the section. Will default to `is-transparent`. Any option other than `is-transparent` will change the font color to white.
+Your selection will apply the corresponding class to the section. Will default to `is-transparent`. Any option other than `is-transparent` will **change the font color to white**.
+
+### Default BG Color CSS
+
+for sections with `section` class
+``` css
+
+.section.is-primary {
+  background-color: #222;
+}
+
+.section.is-secondary {
+  background-color: #444;
+}
+
+.section.is-tertiary {
+  background-color: #aaa;
+}
+
+.section.is-primary, .section.is-secondary, .section.is-tertiary {
+  color: #fff;
+}
+
+```
+
+for sections with `banner` class
+``` css
+
+.section.is-primary {
+  background-color: #222;
+}
+
+.section.is-secondary {
+  background-color: #444;
+}
+
+.section.is-tertiary {
+  background-color: #aaa;
+}
+
+```
+
 
 > **Note** _If `is-transparent` is selected no styles are actually applied._
+
+> **Note** _On [Landing Pages] these are the defaults but for websites these colors will be determined by the design._
+
+### Updating BG Color CSS
 
 The primary, secondary, and tertiary colors are determined by the design but can be overwritten...
 ``` css
