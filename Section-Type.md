@@ -3,20 +3,20 @@ Listed below are the default section types that are available with sites that ar
 With each section type you will find the following...
 - A brief description
 - Directions for setting up a [Section](Sections) of that [Type](Sections#type)
-- A link to an example on [http://starter.modiphy.com]
+- A link to an example on <http://starter.modiphy.com>
 
 > **Note** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
 
 > **Note** _Custom section types can be added to sites on an individual basis._
 
 # Sections and Banners explained
-Sections will have a class of `section` or `banner` depending on the type. The following table declares what class each section type has as well as wether the [image][Sections#image], [youtube id](Sections#youtube-id), and [body](Sections#body) fields are utilized.
+Sections will have a class of `section` or `banner` depending on the type. The following table declares what class each section type has as well as whether the [image](Sections#image), [youtube id](Sections#youtube-id), and [body](Sections#body) fields are utilized.
 
 The `banner` class is used for all the _Banner_ types and the _Hero_ types. The main difference between the two types is the titles that are used. Sections with the `section` class have `section-titles` and sections with the `banner` class use `banner-titles`.
 
 All sections will add a [background image](Sections#bg-image) and background image cover if a background image is uploaded.
 
-You can learn more about the section [title](Sections#title) field on the [Sections] page or view the [Banner](#banner) section type for a more detailed explanation of the [Banner Title](#banner-title).
+You can learn more about the section [title](Sections#title) field on the [Sections](Sections) page or view the [Banner](#banner) section type for a more detailed explanation of the [Banner Title](#banner-title).
 
 ## Table
 | Type | Section Class | Type Class | Can Display Image | Can Have Video | Has Body
@@ -24,7 +24,7 @@ You can learn more about the section [title](Sections#title) field on the [Secti
 | Default | section | is-default | yes | yes | yes
 | Page HTML | section | is-page-html | no | no | no
 | Image Series | section | is-image-series | yes | no | yes
-| Banner | is-default | banner | is-banner | yes | yes | yes
+| Banner | banner | is-banner | yes | yes | yes
 | Banner Medium | banner | is-banner-medium | yes | yes | yes
 | Banner Fullheight | banner | is-banner-fullheight | yes | yes | yes
 | Hero Video | section | is-hero-video | yes | yes | yes
@@ -174,6 +174,9 @@ This is the CSS that is applied to all the sections with a `section` class.
 
 If you notice there are only styles for the top and bottom padding gradually increasing with the screen size along with the the sections' having a `text-align: center` on mobile screen sizes.
 
+_Please view the [Sections](Sections) to see whether the `section` or `banner` class is used for specific sections._
+
+
 **Note** _On non [Landing Page](Landing-Pages) websites the default section will vary depending on the design._
 
 # Page HTML
@@ -204,7 +207,7 @@ The `banner` html is similar to the [default](#default) type but replacing the c
 <section class="section section-1234 is-transparent is-default is-section-name view-check">
 
 ``` html   
-<section class="banner is-transparent section-1234 is-banner is-{{ str_slug($section->name) }} view-check {{ $size }}"> 
+<section class="banner is-transparent section-1234 is-banner is-section-name view-check">
     <!-- if there BG Image field is used -->
     <div class="banner-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
     <div class="banner-image-cover is-overlay"></div>
@@ -318,6 +321,8 @@ This will simply double the padding of `1em` set in the normal [banner CSS](#ban
 > **Note** _The selector uses both the `banner` and `is-medium` classes to apply the style.__
 
 > **Note** _If the banner is the first section then a scroll arrow will be added beneath the content._
+
+> **Note** _Please view [BG color section field](Sections#BG-color) for the css reference._
 
 # Banner Fullheight
 Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`. This banner type will set the height to 100% of the viewport height at destop widths (1024px) and above.
