@@ -206,7 +206,7 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save.
 
 # Banner
-The `banner` type has a class of 'banner' and 'is-banner'.
+The `banner` type has a class of `banner` and `is-banner`.
 
 ## Banner HTML
 The `banner` html is similar to the [default](#default) type but replacing the classes `section-` prefix with `banner-`.
@@ -306,7 +306,7 @@ Another difference between the `section` and `banner` section class types is the
 
 ```
 
-The the padding of the `banner` will increase as the size of the `banner-title` increases. Applying the padding on the `banner-content` element instead of the `banner-title` allows for more design customization.
+The padding of the `banner` will increase as the size of the `banner-title` increases. Applying the padding on the `banner-content` element instead of the `banner-title` allows for more design customization.
 
 If you want to increase the size of the 'banner-title' then you should add styles for both the `banner-title` and `banner-content` in the [custom css](CSS-&-Fonts#custom-css).
 
