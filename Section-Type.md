@@ -10,43 +10,45 @@ With each section type you will find the following...
 > **Note** _Custom section types can be added to sites on an individual basis._
 
 # Sections and Banners explained
-Sections will have a class of `section` or `banner` depending on the type. The following table declares what class each section type has as well as whether the [image](Sections#image), [youtube id](Sections#youtube-id), and [body](Sections#body) fields are utilized.
+All Sections have a class of `section` and some sections have a class of `banner` depending on the type. The following table declares which section types have the `banner` class as well as whether the [image](Sections#image), [youtube id](Sections#youtube-id), and [body](Sections#body) fields are utilized.
 
-The `banner` class is used for all the _Banner_ types and the _Hero_ types. The main difference between the two types is the titles that are used. Sections with the `section` class have `section-titles` and sections with the `banner` class use `banner-titles`.
+The `banner` class is used for all the _Banner_ types and the _Hero_ types. Sections with the `section` class have `section-titles` and sections with the `banner` class use `banner-titles`. Sections with `banner class` will have centered content on all breakpoints where other sections' content is only centered on mobile screen sizes (lesss than 768px).
+
+The top and bottom padding of a `banner` section is based on the font size of the banner title.
 
 All sections will add a [background image](Sections#bg-image) and [background image cover](#bg-image-cover) if a background image is uploaded.
 
 You can learn more about the section [title](Sections#title) field on the [Sections](Sections) page or view the [Banner](#banner) section type for a more detailed explanation of the [Banner Title](#banner-title).
 
 ## Table
-| Type | Section Class | Type Class | Can Display Image | Can Have Video | Has Body
+| Type | Has Banner Class | Type Class | Can Display Image | Can Have Video | Has Body
 |:---|:---:|:---:|:---:|:---:|:---:
-| Default | section | is-default | yes | yes | yes
-| Page HTML | section | is-page-html | no | no | no
-| Image Series | section | is-image-series | yes | no | yes
-| Banner | banner | is-banner | yes | yes | yes
-| Banner Medium | banner | is-banner-medium | yes | yes | yes
-| Banner Fullheight | banner | is-banner-fullheight | yes | yes | yes
-| Hero Video | section | is-hero-video | yes | yes | yes
-| Hero Image Series | banner | is-hero-image-series | yes | no | yes
-| Hero Image Tag Series | banner | is-hero-image-tag-series | no | no | yes
-| Hero Custom | banner | is-hero-custom | maybe | maybe | maybe
+| Default | not banner | is-default | yes image | yes video | yes body
+| Page HTML | not banner | is-page-html | no image | no video | no body
+| Image Series | not banner | is-image-series | yes image | no video | yes body
+| Banner | banner | is-banner | yes image | yes video | yes body
+| Banner Medium | banner | is-banner-medium | yes image | yes video | yes body
+| Banner Fullheight | banner | is-banner-fullheight | yes image | yes video | yes body
+| Hero Video | not banner | is-hero-video | yes image | yes video | yes body
+| Hero Image Series | banner | is-hero-image-series | yes image | no video | yes body
+| Hero Image Tag Series | banner | is-hero-image-tag-series | no image | no video | yes body
+| Hero Custom | banner | is-hero-custom | maybe image | maybe video | maybe body
 
 | Type | Section Class | Type Class | Can Display Image | Can Have Video | Has Body
 |:---|:---:|:---:|:---:|:---:|:---:
-| Image Left | section | is-image-left | yes | no | yes
-| Image Right | section | is-image-right | yes | no | yes
-| Image Right Series | section | is-image-right-series | no | yes | yes
-| Image Left Series | section | is-image-left-series | no | yes | yes
-| Facebook Feed | section | is-facebook-feed | yes | no | yes
-| Facebook Album | section | is-facebook-album | yes | no | yes
-| Grid 2 Column | section | is-grid-2-column | yes | no | yes
-| Grid 3 Column | section | is-grid-3-column | yes | no | yes
-| Grid 4 Column | section | is-grid-4-column | yes | no | yes
-| Accordion | section | is-accordion | yes | no | yes
-| Photo Gallery | section | is-photo-gallery | yes | no | yes
-| Video Left | section | is-video-left | no | yes | yes
-| Video Right | section | is-video-right | no | yes | yes
+| Image Left | not banner | is-image-left | yes image | no video | yes body
+| Image Right | not banner | is-image-right | yes image | no | yes body
+| Image Right Series | not banner | is-image-right-series | no image | yes video | yes body
+| Image Left Series | not banner | is-image-left-series | no image | yes video | yes body
+| Facebook Feed | not banner | is-facebook-feed | yes image | no video | yes body
+| Facebook Album | not banner | is-facebook-album | yes image | no video | yes body
+| Grid 2 Column | not banner | is-grid-2-column | yes image | no video | yes body
+| Grid 3 Column | not banner | is-grid-3-column | yes image | no video | yes body
+| Grid 4 Column | not banner | is-grid-4-column | yes image | no video | yes body
+| Accordion | not banner | is-accordion | yes image | no video | yes body
+| Photo Gallery | not banner | is-photo-gallery image | yes video | no | yes body
+| Video Left | not banner | is-video-left image | no | yes video | yes body
+| Video Right | not banner | is-video-right image | no | yes video | yes body
 
 # Section Types
 - [Default](#default)
@@ -277,6 +279,11 @@ Another difference between the `section` and `banner` section class types is the
 
 ``` css
 
+// resets the padding on banner sections
+.banner.section {
+  padding: 0;
+}
+
 .banner-title, .banner-content {
   font-size: 2rem;
 }
@@ -299,7 +306,31 @@ Another difference between the `section` and `banner` section class types is the
 
 ```
 
-The the padding of the `banner` will increase as the size of the `banner-title` increases. If you want to increase the padding add a `banner-content` style in the [custom css](CSS-&-Fonts#custom-css).
+The the padding of the `banner` will increase as the size of the `banner-title` increases. Applying the padding on the `banner-content` element instead of the `banner-title` allows for more design customization.
+
+If you want to increase the size of the 'banner-title' then you should add styles for both the `banner-title` and `banner-content` in the [custom css](CSS-&-Fonts#custom-css).
+
+``` css
+
+.banner-title, .banner-content {
+  font-size: 3rem;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-title, .banner-content {
+    font-size: 5rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .banner-title, .banner-content {
+    font-size: 6rem;
+  }
+}
+
+```
+
+If you want to increase the padding add a `banner-content` style in the [custom css](CSS-&-Fonts#custom-css).
 
 ``` css
 
@@ -323,6 +354,8 @@ Banner section with class `banner`, `is-medium`, and `is-banner-medium`.
 This will simply double the padding of `1em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
 
 _Please view [BG color section field](Sections#BG-color) for a reference on how to change the background color of sections._
+
+_Please view [Section Title](Sections#title-css) for a reference on how to the color styles are applied._
 
 > **Note** _The selector uses both the `banner` and `is-medium` classes to apply the style.__
 
