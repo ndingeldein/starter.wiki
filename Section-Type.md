@@ -304,11 +304,26 @@ Another difference between the `section` and `banner` section class types is the
   padding: 1em 0;
 }
 
+.banner-title {
+  line-height: 1em;
+  text-transform: uppercase;
+}
+
+.is-primary .banner-title, .is-secondary .banner-title, .is-tertiary .banner-title {
+  color: inherit;
+}
+
+.banner-title:not(:last-child) {
+  margin-bottom: 0.125em;
+}
+
 ```
 
 The padding of the `banner` will increase as the size of the `banner-title` increases. Applying the padding on the `banner-content` element instead of the `banner-title` allows for more design customization.
 
-If you want to increase the size of the 'banner-title' then you should add styles for both the `banner-title` and `banner-content` in the [custom css](CSS-&-Fonts#custom-css).
+If you want to increase the size of the `banner-title` then you should add styles for both the `banner-title` and `banner-content` in the [custom css](CSS-&-Fonts#custom-css).
+
+_Please view [Section Title](Sections#title-css) and [Section BG Color](Sections#bg-color) for a reference on how the color styles are applied._
 
 ``` css
 
@@ -347,15 +362,13 @@ Banner section with class `banner`, `is-medium`, and `is-banner-medium`.
 ``` css
 
 .banner.is-medium .banner-content {
-  padding: 2em 0;
+  padding: 3em 0;
 }
 
 ```
-This will simply double the padding of `1em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
+This will simply increase the padding to `3em` from `1em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
 
 _Please view [BG color section field](Sections#BG-color) for a reference on how to change the background color of sections._
-
-_Please view [Section Title](Sections#title-css) for a reference on how to the color styles are applied._
 
 > **Note** _The selector uses both the `banner` and `is-medium` classes to apply the style.__
 
@@ -367,8 +380,8 @@ Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`.
 ## Banner Fullheight CSS
 ``` css
 
-.banner.is-fullheight {
-  padding: 2em 0;
+.banner.is-fullheight .banner-content {
+  padding: 3em 0;
 }
 
 @media screen and (min-width: 1024px) {
@@ -386,7 +399,7 @@ Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`.
 
 ```
 
-Notice on screen sizes below 1024px the padding is set to the same as the [banenr medium css](#banner-medium-css). The breakpoint added at 1024px sets the heigth 100% of the viewport height and aligns the content verticaly.
+Notice on screen sizes below 1024px the padding is set to the same as the [banner medium css](#banner-medium-css). The breakpoint added at 1024px sets the heigth 100% of the viewport height and aligns the content verticaly.
 
 There is actually some more CSS that is included to so fullheight sections that are the first section on the page can work with the fixed header/nav.
 

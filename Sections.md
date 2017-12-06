@@ -176,7 +176,7 @@ Sections with `banner` class
 
 ```
 
-The 'banner-title' class adds a smaller `margin-bottom` and sets `text-transform` to `uppercase`. The content of a section with the `banner` class is centered. 
+The `banner-title` class adds a smaller `margin-bottom` and sets `text-transform` to `uppercase`. The content of a section with the `banner` class is centered. 
 
 _Please view the [Banner Section Type](Section-Type#banner) for a reference on sections with the `banner` class._
 
