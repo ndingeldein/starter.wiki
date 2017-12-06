@@ -4,7 +4,7 @@ Steps to create a [section page](Page-Type#section) can be found [here](Page-Typ
 
 Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used as well as various class names applied to the section elements.
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
 # On This Page
 - [Section Fields](#section-fields)    
@@ -95,7 +95,7 @@ You can change the number of title fields in the [Collection Edit View](Flux-CMS
 ### Title Element and Classes
 The title class is determined by wheter the section has the `section` or `banner` class. The `section` and `banner` classes give the designer the ability to have different styles for each category of section.
 
-If section has class `section`
+Sections without `banner` class.
 ``` html
 <h2 class="section-title">
     <span class="section-title-text section-title-text-1 is-block">
@@ -107,7 +107,7 @@ If section has class `section`
 </h2>
 ```
 
-If section has class `banner`
+Sections with `banner` class.
 ``` html
 <h2 class="banner-title">
     <span class="banner-title-text banner-title-text-1 is-block">
@@ -119,17 +119,92 @@ If section has class `banner`
 </h2>
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
-### Title Styles
+_Please view the [Banner Section Type](Section-Type#banner) for a complete reference on sections with the `banner` class._
+
+### Title CSS
 The title color by default inherits color from the section element which is determined by the [background color](#bg-color).
+
+Sections without 'banner' class
+``` css
+
+.section-title {
+  line-height: 1em;
+  font-size: 2rem;
+}
+
+.is-primary .section-title, .is-secondary .section-title, .is-tertiary .section-title {
+  color: inherit;
+}
+
+// only set margin if not last child
+.section-title:not(:last-child) {
+  margin-bottom: 0.25em;
+}
+
+@media screen and (min-width: 768px) {
+  .section-title {
+    font-size: 3rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .section-title {
+    font-size: 3.5rem;
+  }
+}
+
+```
+
+Sections with 'banner' class
+``` css
+
+.banner-title {
+  line-height: 1em;
+  text-transform: uppercase;
+}
+
+.is-primary .banner-title, .is-secondary .banner-title, .is-tertiary .banner-title {
+  color: inherit;
+}
+
+// only set margin if not last child
+.banner-title:not(:last-child) {
+  margin-bottom: 0.125em;
+}
+
+```
+
+The 'banner-title' class adds a smaller `margin-bottom` and sets `text-transform` to `uppercase`. The content of a section with the `banner` class is centered. 
+
+_Please view the [Banner Section Type](Section-Type#banner) for a reference on sections with the `banner` class._
+
+Notice if the [BG Color](#bg-color) field is set to any value other than `is-transparent` then the `section-title` **color property** will explicitly be set to `inherit`.
+
+``` css
+
+.is-primary .section-title, .is-secondary .section-title, .is-tertiary .section-title {
+  color: inherit;
+}
+
+```
+
+The [default BG Color CSS](#default-BG-Color-CSS) sets the **color property** of sections with a [BG Color](#bg-color) of 'is-primary', 'is-secondary', or 'is-tertiary' to **white**.
+
 
 Title styles can be overwritten...
 ``` css
 
-// for sections with the 'section' class
+// for sections without 'banner' class
 .section-title{
     color: red;
+}
+
+// set 'is-tertiary' sections title color instead of inheriting
+// from section element
+.is-tertiary .section-title{
+  color: black;
 }
 
 .section-title-text-1{
@@ -151,7 +226,8 @@ Title styles can be overwritten...
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
+
 
 ## Body
 Rich Text field that is displayed only if this field is not empty. Almost all the section types can utilize this field.
@@ -159,7 +235,7 @@ Rich Text field that is displayed only if this field is not empty. Almost all th
 The [default](Section-Type#default) implementation is to display this beneath [title](#title).
 
 ### Section Body Element
-Sections with `section` class.
+Sections without `banner` class.
 ``` html
 
 <div class="section-body content">
@@ -179,13 +255,21 @@ Sections with `banner` class.
 
 ### Section Body Styles
 
-Sections with `section` class...
+Sections without `banner` class...
 ``` css
+
+// removes some of the margin below the title only if
+// section body is sibling
+// https://www.w3schools.com/cssref/sel_element_pluss.asp
+.section-title + .section-body {
+  margin-top: -0.375em;
+}
 
 .section-body{
   font-size: 1rem;
 }
 
+// only set margin if not last child
 .section-body:not(:last-child){
     margin-bottom: 1.25em;
 }
@@ -201,6 +285,7 @@ Sections with `section` class...
 Sections with `banner` class...
 ``` css
 
+// text is centered
 .banner-body {
   max-width: 700px;
   margin: 0 auto;
@@ -232,7 +317,7 @@ The section button uses the default [button](Button) styles.  If the [BG Color](
 
 ``` css
 
-// for sections with the 'section' class
+// for sections without 'banner' class
 .section-button{
     font-size: 2em;
 }
@@ -260,7 +345,7 @@ Optional image that is displayed above the title in most [Section Types](Section
 </figure>
 ```
 
-> **Note** _The *image* and *figure* element always have the same class no matter if section has `section` or `banner` class._
+> **Note** _The *image* and *figure* element always have the same class no matter if section has `banner` class or not._
 
 ## BG Image
 Optional background image for section.
@@ -268,7 +353,7 @@ Optional background image for section.
 ### BG Image Implementation
 The background image element is only added if an image is uploaded. If an image is found then a background image element and a [background image cover](#bg-image-cover) element are added.
 
-Sections with `section` class.
+Sections without `banner` class.
 ``` html
 
 <div class="section-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
@@ -284,18 +369,18 @@ Sections with `banner` class.
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
 #### BG Image Class
-The CSS class of the [background image](#bg-image) element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class of `section` or `banner`.
+The CSS class of the [background image](#bg-image) element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class `banner` or not.
 
-| Section Class | BG Image Class | BG Image Cover Class
+| Class | BG Image Class | BG Image Cover Class
 |:-------------:|:-------------:|:---:
-| `section`      | `section-bg` | `section-bg-cover`
-| `banner`      | `banner-bg`   | `banner-bg-cover`
+| `section`     | `section-bg` | `section-bg-cover`
+| `section banner` | `banner-bg`   | `banner-bg-cover`
 
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
 
 #### BG Image Styles
@@ -335,7 +420,7 @@ If a [background image](#bg-image) is found then a background cover element is a
 
 ``` css
 
-// for sections with the 'section' class
+// for sections without 'banner' class
 .section-bg-cover{
     background-color: rgba(0,0,0,0.85);
 }
@@ -347,7 +432,7 @@ If a [background image](#bg-image) is found then a background cover element is a
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
 
 ## BG Color
@@ -364,7 +449,6 @@ Your selection will apply the corresponding class to the section. Will default t
 
 ### Default BG Color CSS
 
-for sections with `section` class
 ``` css
 
 .section.is-primary {
@@ -385,47 +469,21 @@ for sections with `section` class
 
 ```
 
-for sections with `banner` class
-``` css
-
-.banner.is-primary {
-  background-color: #222;
-}
-
-.banner.is-secondary {
-  background-color: #444;
-}
-
-.banner.is-tertiary {
-  background-color: #aaa;
-}
-
-.banner.is-primary, .banner.is-secondary, .banner.is-tertiary {
-  color: #fff;
-}
-
-```
-
 
 > **Note** _If `is-transparent` is selected no styles are actually applied._
 
 > **Note** _On [Landing Pages] these are the defaults but for websites these colors will be determined by the design._
 
+> **Note** _Sections with `banner` class also have `section` class and will apply these same styles unless overwritten with another style._
+
 ### Updating BG Color CSS
 
 The primary, secondary, and tertiary colors are determined by the design but can be overwritten...
 ``` css
-// for sections with the 'section' class
 
 .section.is-primary{
     background-color: red;
     color: yellow;
-}
-
-// for sections with the 'banner' class
-.banner.is-secondary{
-    background-color: black;
-    color: #ddd;
 }
 
 // for a section of a specific type
@@ -445,7 +503,7 @@ The primary, secondary, and tertiary colors are determined by the design but can
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `section` or `banner` class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
 
 > **Note** _To change the `background-color` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with the [BG Color](#bg-color) class and at least one other class. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
 
