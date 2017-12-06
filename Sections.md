@@ -4,7 +4,7 @@ Steps to create a [section page](Page-Type#section) can be found [here](Page-Typ
 
 Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used as well as various class names applied to the section elements.
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
 
 # On This Page
 - [Section Fields](#section-fields)    
@@ -119,14 +119,14 @@ Sections with `banner` class.
 </h2>
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
 
 _Please view the [Banner Section Type](Section-Type#banner) for a complete reference on sections with the `banner` class._
 
 ### Title CSS
 The title color by default inherits color from the section element which is determined by the [background color](#bg-color).
 
-Sections without 'banner' class
+Sections without `banner` class
 ``` css
 
 .section-title {
@@ -157,7 +157,7 @@ Sections without 'banner' class
 
 ```
 
-Sections with 'banner' class
+Sections with `banner` class
 ``` css
 
 .banner-title {
