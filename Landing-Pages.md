@@ -785,8 +785,6 @@ The [html](#) in the [form](#form) field will be used instead of the [extra body
 
 *Please view the [column right section type](Section-Type#column-right) for reference.*
 
-> **Note:** _The Section Form section does not have any extra styles applied by the template but it does have a class of `is-form-section` as well as add some class names with a `form-section-` prefix._
-
 ``` html
 
 <section class="section is-form-section is-column-right is-primary section-1">
@@ -821,6 +819,11 @@ The [html](#) in the [form](#form) field will be used instead of the [extra body
 
 ```
 Notice the extra classes added with the `form-section-` prefix.
+
+*Please view the [section-form CSS](#section-form-css) to see the styles applied to the container for the [form iframe](#form)*
+
+> **Note:** _The Section Form section does not have any extra styles applied by the template but it does have a class of `is-form-section` as well as add some class names with a `form-section-` prefix._
+
 
 ## Landing Page Content
 Landing Page body content is determined by the [page type](Pages#type) and [page content](Pages#content) fields of the page. In almost all cases the [page type](Pages#type) will either be [default](Page-Type#default) or [section](Page-Type#section).
