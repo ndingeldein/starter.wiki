@@ -837,6 +837,6 @@ Landing Page body content is determined by the [page type](Pages#type) and [page
 ## Landing Page Footer
 The landing pages footer consists of a [Copyright](Copyright).  The copyright text for landing pages is determined by the website name instead of the website's organization's legal name.
 
-The code will search for the string '- Landing Pages' and remove it. A website with the name `Back to the Future - Landing Pages` will have copyright text of 'Back to the Future'. 
+The code will search for the string '- Landing Pages' and remove it. A website with the name `Back to the Future - Landing Pages` will have copyright text of `Back to the Future`. 
 
 **Note** _The string is case sensitive and has to be an exact match to be removed._
