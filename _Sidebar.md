@@ -1,6 +1,7 @@
 # [Home](Home)
 
 # [Refresh](Refresh)
+# [Sections](Sections)
 
 # [Flux CMS Basics](Flux-CMS-Basics)
 - [Views](#views)
@@ -22,6 +23,8 @@
 - [Pages](Pages)
     + [Page Type](Page-Type)
     + [Sections](Sections) 
+    + [Section-Type](Section-Type)
+    + [Landing Pages](Landing-Pages)
 - [Assets](Assets)
 - [CSS](CSS-&-Fonts#css)
 - [Uploads](Uploads)

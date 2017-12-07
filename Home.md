@@ -9,6 +9,7 @@ Here is where we maintain the current set up and structure for the websites in t
 - [Page Types](Page-Type) - Reference for creating different page types including [blog](Page-Type#blog), [events](Page-Type#events), [team](Page-Type#team), [facebook feed](Page-Type#facebook-feed), etc.
 - [Sections](Sections) - Reference for all the sections fields including the CSS classes thar are applied.
 - [Section Types](Section-Type) - Reference for creating different section types including [image series](Section-Type#image-series), [facebook album](Section-Type#facebook-album), [hero image tag series](Section-Type#hero-image-tag-series), [banner](Page-Type#banner), etc.
+- [Landing Pages](Landing-Pages) - Reference for the landing page fields and implementation.
 
 # A few things that this guide will cover...
 - A review of [Flux CMS Basics](Flux-CMS-Basics).
