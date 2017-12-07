@@ -27,7 +27,7 @@ With each page type section you will find the following...
 # Default
 The default page layout will vary from site to site based on the design that has been implemented but usually consists of the following...
 
-- 
+- [Banner](Banner) area at the top with an background image and [page title](Pages#title).
 - [Breadcrumbs](Breadcrumbs) underneath the banner area
 - HTML page content that is read in from the [Rich Text Editor](Pages#rich-text-editor) field from the corresponding item.
 - A [Page Nav](Page-Nav) will be displayed if this page has subnavitems. The layout of the Page Nav is determined by the [Page Nav Type](Website-Settings#page-nav-type) setting in the [Website Settings](Website-Settings) collection.
@@ -46,11 +46,14 @@ The section page type allows you to create a [Page](Pages) made of [sections](Se
     - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
     - Click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Section [default](Flux-CMS-Basics#default) fields.
     - Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) on the [content field](Sections#content) and then click save.
+    - if the page you are creating is in a [Landing Pages](Landing-Pages) website then click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Landing Page Section Fields [default](Flux-CMS-Basics#default).
     - Click Save on the collection.
 2. Create a new page or select an existing page in the [CMS](Flux-CMS-Basics#cms) that you want to make a section page.
     - Select `section` in the [Type](Pages#type) dropdown field.
     - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
     - Click Save.
+
+**Note** _Landing Pages have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
 
 **Note** _The [Home Page Sections](Basic-Collections#home-page-sections) collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
 

@@ -111,6 +111,8 @@ Since the collections within the Pages collection are of the type `HTML Pages` a
 
 > **Note:** _This affects not only the navigation text in the header but other places where a nav is generated on the website such as the [Page Nav](Page-Nav)_ or a side navigation.
 
+> **Note:** _The [link text](Landing-Pages#link-text) field on [landing pages](Landing Pages) has a different implementation._
+
 ## Link Url
 Allows you to override the [page url](#page-urls) that is generated with another url.
 

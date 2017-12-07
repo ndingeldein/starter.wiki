@@ -2,26 +2,26 @@ The Basic Collections are the default collections that the website code is looki
 
 # On This Page
 - [Basic Collections Wiki Pages](#basic-collections-wiki-pages)
-- [Creating Basic Collections](#creating-basic-collections)
+- [Creating Basic Collections](#creating-basic-collections) - **Sites are not created with a template that adds the Basic Collections automatically.**
 
 # Basic Collections Wiki Pages
 Here you can find links to the individual wiki pages for each Basic Collection along with a brief description.
 
-* Denotes a [Landing Page](Landing-Page) basic collection.
+**LP** _Denotes a [Landing Pages](Landing-Pages) basic collection._
 
-- *[Settings](Website-Settings)
-- *[Pages](Pages) - Holds the items
+- **LP** [Settings](Website-Settings)
+- **LP** [Pages](Pages) - No items parent collection for the HTML pages.
     - [Navigation](Pages#navigation) - Main Navigation
     - [Secondary Navigation](Pages#secondary-navigation) - Secondary Navigation
-    - *[Free-Standing Pages](Page#free-standing-pages) - contains pages that should not appear in the navigation
-- *[Assets](Assets) - images such as the logo, watermark, etc
-- *[CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
-- *[Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
+    - **LP** [Free-Standing Pages](Page#free-standing-pages) - contains pages that should not appear in the navigation
+- **LP** [Assets](Assets) - images such as the logo, watermark, etc
+- **LP** [CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
+- **LP** [Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
 - [Locations](Locations) - local business information
 - [Call To Action](Call-To-Action) - main call to action content
 - [Social Media](Social-Media) - Facebook, Twitter, etc
-- *[Banner Images](Banner-Images) - images that appear at top of pages
-- *[Home Page Sections](#home-page-sections) - home page section content and parent collection.
+- **LP** [Banner Images](Banner-Images) - images that appear at top of pages
+- [Home Page Sections](#home-page-sections) - home page section content and parent collection.
 
 ## Home Page Sections
 Usually the home page has a [type](Page-Type) of [section](Page-Type#section) so this collection is already created to make it easier to start adding content to the home page.
@@ -29,24 +29,30 @@ Usually the home page has a [type](Page-Type) of [section](Page-Type#section) so
 You can learn more about creating other pages with [sections](Sections) by creating pages of type [section](Page-Type#section) on the [Page Type](Page-Type) page.
 
 # Creating Basic Collections
-This section will provide the instructions for creating the basic collections. To view the individual wiki pages for a more detailed information please see the [Basic Collections Wiki Pages](#basic-collections-wiki-pages) section.
+
+## Update: Websites and Landing Page websites are now created with basic collections added automatically.
+
+
+<!-- This section will provide the instructions for creating the basic collections. To view the individual wiki pages for a more detailed information please see the [Basic Collections Wiki Pages](#basic-collections-wiki-pages) section.
 
 For each collection there is a type, default, and accessibility listed along with extra instructions to be followed when creating the collection.
 
-> **Note:** _The names for these collections do matter._
+> **Note:** _The names for these collections **do** matter._
 
-- [Settings](#settings)
-- [Pages](#pages)
+**LP** _Denotes a [Landing Pages](Landing-Pages) basic collection._
+
+- **LP** [Settings](#settings)
+- **LP** [Pages](#pages)
     - [Navigation](#navigation)
     - [Secondary Navigation](#secondary-navigation)
-    - [Free-Standing Pages](#free-standing-pages)
-- [Assets](#assets)
-- [CSS](#css)
-- [Uploads](#uploads)
+    - **LP** [Free-Standing Pages](#free-standing-pages)
+- **LP** [Assets](#assets)
+- **LP** [CSS](#css)
+- **LP** [Uploads](#uploads)
 - [Locations](#locations)
 - [Call To Action](#Call-To-Action)
 - [Social Media](#social-media)
-- [Banner Images](#banner-images)
+- **LP** [Banner Images](#banner-images)
 - [Client Image Uploads](#client-image-uploads)
 - [Home Page Sections](#home-page-sections)
 
@@ -183,4 +189,4 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 
 ![Hero](https://flux.modiphy.com/api/196?img=section-content)
 
-> **Note:** _Make sure to click save both on when setting the options on the `Content` field and on the entire collection so the changes will take effect_
+> **Note:** _Make sure to click save both on when setting the options on the `Content` field and on the entire collection so the changes will take effect_ -->
