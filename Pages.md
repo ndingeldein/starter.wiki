@@ -28,14 +28,7 @@
     - [Facebook Id](#facebook-id)
     - [Youtube Id](#youtube-id)
     - [Scripts](#scripts)
-- [Landing Page Fields](#landing-page-fields)
-    - [Form](#form)
-    - [Form Title](#form-title)
-    - [Form Description](#form-description)
-    - [Remarketing Code](#remarketing-code)
-    - [Facebook Pixel Code](#facebook-pixel-code)
-    - [Telephone](#telephone)
-    - [Telephone Title](#telephone-title)
+- [Landing Page Fields](#landing-page-fields)   
 
 # Pages Collection
 No Items collections that contains the other pages collections including but not limited to...

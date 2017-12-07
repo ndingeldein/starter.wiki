@@ -93,7 +93,7 @@ You can change the number of title fields in the [Collection Edit View](Flux-CMS
 2. Click Save on the collection.
 
 ### Title Element and Classes
-The title class is determined by wheter the section has the `section` or `banner` class. The `section` and `banner` classes give the designer the ability to have different styles for each category of section.
+The title class is determined by whether the section has the `section` or `banner` class. The `section` and `banner` classes give the designer the ability to have different styles for each category of section.
 
 Sections without `banner` class.
 ``` html
