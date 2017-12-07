@@ -93,7 +93,7 @@ This is the CSS applied to the container of the form iframe.
 ```
 
 #### Using with page-html section type
-If you create a [page-html](Sections#page-html) section the form will be added similarly in a colum on the right.
+If you create a [page-html](Sections#page-html) section the form will be added similarly in a column on the right.
 
 ### banner-form
 Displays the [featured banner](#featured-banner) above the [form banner](#form-banner).
@@ -114,7 +114,7 @@ the form has errors.
 ```
 
 #### banner-form html
-This is the CSS applied to the container of the form iframe.
+This is the html applied to the container of the [form](#form).
 ``` html
 
 <section class="section banner is-featured-banner is-transparent section-1">
