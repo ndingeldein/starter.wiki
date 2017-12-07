@@ -699,12 +699,12 @@ You can also use the [banner size](Pages#banner-size) page field to adjust the b
             
             <h1 class="banner-title featured-banner-title">
                 <span class="banner-title-text featured-banner-text banner-title-text-1 featured-title-text-1 is-block">
-                    <!--  Banner Title Text---->
+                    <!--  Banner Title Text  -->
                 </span>
             </h1>
             
             <div class="banner-body featured-banner-body content">
-                <!--  Banner Body---->
+                <!--  Banner Body  -->
             </div> 
         </div>
     </div>
@@ -798,18 +798,18 @@ The [html](#) in the [form](#form) field will be used instead of the [extra body
                 <div class="section-content form-section-content">
                     <h1 class="section-title form-section-title">
                         <span class="section-title-text form-section-text section-title-text-1 form-title-text-1 is-block">
-                            <!--  Banner Title Text---->
+                            <!--  Banner Title Text  -->
                         </span>
                     </h1>                   
                     <div class="section-body form-section-body content">
-                        <!--  Banner Body Text---->
+                        <!--  Banner Body Text  -->
                     </div>
                 </div>
             </div>
             <div class="column column-right-column is-7-tablet is-6-desktop">
                 <div class="section-form column-body-right">    
 
-                    <!--  Iframe Form HTML---->                
+                    <!--  Iframe Form HTML  -->                
                     
                 </div>
             </div>
