@@ -208,14 +208,13 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save.
 
 # Banner
-The `banner` type has a class of `banner` and `is-banner`.
+The `banner` type has a class of `section`, `banner` and `is-banner`.
 
 ## Banner HTML
 The `banner` html is similar to the [default](#default) type but replacing the classes `section-` prefix with `banner-`.
-<section class="section section-1234 is-transparent is-default is-section-name view-check">
 
 ``` html   
-<section class="banner is-transparent section-1234 is-banner is-section-name view-check">
+<section class="section banner is-transparent section-1234 is-banner is-section-name view-check">
     <!-- if there BG Image field is used -->
     <div class="banner-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
     <div class="banner-image-cover is-overlay"></div>
@@ -277,7 +276,7 @@ Notice the `section-figure` and `section-image` classes stay the same and that t
 
 
 ## Banner CSS
-Another difference between the `section` and `banner` section class types is the padding of the section is based on the font-size of the `banner-title` and `banner-content`.
+Another difference between `banner` section class types is the padding of the section is based on the font-size of the `banner-title` and `banner-content`.
 
 ``` css
 

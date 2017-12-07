@@ -2,6 +2,11 @@ Landing Pages websites are created with the [Landing Pages Template](http://flux
 
 [Section Pages](Page-Type#section) created on Landing Page websites also have [landng page specifc fields](#landing-page-section-fields) in addition to the normal website [section fields](Sections#section-fields).
 
+Landing Pages websites use the same [assets](Assets) except there is only one logo named `logo` used for all screen sizes.
+
+Just like regular websites landing pages will load in the [custom CSS](Fonts-&-CSS#custom-css).  In addition landing pages will look for a css file in the [CSS collection](CSS-&-Fonts#css) with a matching name based on the [page slug](Pages#page-url). So a landing page with the name `Hot Dog` would look for a css file in the [CSS collection](CSS-&-Fonts#css) with the name `hot-dog`. This allows the designer to apply styles to multiple landing pages by using the [custom CSS](Fonts-&-CSS#custom-css) and to specific pages as well without affecting other landing pages on the same flux website.
+
+
 # On This Page
 
 - [Landing Page Fields](#landing-page-fields)
@@ -93,8 +98,68 @@ If you create a [page-html](Sections#page-html) section the form will be added s
 ### banner-form
 Displays the [featured banner](#featured-banner) above the [form banner](#form-banner).
 
+#### banner-form CSS
+This is the CSS applied to the container of the form iframe.
+``` css
+
+/*
+Adds a negative margin to the bottom to account for 
+the increased height of a form that is needed when 
+the form has errors.
+*/
+.banner-form {
+  margin-bottom: -34px;
+}
+
+```
+
+#### banner-form html
+This is the CSS applied to the container of the form iframe.
+``` html
+
+<section class="section banner is-featured-banner is-transparent section-1">
+    <!--  Featured Banner HTML  -->
+</section>
+
+<section class="section banner is-form-banner is-primary">
+    <!--  Form Banner HTML  -->
+</section>
+
+```
+
+*View the [featured banner](#featured-banner) and the [form banner](#form-banner) implementations for reference.*
+
 ### section-form
 Displays the [form section](#form-section) at the top of the layout instead of the [featured banner](#featured-banner).
+
+#### section-form CSS
+This is the CSS applied to the container of the form iframe.
+``` css
+
+/*
+Adds a negative margin to the bottom to account for 
+the increased height of a form that is needed when 
+the form has errors.
+*/
+.section-form {
+  margin-top: 1rem;
+  margin-bottom: -42px;
+}
+
+/*
+
+on tablet screens and above the the form is displayed
+in a column to the right of the content adding padding-left and removing the margin-top
+ 
+*/
+@media screen and (min-width: 768px) {
+  .section-form {
+    margin-top: 0;
+    padding-left: 10%;
+  }
+}
+
+```
 
 ## Form
 HTML field for Iframe form code corresponding to this specific [Landing Page's](Landing-Pages) call to action.
@@ -305,7 +370,7 @@ Notice it is uses the `is-hidden-touch` helper class which hides the element on 
 
 ```
 
-You can add your own styles to nav links in the [custom css](Fonts-&-CSS#custom-css).
+You can add your own styles to nav links in the [custom CSS](Fonts-&-CSS#custom-css).
 ``` css
 .section-nav-link{
   color: white;
@@ -360,15 +425,20 @@ Notice `header-container` `<div>` element has the container helper class.
   border-bottom: 1px solid #6f6f6f;
 }
 
-// justify-content will align the 'header-left' element to the left edge of the 'header-container' and align the 'header-right' element to the right edge of the 'header-container'
+/* 'justify-content: space-between' will align the 'header-left'
+element to the left edge of the 'header-container' and align the 'header-right' element to the right edge of the 'header-container'
+https://www.w3schools.com/cssref/playit.asp?filename=playcss_justify-content&preval=center
+*/
 .header-container {  
   display: flex;
   justify-content: space-between;
   height: 64px;
 }
 
-// 'align-items' centers its content vertically
-// (in this case the logo)
+/*
+'align-items' centers its content vertically
+(in this case the logo)
+*/
 .header-left {  
   display: flex;
   align-items: center;
@@ -389,7 +459,7 @@ https://www.w3schools.com/css/css3_flexbox.asp#flex-grow
 
 ```
 
-The default height of the header is set to `64px`. You can [change the header height](#changing-landing-page-header-height) by updating the [custom css](Fonts-&-CSS#custom-css).
+The default height of the header is set to `64px`. You can [change the header height](#changing-landing-page-header-height) by updating the [custom CSS](Fonts-&-CSS#custom-css).
 
 ### Landing Page Logo
 Landing Page websites only have one logo displayed at one size used on all screen sizes.  The logo needs to be saved 2x the size of the desired display dimensions. Logo should be uploaded to the [assets](Assets) collection with a name of `logo`.
@@ -407,6 +477,8 @@ Landing Page websites only have one logo displayed at one size used on all scree
 
 Notice the width is set to `131` which is half the width of the image uploaded.
 
+Notice the logo is linked to the form anchor.
+
 #### Landing Page Logo CSS
 ``` css
 
@@ -417,15 +489,187 @@ Notice the width is set to `131` which is half the width of the image uploaded.
 
 ```
 
-Logo is centered vertically within the header and will resize to account for the width of the [landing page info](#landing-mobile-page-info).
+Logo is centered vertically within the header and will resize to account for the width of the [Landing Page Header Info](#landing-page-header-info).
 
-### Landing Mobile Page Info
-The landing page 
+> **Note:** _The header height is not dynamic so if the height of the logo is too tall for the header you will need to [change the header height](#changing-landing-page-header-height) in the css._
 
+### Landing Page Header Info
+Landing Pages header info elements are determined by the [telephone](#telephone), [telephone title](#telephone-title), and [link text](#link-text) fields.
 
-### Mobile Landing Page Info
+- [Mobile header info](#mobile-header-info) is displayed on mobile screens (less than 768px).
+- [header info](#header-info) is displayed on tablet screens (768px) and above.
+
+Both elements are added to the [header-left element](#landing-page-header-html).
+
+### Mobile Header Info
+Displayed on mobile screen sizes (below 768px).
+
+Has two [buttons](Button)
+
+- 'Call' button linked to [telephone](#telephone) number.
+- Call To Action button that uses [link text](#link-text) field.
+
+#### Mobile Header Info HTML
+``` html
+
+<div class="mobile-header-info is-hidden-tablet">
+    <a class="mobile-header-button is-small button" href="tel:2255551234" target="_self">
+        <span class="button-container">
+            <span class="button-text">Call</span>
+        </span>
+    </a>
+                                
+                
+    <a class="mobile-header-button is-small button" href="#form" target="_self">
+        <span class="button-container">
+            <span class="button-text">Free Inspection</span>
+        </span>
+    </a>
+                                
+</div>
+
+```
+
+Notice the `mobile-header-info` has the `is-hidden-tablet` helper class which hides the element on tablet (768px) screen sizes and higher.
+
+Notice the buttons have the `is-small` helper class which will decrease the font size from `1rem` to `0.875rem`.
+
+#### Mobile Header Info CSS
+**There are no styles applied to the `mobile-header-info` class! Feel free to add your own.**
+
+*See the [button](Button) wiki page for reference on buttons.*
+
+#### Header Info
+Displayed on mobile screen sizes (below 768px). Contains the telephone title, telephone number, and the call to action button.
+
+### Header Info HTML
+``` html
+
+<!-- Only added if telephone field is not blank -->
+<div class="header-info is-hidden-mobile">  
+    <div class="telephone">
+        <!-- Only added if telephone title field is not blank -->
+        <h1 class="telephone-title is-hidden-mobile">
+            <span class="telephone-title-text telephone-title-text-1">
+                <!-- telephone title field -->
+            </span>
+        </h1>
+        
+        <span class="telephone-link">
+            <!-- telephone field -->
+        </span>
+    </div>
+    
+    <!-- Only added if link text field is used -->
+    <a class="header-button cta-button button" href="#form" target="_self">
+        <span class="button-container">
+            <span class="button-text">
+                <!-- link text field text here -->
+            </span>
+        </span>
+    </a>
+</div>
+
+```
+
+Notice the 'cta-button` [button](Button) element is linked to the form.
+
+**Note** _Will also add a [Section Nav](#navitem-html) to the left of the `telephone` `<div>` element on[section pages](Page-Type#sections) if they contain any items that utilize the [navitem](#navitem) section field._
+
+#### Header Info CSS
+``` css
+
+/*
+'align-items' centers its content vertically
+(in this case the telephone content and call to action button)
+https://www.w3schools.com/cssref/playit.asp?filename=playcss_align-items&preval=center
+*/
+.header-info {
+  display: flex;
+  align-items: center;
+}
+
+/*
+Uses 'header-button' class to apply margin so other buttons added in the future will also have the same margin.
+ */
+.header-button {
+  margin-left: 1rem;
+}
+
+.header .telephone {
+  text-align: right;
+}
+
+.telephone-title {
+  line-height: 1em;
+}
+
+.telephone-title-text {
+  display: block;
+  white-space: nowrap;
+}
+
+```
+
 
 ### Changing Landing Page Header Height
+To change the height of the landing page header you must update a group of styles that all specify the same height value.
+
+The default height of the header is `64px`.
+
+At the bottom of the [custom css][Fonts-&-CSS#custom-css] for landing pages there will be a section of styles for altering the header height.
+
+In the example below the header height is set to `82px`.
+
+``` css
+
+/*
+START Header Height Styles
+*/
+
+/*
+padding for body since header is fixed and not in the flow of the document
+https://stackoverflow.com/questions/11917168/what-are-the-css-properties-that-get-elements-out-of-the-normal-flow
+*/
+body{
+  padding-top: 82px;
+}
+.header-container{
+  height: 82px;
+}
+
+/*
+adds an offset so anchor links account for header height
+*/
+.anchor{
+  top: -82px;
+}
+
+/*
+these styles are applied only to fullheight sections if they are the first section on the page.
+*/
+@media screen and (min-width: 768px) {
+  .banner.is-fullheight-tablet.section-1 {
+    margin-top: -82px;
+    padding-top: 82px;
+  }
+}
+
+
+@media screen and (min-width: 1024px) {
+  .banner.is-fullheight.section-1 {
+    margin-top: -82px;
+    padding-top: 82px;
+  }
+}
+
+/*
+END Header Height Styles
+*/
+
+```
+
+Notice all the absolute values are the same. To change the height simply replace all the values with the desired height for the header.
 
 ## Landing Page Banner Area
 Area below header and above the page content. Banner area sections are determined by the [Form Type](#form-type) dropdown field. The [banner](#landing-page-banner-area) can have multiple sections depending on the [Form Type](#form-type) that is selected.
@@ -433,13 +677,153 @@ Area below header and above the page content. Banner area sections are determine
 > **Note:** _If the [section-form](#section-form) type is selected the [section](Sections) that is added does not have the [banner class](Section-Type#sections-and-banners-explained)._
 
 ### Featured Banner
+[Banner section](Section-Type#banner) used if [page-body-form](#page-body-form) [form type](#form-type) is selected.
+
+Utilizes the [banner title](#banner-title), [banner body](#banner-body), and [banner image](#banner-image) fields. Each of these fields is implemented similarly to the [section fields](Sections#section-fields) of the same name that are used on a [banner section](Section-Type#banner).
+
+You can also use the [banner size](Pages#banner-size) page field to adjust the banner height.
+
+*Please view the [banner section type](Section-Type#banner) for reference.*
+
+> **Note:** _The Featured Banner section does not have any extra styles applied by the template but it does have a class of `is-featured-banner` as well as add some class names with a `featured-banner-` prefix._
+
+``` html
+
+<section class="section banner is-featured-banner is-transparent section-1">
+   
+    <div class="banner-bg featured-banner-bg is-overlay is-bg-center is-bg-cover bg-image" style="background-image:url({{ $page->bannerImage->imageUrl }});"></div>
+    <div class="banner-image-cover featured-banner-image-cover is-overlay"></div>
+    
+    <div class="banner-content featured-banner-content">
+        <div class="container has-text-centered">
+            
+            <h1 class="banner-title featured-banner-title">
+                <span class="banner-title-text featured-banner-text banner-title-text-1 featured-title-text-1 is-block">
+                    <!--  Banner Title Text---->
+                </span>
+            </h1>
+            
+            <div class="banner-body featured-banner-body content">
+                <!--  Banner Body---->
+            </div> 
+        </div>
+    </div>
+</section>
+
+```
 
 ### Form Banner
+[Banner section](Section-Type#banner) added when [banner-form](#banner-form) [form type](#form-type) is selected. This section will be added below a [featured banner](#featured-banner) section with a class of `is-form-banner`.
+
+Utilizes the [form image](#form-image) field to add a [background image](Sections#bg-image).
+
+*Please view the [bg image section field](Sections#bg-image) for reference.*
+
+The section has adds no content other than the [form iframe](#form) and the optional background image.
+
+#### Form Banner HTML
+``` html
+
+<section class="section banner is-form-banner is-primary {{ $size }}">
+    
+    <div class="banner-bg form-banner-bg is-overlay is-bg-center is-bg-cover bg-image" style="background-image:url({{ $page->formImage->imageUrl }});"></div>
+    
+    <div class="banner-content form-banner-content">
+        <div class="container banner-container has-text-centered-desktop">
+            <div class="columns">
+                <!-- spacer column on left added on tablet screen sizes and above -->
+                <div class="column is-5-tablet is-6-desktop">
+                     
+                </div>
+                <!-- form is changed to column on tablet screen sizes and above -->
+                <div class="column form-banner-column is-7-tablet is-6-desktop">
+                    <div class="banner-form">                        
+                         <!-- form iframe -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+```
+
+Notice the extra classes added with the `form-banner-` prefix.
+
+#### Form Banner CSS
+
+``` css
+
+/*
+uses image cover to add an overlay on smaller screens so 
+form is more easily seen by users
+*/
+@media screen and (max-width: 1023px) {
+  .form-banner-image-cover {
+    background-color: rgba(0, 0, 0, 0.75);
+  }
+}
+
+/*
+Adds a negative margin to the bottom to account for 
+the increased height of a form that is needed when 
+the form has errors.
+*/
+.banner-form {    
+  margin-bottom: -34px;
+}
+
+```
+
 
 ### Form Section
+[Column right section](Section-Type#column-right) added when [section-form](#section-form) [form type](#form-type) is selected. This section will have the `is-form-banner` class.
+
+Utilizes the [banner title](#banner-title), [banner body](#banner-body), and [banner image](#banner-image) fields. Each of these fields is implemented similarly to the [section fields](Sections#section-fields) of the same name that are used on a [column right section](Section-Type#column-right).
+
+The [html](#) in the [form](#form) field will be used instead of the [extra body section field](Sections#extra-body) to populate the columnon the right on tablet screen sizes (768px) and above.
+
+*Please view the [column right section type](Section-Type#column-right) for reference.*
+
+> **Note:** _The Section Form section does not have any extra styles applied by the template but it does have a class of `is-form-section` as well as add some class names with a `form-section-` prefix._
+
+``` html
+
+<section class="section is-form-section is-column-right is-primary section-1">
+    
+    <div class="section-bg form-section-bg is-overlay is-bg-center is-bg-cover bg-image" style="background-image:url({{ $page->bannerImage->imageUrl }});"></div>
+    <div class="section-image-cover form-section-image-cover is-overlay"></div>
+    
+    <div class="content-container section-container">        
+        <div class="columns">
+            <div class="column">
+                <div class="section-content form-section-content">
+                    <h1 class="section-title form-section-title">
+                        <span class="section-title-text form-section-text section-title-text-1 form-title-text-1 is-block">
+                            <!--  Banner Title Text---->
+                        </span>
+                    </h1>                   
+                    <div class="section-body form-section-body content">
+                        <!--  Banner Body Text---->
+                    </div>
+                </div>
+            </div>
+            <div class="column column-right-column is-7-tablet is-6-desktop">
+                <div class="section-form column-body-right">    
+
+                    <!--  Iframe Form HTML---->                
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+```
+Notice the extra classes added with the `form-section-` prefix.
 
 ## Landing Page Content
-Landing Page content is determined by the [page type](Pages#type) and [page content](Pages#content) fields of the page. In almost all cases the [page type](Pages#type) will either be [default](Page-Type#default) or [section](Page-Type#section).
+Landing Page body content is determined by the [page type](Pages#type) and [page content](Pages#content) fields of the page. In almost all cases the [page type](Pages#type) will either be [default](Page-Type#default) or [section](Page-Type#section).
 
 **Note** _Landing Pages with [sections](Sections) have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
 
