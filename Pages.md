@@ -169,12 +169,18 @@ Optional image that appears for this item in the [Page Nav](Page-Nav).
 Specifies the Banner Size of the [Banner](Banner) that appears on the top of this page.
 
 _There are 4 sizes to chose from..._
-- **_is-default_** - will use default banner styles
+
+- **_is-default-size_** - will use default banner styles
 - **_is-small_** - narrow banner with minimum padding on top and bottom
 - **_is-medium_** - medium sized banner with a little more padding on top and bottom
 - **_is-fullheight_** - banner will span full height of viewport.  Will also add a [scroll arrow](Assets#scroll-arrow)
 
-> **Note:** _The is-default size does not necessarily mean it will be narrow.  The default just means it will use the banner layout that all the pages use by default or was originally designed._
+> **Note:** _The is-default-size does not necessarily mean it will be narrow.  The default just means it will use the banner layout that all the pages use by default or was originally designed._
+
+#### `is-default` changed to `is-default-size`
+`is-default` was changed to `is-default-size` because banners now have the `section` class and this would conflict with the [default section type](Section-Type#default) which has the `is-default` class applied based on its [type](Section-Type). On [landing pages](Landing-Pages) created before this change, if `is-default` is selected in the dropdown then it will be converted to `is-default-size`.
+
+
 
 ## Hide Banner
 If Checked will hide the [Banner](Banner) that appears on the top of this page.

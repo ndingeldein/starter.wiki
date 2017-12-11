@@ -22,24 +22,20 @@ All sections will add a [background image](Sections#bg-image) and [background im
 
 You can learn more about the section [title](Sections#title) field on the [Sections](Sections) page or view the [Banner](#banner) section type for a more detailed explanation of the [Banner Title](#banner-title).
 
-## Table
+## Section Type Tables
+Each table gives the [type](Sections#type) class and specifies if each type implements the [image](Sections#image), [youtube Id](Sections#youtube-id), and [body](Sections#body) fields.
+
+There are two tables. One for [non-banner sections](#non-banner-sections-table) and one for [banner sections](#banner-sections-table).
+[The `banner` class is used for all the _Banner_ types and the _Hero_ types.
+
+### Non-Banner Sections Table
 | Type | Has Banner Class | Type Class | Can Display Image | Can Have Video | Has Body
 |:---|:---:|:---:|:---:|:---:|:---:
 | Default | not banner | is-default | yes image | yes video | yes body
 | Page HTML | not banner | is-page-html | no image | no video | no body
 | Image Series | not banner | is-image-series | yes image | no video | yes body
-| Banner | banner | is-banner | yes image | yes video | yes body
-| Banner Medium | banner | is-banner-medium | yes image | yes video | yes body
-| Banner Fullheight | banner | is-banner-fullheight | yes image | yes video | yes body
-| Hero Video | not banner | is-hero-video | yes image | yes video | yes body
-| Hero Image Series | banner | is-hero-image-series | yes image | no video | yes body
-| Hero Image Tag Series | banner | is-hero-image-tag-series | no image | no video | yes body
-| Hero Custom | banner | is-hero-custom | maybe image | maybe video | maybe body
-
-| Type | Section Class | Type Class | Can Display Image | Can Have Video | Has Body
-|:---|:---:|:---:|:---:|:---:|:---:
 | Image Left | not banner | is-image-left | yes image | no video | yes body
-| Image Right | not banner | is-image-right | yes image | no | yes body
+| Image Right | not banner | is-image-right | yes image | no video | yes body
 | Image Right Series | not banner | is-image-right-series | no image | yes video | yes body
 | Image Left Series | not banner | is-image-left-series | no image | yes video | yes body
 | Facebook Feed | not banner | is-facebook-feed | yes image | no video | yes body
@@ -51,6 +47,17 @@ You can learn more about the section [title](Sections#title) field on the [Secti
 | Photo Gallery | not banner | is-photo-gallery image | yes video | no | yes body
 | Video Left | not banner | is-video-left image | no | yes video | yes body
 | Video Right | not banner | is-video-right image | no | yes video | yes body
+
+### Banner Sections Table
+| Type | Type Class | Can Display Image | Can Have Video | Has Body
+|:---|:---:|:---:|:---:|:---:|:---:
+| Banner | is-banner | yes image | yes video | yes body
+| Banner Medium | is-banner-medium | yes image | yes video | yes body
+| Banner Fullheight | is-banner-fullheight | yes image | yes video | yes body
+| Hero Video | is-hero-video | yes image | yes video | yes body
+| Hero Image Series | is-hero-image-series | yes image | no video | yes body
+| Hero Image Tag Series | is-hero-image-tag-series | no image | no video | yes body
+| Hero Custom | is-hero-custom | maybe image | maybe video | maybe body
 
 # Section Types
 - [Default](#default)
@@ -84,7 +91,7 @@ Example of the HTML for a [section](Sections) with the default type.
 
 ``` html
 
-<section class="section section-1234 is-transparent is-default is-section-name view-check">
+<section class="section section-1234 is-transparent is-default is-section-name section-1 view-check">
 
     <!-- if there BG Image field is used -->
     <div class="section-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
@@ -127,7 +134,7 @@ Example of the HTML for a [section](Sections) with the default type.
                 </div>
             <!-- end if body field is used -->
 
-            <!-- if link url field is used -->
+            <!-- if link text && link url field is used -->
                 <footer class="section-footer">
                     <a class="section-button button" href="{{ $section->link->url }}" target="{{ $section->link->target }}">
                         <span class="button-container">
@@ -214,7 +221,7 @@ The `banner` type has a class of `section`, `banner` and `is-banner`.
 The `banner` html is similar to the [default](#default) type but replacing the classes `section-` prefix with `banner-`.
 
 ``` html   
-<section class="section banner is-transparent section-1234 is-banner is-section-name view-check">
+<section class="section banner is-transparent section-1234 is-banner is-section-name section-1 view-check">
     <!-- if there BG Image field is used -->
     <div class="banner-bg is-overlay is-bg-center is-bg-cover" style="background-image:url({{ $section->bgImage->imageUrl }});"></div>
     <div class="banner-image-cover is-overlay"></div>

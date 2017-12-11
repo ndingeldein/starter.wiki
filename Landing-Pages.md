@@ -38,8 +38,9 @@ Just like regular websites landing pages will load in the [custom CSS](Fonts-&-C
 
 ## Link Text
 Button text used for the Call To Action buttons.
-    - [Header](#landing-page-header) Call To action button
-    - Button in the [Call To Action Section](#call-to-action-section)
+   
+  - [Header](#landing-page-header) Call To action button
+  - Button in the [Call To Action Section](#call-to-action-section)
 
 > **Note:** The [link text](#Pages#link-text) field on landing pages has a different implementation than on a normal website._
 
@@ -194,40 +195,8 @@ Dropdown field that defines which type of section to use for the [Call To Action
 - [banner](#call-to-action-banner-type)
 - [section](#call-to-action-section-type)
 
-Both will add a section with a `is-cta` class to the bottom of the layout above the [footer](Footer). The [banner](#call-to-action-banner-type) will add a `is-cta-banner` class to the **section** element. The [section](#call-to-action-section-type) will add a `is-cta-section` class to the **section** element
+Both will add a section with a `is-cta` class to the bottom of the layout above the [footer](Footer). The [banner](#call-to-action-banner-type) will add a `is-cta-banner` class to the `<section>` element and use the [banner section](Section-Type#banner) implemenation. The [section](#call-to-action-section-type) will add a `is-cta-section` class to the `<section>` element and use the [default section](Section-Type) implementation.
 
-### Call To Action Banner Type
-The `banner` type will add a [banner section](Section-Type#banner) using the [title](#call-to-action-title), [body](#call-to-action-body), [image](#call-to-action-image), and [bg color](#call-to-action-bg-color) fields.
-
-The section will have the normal banner classes along with adding `is-cta` and `is-cta-banner` classes. 
-
-``` html
-
-<section class="section banner is-cta is-cta-banner is-transparent">
-<!-- Normal banner implementation -->
-</section>
-```
-
-> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
-
-> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
-
-
-### Call To Action Section Type
-The `section` type will add a [default section](Section-Types#default) using the [title](#call-to-action-title), [body](#call-to-action-body), [image](#call-to-action-image), and [bg color](#call-to-action-bg-color) fields.
-
-The section will have add `is-cta` and `is-cta-section` classes.
-
-``` html
-
-<section class="section is-cta is-cta-section is-transparent">
-<!-- default section implementation -->
-</section>
-```
-
-> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
-
-> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
 
 ## Call To Action Title
 Multiple Input String field used for [Call To Action Section](#call-to-action-section) title. Will use same implementation as a [section title](Sections#title).
@@ -724,7 +693,7 @@ The section has adds no content other than the [form iframe](#form) and the opti
 #### Form Banner HTML
 ``` html
 
-<section class="section banner is-form-banner is-primary {{ $size }}">
+<section class="section banner is-form-banner is-primary">
     
     <div class="banner-bg form-banner-bg is-overlay is-bg-center is-bg-cover bg-image" style="background-image:url({{ $page->formImage->imageUrl }});"></div>
     
@@ -833,6 +802,40 @@ Landing Page body content is determined by the [page type](Pages#type) and [page
 *Please view the [section](Page-Type#section) reference for instructions on creating pages with [sections](Sections)*
 
 ## Call To Action Section
+Call To Action section will be added below the page content and above the [footer](#footer).
+
+### Call To Action Banner Type
+The `banner` type will add a [banner section](Section-Type#banner) using the [title](#call-to-action-title), [body](#call-to-action-body), [image](#call-to-action-image), and [bg color](#call-to-action-bg-color) fields.
+
+The section will have the normal banner classes along with adding `is-cta` and `is-cta-banner` classes. 
+
+``` html
+
+<section class="section banner is-cta is-cta-banner is-transparent">
+<!-- Normal banner implementation -->
+</section>
+```
+
+> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
+
+> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
+
+
+### Call To Action Section Type
+The `section` type will add a [default section](Section-Types#default) using the [title](#call-to-action-title), [body](#call-to-action-body), [image](#call-to-action-image), and [bg color](#call-to-action-bg-color) fields.
+
+The section will have add `is-cta` and `is-cta-section` classes.
+
+``` html
+
+<section class="section is-cta is-cta-section is-transparent">
+<!-- default section implementation -->
+</section>
+```
+
+> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
+
+> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
 
 ## Landing Page Footer
 The landing pages footer consists of a [Copyright](Copyright).  The copyright text for landing pages is determined by the website name instead of the website's organization's legal name.

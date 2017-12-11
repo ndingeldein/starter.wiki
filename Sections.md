@@ -2,11 +2,12 @@ This page contains a reference for all the [default](Flux-CMS-Basics#defaults) s
 
 Steps to create a [section page](Page-Type#section) can be found [here](Page-Type#Follow-these-steps-to-create-a-page-of-section-type).
 
-Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used as well as various class names applied to the section elements.
+Sections either have a `section` or `banner` class depending on the [Section Type](Section-Type). This affects the type of [title](#title) that is used as well as various [class names](#section-classes) applied to the section elements.
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the `banner` class is used for specific sections._
 
 # On This Page
+- [Section Classes]
 - [Section Fields](#section-fields)    
     - [Name](#name)
     - [Active](#active)
@@ -23,6 +24,23 @@ _Please view the [Section Type table](Section-Type#table) to see whether the `ba
     - [Facebook Id](#facebook-id)
     - [Youtube Id](#youtube-id)
     - [Responsive Helper](#responsive-helper)
+
+# Section Classes
+
+Example `<section>` element and all its classes. Below you will find an explanation of each.
+```html
+
+<section class="section section-1234 is-transparent is-default is-section-name section-1 view-check">
+
+```
+
+- `section` - applied to all sections. [Section Element CSS](Section-Type#section-element-css)
+- `section-1234` - class applied based on flux item id.
+- `is-transparent` - [BG Color](#bg-color).
+- `is-default` - [Type](#type).
+- `is-section-name` - [Name](#name) field name is converted to a slug and prepended with `is-`.
+- `is-section-1` - the index of the section. Unless the [page](Page) has the [Hide Banner field](Pages#hide-banner) checked then the first section will have `is-section-2`.
+- `view-check` - class used by Javascript to check if section is in the viewport and toggle `is-viewable` class dynamically. If section is in viewport then `is-viewable` class is applied. If section is not in viewport then `is-viewable` class is removed.
 
 # Section Fields
 These are the default section fields for both websites and [Landing Pages](Landing-Pages)
@@ -119,7 +137,7 @@ Sections with `banner` class.
 </h2>
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the `banner` class is used for specific sections._
 
 _Please view the [Banner Section Type](Section-Type#banner) for a complete reference on sections with the `banner` class._
 
@@ -226,7 +244,7 @@ Title styles can be overwritten...
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the `banner` class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the `banner` class is used for specific sections._
 
 
 ## Body
@@ -305,11 +323,10 @@ Sections with `banner` class...
 ```
 
 ## Link Text
-[Button](Button) Text
-
+[Button](Button) Text. If this field or the [link url](#link-url) field is blank then no button is displayed.
 
 ## Link Url
-Link url for optional [button](Button). If this field is blank then no button is displayed. Almost all the section types can utilize this field.
+Link url for optional [button](Button). If this field  or the [link text](#link-text) field is blank then no button is displayed. Almost all the section types can utilize this field.
 
 All section buttons have a class of `section-button`. If the section has a class of `banner` then the button also has a class of `banner-button`.
 
@@ -369,7 +386,7 @@ Sections with `banner` class.
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the 'banner' class is used for specific sections._
 
 #### BG Image Class
 The CSS class of the [background image](#bg-image) element and the [background image cover](#bg-image-cover) element are determined by whether the section has a class `banner` or not.
@@ -380,7 +397,7 @@ The CSS class of the [background image](#bg-image) element and the [background i
 | `section banner` | `banner-bg`   | `banner-bg-cover`
 
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the 'banner' class is used for specific sections._
 
 
 #### BG Image Styles
@@ -432,7 +449,7 @@ If a [background image](#bg-image) is found then a background cover element is a
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the 'banner' class is used for specific sections._
 
 
 ## BG Color
@@ -503,7 +520,7 @@ The primary, secondary, and tertiary colors are determined by the design but can
 
 ```
 
-_Please view the [Section Type table](Section-Type#table) to see whether the 'banner' class is used for specific sections._
+_Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the 'banner' class is used for specific sections._
 
 > **Note** _To change the `background-color` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with the [BG Color](#bg-color) class and at least one other class. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
 
