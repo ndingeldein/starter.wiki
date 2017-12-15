@@ -1,6 +1,6 @@
 [Basic collection](Basic-Collections) that contains the items for the location information displayed in the footer of each page. Each item uses the [type](#type) field to display information from the [Main Location](Locations#main-location).
 
-There is an example of the default implmementation at <http://starter.modiphy.com/>.
+There is an example of the default implmementation at <http://starter.modiphy.com/>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1858).
 
 # On This Page
 - Location Info Fields
