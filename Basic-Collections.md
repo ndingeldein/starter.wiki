@@ -2,7 +2,7 @@ The Basic Collections are the default collections that the website code is looki
 
 # On This Page
 - [Basic Collections Wiki Pages](#basic-collections-wiki-pages)
-- [Creating Basic Collections](#creating-basic-collections) - **Sites are not created with a template that adds the Basic Collections automatically.**
+- [Creating Basic Collections](#creating-basic-collections) - **_Sites are now created with a template that adds the Basic Collections automatically._**
 
 # Basic Collections Wiki Pages
 Here you can find links to the individual wiki pages for each Basic Collection along with a brief description.
@@ -18,6 +18,7 @@ Here you can find links to the individual wiki pages for each Basic Collection a
 - **LP** [CSS](CSS-&-Fonts#css) - contains the custom, ezedit, and wufoo css
 - **LP** [Uploads](Uploads) - allows Basic Users to upload content to be used in the Rich Text Editor
 - [Locations](Locations) - local business information
+- [Location Info](Location-Info) - Location info that is shown in the footer based on the [Main Location](Locations#main-location).
 - [Call To Action](Call-To-Action) - main call to action content
 - [Social Media](Social-Media) - Facebook, Twitter, etc
 - **LP** [Banner Images](Banner-Images) - images that appear at top of pages
@@ -30,7 +31,7 @@ You can learn more about creating other pages with [sections](Sections) by creat
 
 # Creating Basic Collections
 
-## Update: Websites and Landing Page websites are now created with basic collections added automatically.
+### Update: Websites and Landing Page websites are now created with basic collections added automatically.
 
 
 <!-- This section will provide the instructions for creating the basic collections. To view the individual wiki pages for a more detailed information please see the [Basic Collections Wiki Pages](#basic-collections-wiki-pages) section.

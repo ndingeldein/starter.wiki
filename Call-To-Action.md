@@ -1,77 +1,55 @@
-[Basic collection](Basic-Collections) that contains main call to action for the website. Usually there is only one call to action but you can add multiple items to the collection to display more items.
+[Basic collection](Basic-Collections) that contains items for call to actions for website.
 
-View the [Call To Action](Basic-Collections#call-to-action) section on the [Basic Collections](Basic-Collections) page for directions on creating the Call To Action collection.
+The Call to Actions collection is now a [Sections](Sections) collection with the [default section fields](Sections#section-fields). 
 
-# On this Page
-- [Fields](#fields)
-    + [Title](#title)
-    + [Description](#description)
-    + [Link][#link]
-        * [Link Text][#link-text]
-        * [Link URL][#link-url]
-        * [Link Target][#link-target]
-    + [Image][#image]
-    + [Form][#form]
-- [Implementation](#implementation)
-    + [Featured Banner](#featured-banner)
-        * [Icon Banner](#icon-banner)
-        * [Form Column](#form-column)
-    + [Header Button](#header-button)
-    + [Mobile Nav Button](#mobile-nav-button)
+*Please view the [Sections](#sections) and the [Section Type](Section-Type) pages for reference.*
 
-# Fields
-These are the default fields used for the Call To Action collection items. These may change from site to site based on the design and content for the main call to action.
+# On This Page
 
-## Title
-Title text for the Call To Action [Featured Banner](#featured-banner).  
+- [Call to Action Header Buttons](#call-to-action-header-buttons)
+- [Call to Action Sections](#call-to-action-sections)
+- [Call to Action Fields](#call-to-action-fields)
 
-> **Note** _This can be either a `String (single Line)` field or a `String (multiple inputs)` field._
+# Call to Action Header Buttons
+Call to Actions header buttons are [buttons](Button) shown in the right side of the [header](Header). This is the default implmementation and may change based on the design.
 
-## Description
-Description text for the Call To Action [Featured Banner](#featured-banner).
+**Note** _[Landing Pages](Landing-Pages) do not have the Call to Action collection. Please view the [Landing Page Header Info](Landing-Pages#landing-page-header-info) for reference._
 
-## Link
-Link fields for the Call To Action button which appears in all [implementations](#implementations) of the Call To Action.
+## Visibliity
+Visibility of Call to Action header buttons varies depending on the screen size.
 
-### Link Text
-Button text.
+### On Mobile (less than 768px)
+Only first button is shown to the left of the Menu Button.
 
-### Link URL
-Button link.
+### On Tablet (768px - 1191px)
+All Call to Action buttons are shown to the left of the Menu Button.
 
-### Link Target
-Button link [target](https://www.w3schools.com/tags/att_a_target.asp).
+### On Desktop (1192 and above)
+All the Call to Action buttons are shown in the right side of the header above the Main and Secondary navigation.
 
-## Image
-Optional image that will appear as background image on [Featured Banner](#featured-banner). By default this image will be aligned to the right grid line of the Content Container and be centered vertically.
+# Call to Action Sections
+The Call to Action sections are added to the bottom of the page above the [footer](Footer). Each Call to Action section will have the class `is-cta-section`.  The [section class](Sections#classes) for the index of the section is changed from `section-1`, `section-2`, etc to `section-cta-1`, `section-cta-2`, etc.
 
-## Form
-Optional form field that can be used for an html form.
+<!-- View the [Call To Action](Basic-Collections#call-to-action) section on the [Basic Collections](Basic-Collections) page for directions on creating the Call To Action collection. -->
 
-> **Note** _If this field has any content then the [Form Column](#form-column) implementation will be used in the [Featured Banenr](#featured-banner)._
+# Call to Action Fields
+Some of the [section fields](Sections#section-fields) for Call to Action items are used differently.
 
-# Implementation
+- [Link Text](#link-text)
+- [Link Url](#link-url)
 
-## Featured Banner
-The featured banner is the section of the page layout that appears below the page content and above the footer. The default implementation is the [Icon Banner](#icon-banenr).  If there is any content in the [form](#form) field then the [Form Column](#form-column) implementation will be used.
+## Link Text
+If this field is blank then the name field will be used for the header button text. Section button will not show if this field is empty.
 
-#### Text Content
-The content consists of a [title](#title), [description](#description), and button. The text content will be centered on mobile devices and left aligned to the Content Container grid line on devices 768px wide and above.
+## Link URL
+If blank there will be no Call to Action header button for this item.
 
-### Icon Banner
-Default implementation of the [Featured Banner](featured-banenr). 
+### Linking header button to section
+You can have the header button link to the corresponding section by adding a `#` plus the [section slug class](Sections#section-classes) based on the section's name to this field. You would also leave the [Link Text](#link-text) field blank so the section button does not appear.
 
-Displays the [Image](#image) field as background image aligned to the right grid line of the Content Container and be centered vertically.
+*Example...*
+On <http://starter.modiphy.com/> the **CTA form** button links to the form section at the bottom of the page. You can view the item in the flux [here](http://flux.modiphy.com/site/item/196/1739#20529).
 
-### Form Column
-[Featured Banner](#featured-banner) implementation that displays the Featured Banner content in a two column grid.  The text content will appear in the left column and the form content in the right column.
+Notice the [Link Url](#link-url) field has the value `#cta-form` which matches the section slug based on the section's name. In this example `CTA Form` is converted to `cta-form`. The [Link Text](#link-text) field is left blank so the section button does not show.
 
-The columns will display side by side until 1024px wide screens. On screens smaller than 1024px the text content will appear above the form.
-
-## Header Button
-The Call To Action button will appear in the [Header](Header), replacing the logo on scroll. 
-
-> **Note** _You can override this functionality on widescreen devices (1192px) and larger by checking  [Show Scroll Logo](#show-scroll-logo) field in the [Website Settings](Website-Settings) collection._
-
-## Mobile Nav Button
-The Call To Action button will appear in the bottom of the content of the [Mobile Nav](Header#mobile-nav) flyout menu.
+**Note** _Button in corresponding Call to Action section will only show if both [Link Url](#link-url) and [Link Text](#link-text) fields are not blank._

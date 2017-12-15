@@ -7,7 +7,7 @@ Sections either have a `section` or `banner` class depending on the [Section Typ
 _Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the `banner` class is used for specific sections._
 
 # On This Page
-- [Section Classes]
+- [Section Classes](#section-classes)
 - [Section Fields](#section-fields)    
     - [Name](#name)
     - [Active](#active)
