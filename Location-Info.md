@@ -181,6 +181,7 @@ https://www.w3schools.com/css/css3_flexbox.asp
 }
 
 
+
 @media screen and (max-width: 767px) {
   .location-info-item:not(:first-child) {
     margin-top: 1.125rem;

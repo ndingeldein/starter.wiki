@@ -24,9 +24,9 @@ The main location is the first location item in the locations collection.
 ## [Telephone](#telephone)
 `Masked String` field used for the telophone of the location.
 
-**Note** _By default the telephone number of the first item in the Locations collection will be displayed in the [Header](Header)._
+**Note->** _By default the telephone number of the first item in the Locations collection will be displayed in the [Header](Header)._
 
-> **Note** _Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) to create a pattern mask._
+> **Note->** _Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) to create a pattern mask._
 
 > a = alpha character (A-Z,a-z)
 > 9 = numeric character (0-9)
@@ -39,13 +39,13 @@ An example would be if you want the number to appear as `225.123.4567` you would
 ## [Toll Free](#toll-free)
 `Masked String` field used for the toll free number of the location.
 
-> **Note** _View the [telephone](#telephone) field for instructions on using the `Masked String` field._
+> **Note->** _View the [telephone](#telephone) field for instructions on using the `Masked String` field._
 
 
 ## [Fax](#fax)
 Fax number of the location.
 
-> **Note** _View the [telephone](#telephone) field for instructions on using the `Masked String` field._
+> **Note->** _View the [telephone](#telephone) field for instructions on using the `Masked String` field._
 
 ## Eamil
 Email of the location

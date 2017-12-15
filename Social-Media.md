@@ -23,7 +23,7 @@ Dropdown field consisting of the following social media platforms...
 - pinterest
 - reddit
 
-> **Note** _You can add any [Font Awesome Icon](http://fontawesome.io/icons/) to the the platform field in the [Collection Edit](Flux-CMS-Basics#collection-edit) view of the [Social Media](Social-Media) collection. **Make sure you do not include the "fa-"** from the icon class._
+> **Note->** _You can add any [Font Awesome Icon](http://fontawesome.io/icons/) to the the platform field in the [Collection Edit](Flux-CMS-Basics#collection-edit) view of the [Social Media](Social-Media) collection. **Make sure you do not include the "fa-"** from the icon class._
 
 ## Link
 
@@ -39,6 +39,6 @@ Social link [target](https://www.w3schools.com/tags/att_a_target.asp).
 # Implmentation
 The default implementation of the Social Media is to be displayed in the bottom left of the last [footer](Footer) section.
 
-> **Note** _The Social Media can be displayed in other areas depending on the design of the website._
+> **Note->** _The Social Media can be displayed in other areas depending on the design of the website._
 
-> **Note** _Everywhere the Social Media is displayed the [sameAs](http://schema.org/sameAs) is applied to the [Organization](http://schema.org/Organization) account associated with the website._
+> **Note->** _Everywhere the Social Media is displayed the [sameAs](http://schema.org/sameAs) is applied to the [Organization](http://schema.org/Organization) account associated with the website._

@@ -61,7 +61,7 @@ So a section with the name of `Purple Wedding` would produce a section element w
 
 ### **PROTIP->** _This name should be semantic. From the [CMS Collection View](Flux-CMS-Basics#collection) you can only see this name and not the [title](#title)._
 
-> **Note** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`._
+> **Note->** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`._
 
 
 ## Active
@@ -79,7 +79,7 @@ This is good for testing sections after the site is live.
 
 Visit the [Section Type](Section-Type) page to view the different section types available and instructions on how to set them up.
 
-> **Note** _Many of the [Section Types](Section-Type) require the [Content field](#content) to specify which collection contains the extra section content._
+> **Note->** _Many of the [Section Types](Section-Type) require the [Content field](#content) to specify which collection contains the extra section content._
 
 ### Type CSS
 The type is also used to apply a CSS class to the section. The type is converted to a slug and prepended with `is-`.
@@ -94,7 +94,7 @@ So a section with a type of `image-series` would produce a section element with 
 
 ```
 
-> **Note** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`.
+> **Note->** _A class based on the section id is also added to each section element. So a section with an id of `1234` would have the class `section-1234`.
 
 ## Content
 Dropdown field that specifies a collection that contains extra section content such as [Image Series](Section-type#image-series), [Photo Gallery](Section-type#photo-gallery), or a [Grid 4 Column](Section-type#grid-4-column).
@@ -362,7 +362,7 @@ Optional image that is displayed above the title in most [Section Types](Section
 </figure>
 ```
 
-> **Note** _The *image* and *figure* element always have the same class no matter if section has `banner` class or not._
+> **Note->** _The *image* and *figure* element always have the same class no matter if section has `banner` class or not._
 
 ## BG Image
 Optional background image for section.
@@ -426,11 +426,11 @@ The background image uses `is-bg-cover`, `is-bg-center`, `is-overlay` helper cla
 
 ```
 
-> **Note** _These styles can be overwritten in the [Custom CSS](CSS-&-Fonts#custom-css)._
+> **Note->** _These styles can be overwritten in the [Custom CSS](CSS-&-Fonts#custom-css)._
 
-> **Note** _The background image also has the `background-repeat: no-repeat` applied by default._
+> **Note->** _The background image also has the `background-repeat: no-repeat` applied by default._
 
-> **Note** _These helper classes can be used on any element on the website._
+> **Note->** _These helper classes can be used on any element on the website._
 
 #### BG Image Cover
 If a [background image](#bg-image) is found then a background cover element is added. This can be used to apply a color overlay to the background image.
@@ -487,11 +487,11 @@ Your selection will apply the corresponding class to the section. Will default t
 ```
 
 
-> **Note** _If `is-transparent` is selected no styles are actually applied._
+> **Note->** _If `is-transparent` is selected no styles are actually applied._
 
-> **Note** _On [Landing Pages] these are the defaults but for websites these colors will be determined by the design._
+> **Note->** _On [Landing Pages] these are the defaults but for websites these colors will be determined by the design._
 
-> **Note** _Sections with `banner` class also have `section` class and will apply these same styles unless overwritten with another style._
+> **Note->** _Sections with `banner` class also have `section` class and will apply these same styles unless overwritten with another style._
 
 ### Updating BG Color CSS
 
@@ -522,7 +522,7 @@ The primary, secondary, and tertiary colors are determined by the design but can
 
 _Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the 'banner' class is used for specific sections._
 
-> **Note** _To change the `background-color` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with the [BG Color](#bg-color) class and at least one other class. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
+> **Note->** _To change the `background-color` or `color` of a section with a class of `is-primary`, `is-secondary`, or `is-tertiary` you must select the section with the [BG Color](#bg-color) class and at least one other class. `is-transparent` does not apply any styles so you do not need to include the `is-transparent` class in the selector._
 
 ## Facebook Id
 String Field that is used for the [Facebook Gallery](Section-Type#facebook-gallery), [Facebook Album](Section-Type#facebook-album), and [Facebook Feed](Section-Type#facebook-feed) section types.

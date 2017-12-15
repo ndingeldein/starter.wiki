@@ -13,7 +13,7 @@ The Call to Actions collection is now a [Sections](Sections) collection with the
 # Call to Action Header Buttons
 Call to Actions header buttons are [buttons](Button) shown in the right side of the [header](Header). This is the default implmementation and may change based on the design.
 
-**Note** _[Landing Pages](Landing-Pages) do not have the Call to Action collection. Please view the [Landing Page Header Info](Landing-Pages#landing-page-header-info) for reference._
+**Note->** _[Landing Pages](Landing-Pages) do not have the Call to Action collection. Please view the [Landing Page Header Info](Landing-Pages#landing-page-header-info) for reference._
 
 ## Visibliity
 Visibility of Call to Action header buttons varies depending on the screen size.

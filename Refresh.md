@@ -22,7 +22,7 @@ To use `/refresh` simply visit the domain of the website with `/refresh` appende
     + `http://starter.modiphy.com/refresh/home`
     + `http://starter.modiphy.com/refresh/path/to/page`
 
-> **Note** _For better performance avoid using just `/refresh` and only refresh the specific collections that have been updated._
+> **Note->** _For better performance avoid using just `/refresh` and only refresh the specific collections that have been updated._
 
 ## Refresh Everything
 To refresh all the collections use `/refresh`
@@ -38,21 +38,21 @@ When you edit a page field, make a page active, or rearrange the order of pages.
 
 ex: `http://starter.modiphy.com/refresh/pages`
 
-> **Note** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor)._
+> **Note->** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor)._
 
 ## Refresh Basic Collections
 To refresh only the [basic collections](Basic-Collections) use `/refresh/basic`.
 ### When to Use
 When you have edited any of the items or collections in the [basic collections](Basic-Collections).
 
-> **Note** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor) of an item._
+> **Note->** _You do not have to refresh if you have only edited a content in the [Rich Text Editor](Pages#rich-text-editor) of an item._
 
 ## Refresh Specific Page Content
 To refresh the [content collection](Pages#content) of a specific [page](Pages) use `/refresh` plus the path to that page.
 
 So if you wanted to refresh the blog content you would use `/refresh/blog`. You can even refresh child pages by using the full path to the content like `/refresh/parent-page/child-page`
 
-> **Note** _You can refresh the home page sections by using `/refresh/home` even though the path to the home page doesn't have home._
+> **Note->** _You can refresh the home page sections by using `/refresh/home` even though the path to the home page doesn't have home._
 
 ### When to Use
 When you have edited any of the items or collections in a [page content](Pages#content) collection such as a blog or events page.
@@ -62,7 +62,7 @@ When you have edited any of the items or collections in a [page content](Pages#c
 ## Rich Text Editor
 Any edits made to the rich text editor of an HTML Pages collection do not require `/refresh` because they are not cached locally.
 
-> **Note** _Edits made to an HTML Field do require `./refresh`._
+> **Note->** _Edits made to an HTML Field do require `./refresh`._
 
 ## CSS
 Any edits made to the CSS do not require `/refresh` because they are not cached locally.

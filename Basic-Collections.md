@@ -38,7 +38,7 @@ You can learn more about creating other pages with [sections](Sections) by creat
 
 For each collection there is a type, default, and accessibility listed along with extra instructions to be followed when creating the collection.
 
-> **Note:** _The names for these collections **do** matter._
+> **Note->** _The names for these collections **do** matter._
 
 **LP** _Denotes a [Landing Pages](Landing-Pages) basic collection._
 
@@ -84,7 +84,7 @@ For each collection there is a type, default, and accessibility listed along wit
 - Set the `Max Depth` to 2.
 - Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
-> **Note:** _These options will only show after selecting `Generic Items` from the `Type` dropdown_.
+> **Note->** _These options will only show after selecting `Generic Items` from the `Type` dropdown_.
 
 ![Nesting](https://flux.modiphy.com/api/196?img=nesting)
 
@@ -108,7 +108,7 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 - Select the Hero radio button for the `Active` field.
 - Hide the [Content](Pages#content) and [Type](Pages#type) fields.
 
-> **Note:** _Secondary Navigation, Free-Standing Pages, and any other pages collection you create underneath the Pages collection should use the same setup._
+> **Note->** _Secondary Navigation, Free-Standing Pages, and any other pages collection you create underneath the Pages collection should use the same setup._
 
 ## Free-Standing Pages
 - **Type:** HTML Pages
@@ -119,9 +119,9 @@ Select the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/
 - Select the Hero radio button for the `Active` field.
 - Upload **Thank You** page used for form validation.
 
-> **Note:** _The name of the Free-Standing Pages collection does not matter._
+> **Note->** _The name of the Free-Standing Pages collection does not matter._
 
-> **Note:** _Free-Standing Pages and any other pages collection you create underneath the Pages collection should use the same setup (Except you do not have to upload a thank you page. You can add as many collections as you want. All the items will create pages available to visit_
+> **Note->** _Free-Standing Pages and any other pages collection you create underneath the Pages collection should use the same setup (Except you do not have to upload a thank you page. You can add as many collections as you want. All the items will create pages available to visit_
 
 
 ## Assets
@@ -190,4 +190,4 @@ You can visit the [CSS-&-Fonts](CSS) page to learn more about adding styles to t
 
 ![Hero](https://flux.modiphy.com/api/196?img=section-content)
 
-> **Note:** _Make sure to click save both on when setting the options on the `Content` field and on the entire collection so the changes will take effect_ -->
+> **Note->** _Make sure to click save both on when setting the options on the `Content` field and on the entire collection so the changes will take effect_ -->

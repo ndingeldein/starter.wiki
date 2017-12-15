@@ -33,7 +33,7 @@ The main website admin view. Currently this view does not have much functionalit
 
 This view is separated into the [General Information](#general-information-section) and [Collections](#collections-section) sections.
 
-> **Note** _This is the preferred view to [create collections](#create-collections) from_
+> **Note->** _This is the preferred view to [create collections](#create-collections) from_
 
 ![Main Website View](https://flux.modiphy.com/api/196?img=website)
 
@@ -73,7 +73,7 @@ Select the collection you want to add or manage items using the collection dropd
 
 ![Collection Dropdown](https://flux.modiphy.com/api/196?img=cms)
 
-> **Note** _Each collection will display differently according to its [collection type](#type)._
+> **Note->** _Each collection will display differently according to its [collection type](#type)._
 
 ### Item
 
@@ -113,7 +113,7 @@ Collection Type determines the file type for the items of a collection. You have
 
 Each collection type also has properties that are made available once you select a type that are only available from the [collection edit](#collection-edit) view and will change depending on what type you select.
 
-> **Note** _Only the HTML Pages and Generic Items collection types allow the nesting of items._
+> **Note->** _Only the HTML Pages and Generic Items collection types allow the nesting of items._
 
 ![Collection Type Dropdown](https://flux.modiphy.com/api/196?img=collection-type)
 

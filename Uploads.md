@@ -2,6 +2,6 @@ The uploads collection is a [basic collection](Basic-Collections) of [type](Flux
 
 View the [uploads](Basic-Collections#uploads) section on the [Basic Collections](Basic-Collections) page for directions on creating the uploads collection.
 
-> **Note** _Set as uploads collection from the [Change Website](Change-Website) view using the radio button in the `Upload` column_
+> **Note->** _Set as uploads collection from the [Change Website](Change-Website) view using the radio button in the `Upload` column_
 
-> **Note** _This collection has no fields._
+> **Note->** _This collection has no fields._

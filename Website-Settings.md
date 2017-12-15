@@ -1,4 +1,4 @@
-> **Note:** _This page refers to the Settings collection. For editing the website view please visit the [Change Website](Change-Website) page._
+> **Note->** _This page refers to the Settings collection. For editing the website view please visit the [Change Website](Change-Website) page._
 
 Generic items collection that is used for configuration and other miscellaneous settings.
 
@@ -29,7 +29,7 @@ If Checked will specify that the Mobile Logo from the [Assets](Assets) collectio
 ## Checked
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=show-scroll-logo)
 
-**Note:** _The Call To Action button will still show when scrolling on mobile devices even if `Show Scroll Logo` is checked._
+**Note->** _The Call To Action button will still show when scrolling on mobile devices even if `Show Scroll Logo` is checked._
 
 # Hide Subnav
 If checked will hide the subnav on the main navigation even if there are navitems with items nested underneath them.
@@ -74,21 +74,21 @@ Simply lists the items one on top of the other.
 ### grid-2-column
 Displays items in a 2 column grid.
 
-**Note:**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
+**Note->**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
 
 ![Page Nav Type Dropdown](http://flux.modiphy.com/api/196?img=page-nav-2-column)
 
 ### grid-3-column
 Displays items in a 3 column grid. On vertically oriented tablet devices (768w - 1023w) the items are currently displayed in a 2 column grid.
 
-**Note:**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
+**Note->**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
 
 ![Page Nav Type Dropdown](http://flux.modiphy.com/api/196?img=page-nav-3-column)
 
 ### grid-4-column
 Displays items in a 4 column grid. On vertically oriented tablet devices (768w - 1023w) the items are currently displayed in a 2 column grid. 
 
-**Note:**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
+**Note->**: _By default, columns are only activated from **tablet** onwards. This means columns are stacked on top of each other on mobile._
 
 In the image below even though there are only 3 items notice the extra space available for the 4th item.
 

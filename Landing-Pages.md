@@ -42,7 +42,7 @@ Button text used for the Call To Action buttons.
   - [Header](#landing-page-header) Call To action button
   - Button in the [Call To Action Section](#call-to-action-section)
 
-> **Note:** The [link text](#Pages#link-text) field on landing pages has a different implementation than on a normal website._
+> **Note->** The [link text](#Pages#link-text) field on landing pages has a different implementation than on a normal website._
 
 ## Form Type
 Dropdown field that determines the layout of the banner area and how the form is displayed.
@@ -165,7 +165,7 @@ in a column to the right of the content adding padding-left and removing the mar
 ## Form
 HTML field for Iframe form code corresponding to this specific [Landing Page's](Landing-Pages) call to action.
 
-> **Note:** _Since an HTML field is used you can add text with [ezedit styles](Fonts-&-CSS#ezedit-css) above the form._
+> **Note->** _Since an HTML field is used you can add text with [ezedit styles](Fonts-&-CSS#ezedit-css) above the form._
 
 ## Form Image
 Optional background image for the [banner form](#form-banner) used on with the [banner-form](#banner-form) [Form Type](#form-type). 
@@ -177,12 +177,12 @@ Banner Title text. Applied to [featured banner](#featured-banner) using `banner-
 
 *Please view the [section title](Sections#title) reference to learn about section titles and banner titles*
 
-> **Note:** _Will use page [title](Pages#title) field if blank._
+> **Note->** _Will use page [title](Pages#title) field if blank._
 
 ## Banner Body
 HTML field used for 'banner-body' of [featured banner](#featured-banner) or `section-body` of [form section](#form-section)
 
-> **Note:** _Will only be displayed if field is not blank._
+> **Note->** _Will only be displayed if field is not blank._
 
 ## Banner Image
 Optional background image for [featured banner](#featured-banner) and [form section](#form-section). 
@@ -248,7 +248,7 @@ Dropdown field used to set the background color class of the [Call To Action Sec
 
 *Uses the [BG Color section field](Sections#bg-color) implementation.*
 
-> **Note:** _Will default to `is-transparent`._
+> **Note->** _Will default to `is-transparent`._
 
 ## Telephone
 Telephone number for this specific [Landing Page's](Landing-Pages). Displayed in top right of header on tablet screen sizes and greater (768px and up).
@@ -264,7 +264,7 @@ On mobile (less than 768px) screen sizes a 'Call' [button](Button) will be displ
 ```
 
 
-> **Note:** _Will only be displayed if field is not blank._
+> **Note->** _Will only be displayed if field is not blank._
 
 ## Telephone Title
 Optional title that is displayed above [telephone](#telephone) number in header.
@@ -287,7 +287,7 @@ Optional title that is displayed above [telephone](#telephone) number in header.
 
 ```
 
-> **Note:** _Will only be displayed if field is not blank._
+> **Note->** _Will only be displayed if field is not blank._
 
 ## Remarketing Code
 Multiline Text field for Google Remarketing Tag Code for this specific [Landing Page's](Landing-Pages).
@@ -295,7 +295,7 @@ Multiline Text field for Google Remarketing Tag Code for this specific [Landing 
 ## Facebook Pixel Code
 Multiline Text field for Facebook Pixel Code for this specific [Landing Page's](Landing-Pages). 
 
-> **Note:** _Added to bottom of page and will be loaded after page content so events will not trigger if the user leaves the page before page content is loaded._
+> **Note->** _Added to bottom of page and will be loaded after page content so events will not trigger if the user leaves the page before page content is loaded._
 
 ## Form Title
 Deprecated and no longer in use.
@@ -460,9 +460,10 @@ Notice the logo is linked to the form anchor.
 
 Logo is centered vertically within the header and will resize to account for the width of the [Landing Page Header Info](#landing-page-header-info).
 
-> **Note:** _The header height is not dynamic so if the height of the logo is too tall for the header you will need to [change the header height](#changing-landing-page-header-height) in the css._
+> **Note->** _The header height is not dynamic so if the height of the logo is too tall for the header you will need to [change the header height](#changing-landing-page-header-height) in the css._
 
-### Landing Page Header Info
+### 
+
 Landing Pages header info elements are determined by the [telephone](#telephone), [telephone title](#telephone-title), and [link text](#link-text) fields.
 
 - [Mobile header info](#mobile-header-info) is displayed on mobile screens (less than 768px).
@@ -543,7 +544,7 @@ Displayed on mobile screen sizes (below 768px). Contains the telephone title, te
 
 Notice the 'cta-button` [button](Button) element is linked to the form.
 
-**Note** _Will also add a [Section Nav](#navitem-html) to the left of the `telephone` `<div>` element on[section pages](Page-Type#sections) if they contain any items that utilize the [navitem](#navitem) section field._
+**Note->** _Will also add a [Section Nav](#navitem-html) to the left of the `telephone` `<div>` element on[section pages](Page-Type#sections) if they contain any items that utilize the [navitem](#navitem) section field._
 
 #### Header Info CSS
 ``` css
@@ -643,7 +644,7 @@ Notice all the absolute values are the same. To change the height simply replace
 ## Landing Page Banner Area
 Area below header and above the page content. Banner area sections are determined by the [Form Type](#form-type) dropdown field. The [banner](#landing-page-banner-area) can have multiple sections depending on the [Form Type](#form-type) that is selected.
 
-> **Note:** _If the [section-form](#section-form) type is selected the [section](Sections) that is added does not have the [banner class](Section-Type#sections-and-banners-explained)._
+> **Note->** _If the [section-form](#section-form) type is selected the [section](Sections) that is added does not have the [banner class](Section-Type#sections-and-banners-explained)._
 
 ### Featured Banner
 [Banner section](Section-Type#banner) used if [page-body-form](#page-body-form) [form type](#form-type) is selected.
@@ -654,7 +655,7 @@ You can also use the [banner size](Pages#banner-size) page field to adjust the b
 
 *Please view the [banner section type](Section-Type#banner) for reference.*
 
-> **Note:** _The Featured Banner section does not have any extra styles applied by the template but it does have a class of `is-featured-banner` as well as add some class names with a `featured-banner-` prefix._
+> **Note->** _The Featured Banner section does not have any extra styles applied by the template but it does have a class of `is-featured-banner` as well as add some class names with a `featured-banner-` prefix._
 
 ``` html
 
@@ -791,13 +792,13 @@ Notice the extra classes added with the `form-section-` prefix.
 
 *Please view the [section-form CSS](#section-form-css) to see the styles applied to the container for the [form iframe](#form)*
 
-> **Note:** _The Section Form section does not have any extra styles applied by the template but it does have a class of `is-form-section` as well as add some class names with a `form-section-` prefix._
+> **Note->** _The Section Form section does not have any extra styles applied by the template but it does have a class of `is-form-section` as well as add some class names with a `form-section-` prefix._
 
 
 ## Landing Page Content
 Landing Page body content is determined by the [page type](Pages#type) and [page content](Pages#content) fields of the page. In almost all cases the [page type](Pages#type) will either be [default](Page-Type#default) or [section](Page-Type#section).
 
-**Note** _Landing Pages with [sections](Sections) have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
+**Note->** _Landing Pages with [sections](Sections) have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
 
 *Please view the [section](Page-Type#section) reference for instructions on creating pages with [sections](Sections)*
 
@@ -816,9 +817,9 @@ The section will have the normal banner classes along with adding `is-cta` and `
 </section>
 ```
 
-> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
+> **Note->** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
 
-> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
+> **Note->** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
 
 
 ### Call To Action Section Type
@@ -833,13 +834,13 @@ The section will have add `is-cta` and `is-cta-section` classes.
 </section>
 ```
 
-> **Note:** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
+> **Note->** _Both [banner](#call-to-action-banner-type) and [section](#call-to-action-section-type) sections will have a `is-cta` class._
 
-> **Note:** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
+> **Note->** _The [bg color](#call-to-action-bg-color) will default to `is-transparent`. Check out the [section bg color](Sections#bg-color) for more general application of section background colors._
 
 ## Landing Page Footer
 The landing pages footer consists of a [Copyright](Copyright).  The copyright text for landing pages is determined by the website name instead of the website's organization's legal name.
 
 The code will search for the string '- Landing Pages' and remove it. A website with the name `Back to the Future - Landing Pages` will have copyright text of `Back to the Future`. 
 
-**Note** _The string is case sensitive and has to be an exact match to be removed._
+**Note->** _The string is case sensitive and has to be an exact match to be removed._

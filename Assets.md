@@ -38,9 +38,9 @@ Logo that appears in header
 
 # Renaming Items
 
-> **Note:** _The name field for images uploaded to the Flux is automatically generated from the filename but can easily be renamed._
+> **Note->** _The name field for images uploaded to the Flux is automatically generated from the filename but can easily be renamed._
 
-> **Note:** _[Landing Pages](Landing-Pages) only have one [logo](Landing-Pages#landing-page-logo) named `logo` that needs to be saved 2x the size._
+> **Note->** _[Landing Pages](Landing-Pages) only have one [logo](Landing-Pages#landing-page-logo) named `logo` that needs to be saved 2x the size._
 
 So, if you upload an image with the wrong filename simply rename the item using the `Name` field.
 

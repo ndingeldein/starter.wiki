@@ -29,17 +29,17 @@ There are two steps to add the ezedit CSS file.
 
 **Example URL:** `https://flux.modiphy.com/api/161?css=ezedit`
 
-> **Note:** _The only thing that needs to change in the url from site to site is the Site ID._
+> **Note->** _The only thing that needs to change in the url from site to site is the Site ID._
 
 
-> **Note:** _The name of the ezedit file does not actually matter but remember when adding it to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view. the name in the url needs to match._
+> **Note->** _The name of the ezedit file does not actually matter but remember when adding it to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view. the name in the url needs to match._
 
 ![Ezedit Styles Select](http://flux.modiphy.com/api/196?img=ezedit-styles)
 
 ## Custom CSS
 By default the website will look for a CSS file in the CSS collection with the name of **custom**. To take advantage of this, simply add or upload a CSS file with the name of **custom** and begin adding your own styles.
 
-> **Note:** _You do not need to add this css url to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view. because it is automatically loaded in by the website and it **should not be loaded into the Rich Text Editor**_
+> **Note->** _You do not need to add this css url to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view. because it is automatically loaded in by the website and it **should not be loaded into the Rich Text Editor**_
 
 ## Wufoo CSS
 There are three steps to add a wufoo CSS file.
@@ -56,9 +56,9 @@ There are three steps to add a wufoo CSS file.
 ![Adding Wufoo CSS Url](http://farm6.static.flickr.com/5124/5373596482_068be100e9_o.png)
 
 
-> **Note:** _The only thing that needs to change in the url from site to site is the Site ID._
+> **Note->** _The only thing that needs to change in the url from site to site is the Site ID._
 
-> **Note:** _Also you can add as many wufoo CSS files as you want by simply adding or uploading another file with a different name and folowing the same steps above._
+> **Note->** _Also you can add as many wufoo CSS files as you want by simply adding or uploading another file with a different name and folowing the same steps above._
 
 ## Adding additional CSS
 There are two steps to adding CSS to the website.  
@@ -66,7 +66,7 @@ There are two steps to adding CSS to the website.
 1. Create the CSS file either by adding an item to the CSS collection or by using a CSS url somewhere else on the internet.
 2. [Add the CSS url](#adding-css-url) to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view..
 
-> **Note:** _This is also how you add fonts that use css urls to the website. Most common example of this is a Google Font. This is explained in the [Fonts](#fonts) section on this page._
+> **Note->** _This is also how you add fonts that use css urls to the website. Most common example of this is a Google Font. This is explained in the [Fonts](#fonts) section on this page._
 
 # Fonts
 
@@ -84,7 +84,7 @@ There are two steps to add a Google Font.
 1. Get the CSS url from [Google Fonts](https://fonts.google.com/)
 2. [Add the CSS url](#adding-css-url) to the `Editor CSS Urls:` field in the [Change Website](Change-Website) view.
 
-> **Note:** _When adding a Google Font url to the `Editor CSS Urls:` field make sure to separate different fonts into different urls_
+> **Note->** _When adding a Google Font url to the `Editor CSS Urls:` field make sure to separate different fonts into different urls_
 
 ![Multiple Fonts](http://flux.modiphy.com/api/196?img=fonts-multiple)
 
@@ -102,7 +102,7 @@ Add CSS urls by adding the url to the [Editor CSS Urls](Change-Website#editor-cs
 ![Ezedit Styles Select](http://flux.modiphy.com/api/196?img=editor-css-urls)
 
 
-> **Note:** _You can add multiple urls by clicking the ![+](http://flux.modiphy.com/resources/layout/default/images/icons/add.png) icon below the **last** CSS url._
+> **Note->** _You can add multiple urls by clicking the ![+](http://flux.modiphy.com/resources/layout/default/images/icons/add.png) icon below the **last** CSS url._
 
-> **Note:** _CSS urls will be applied and loaded to the Rich Text Editor and the actual website._
+> **Note->** _CSS urls will be applied and loaded to the Rich Text Editor and the actual website._
 

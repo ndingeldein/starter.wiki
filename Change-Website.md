@@ -44,7 +44,7 @@ View the [Facebook Pixel Implementation Guide](https://www.facebook.com/business
 - Specifies the Meta Title that will appear on every page that has a blank [Meta Title Field](Pages#meta-title).
 - The Default Meta Title will be appended after the [page name](Pages#name) with a `-` as a separator.
 
-> **Note:** _A page with a populated [Meta Title Field](Pages#meta-title) will only use what is explicilty in the Meta Title Field and will not append the [Default Meta Title]_(#default-meta-title).
+> **Note->** _A page with a populated [Meta Title Field](Pages#meta-title) will only use what is explicilty in the Meta Title Field and will not append the [Default Meta Title]_(#default-meta-title).
 
 ## Editor CSS Urls
 CSS urls can be added here and will be loaded and applied both by the Rich Text Editor and the actual website.
@@ -68,5 +68,5 @@ The collections section of the [Change Website](Change-Website) view. is used to
 - delete collections with the ![X](http://flux.modiphy.com/resources/layout/default/images/icons/delete.png) icon.
 - add new collections by clicking the ![+](http://flux.modiphy.com/resources/layout/default/images/icons/add.png) icon located on the right of the Collections heading.
 
-> **Note** _When adding collections from this view you will remain on the [Change Website](Change-Website) view. page and not have the ability to select a [type](Flux-CMS-Basics#type) or [load defaults](Flux-CMS-Basics#defaults).  It is recommended that you add collections from the_
+> **Note->** _When adding collections from this view you will remain on the [Change Website](Change-Website) view. page and not have the ability to select a [type](Flux-CMS-Basics#type) or [load defaults](Flux-CMS-Basics#defaults).  It is recommended that you add collections from the_
 

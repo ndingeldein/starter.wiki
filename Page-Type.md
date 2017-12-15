@@ -5,9 +5,9 @@ With each page type section you will find the following...
 - Directions for setting up a [Page](Pages) of that [Type](Pages#type)
 - A link to an example on [http://starter.modiphy.com]
 
-> **Note** _Most of page types besides **default** require the [Content field](Pages#content) field to specify which collection contains the extra page content._
+> **Note->** _Most of page types besides **default** require the [Content field](Pages#content) field to specify which collection contains the extra page content._
 
-> **Note** _Custom page types can be added to sites on an individual basis._
+> **Note->** _Custom page types can be added to sites on an individual basis._
 
 # Page Types
 - [Default](#default)
@@ -32,7 +32,7 @@ The default page layout will vary from site to site based on the design that has
 - HTML page content that is read in from the [Rich Text Editor](Pages#rich-text-editor) field from the corresponding item.
 - A [Page Nav](Page-Nav) will be displayed if this page has subnavitems. The layout of the Page Nav is determined by the [Page Nav Type](Website-Settings#page-nav-type) setting in the [Website Settings](Website-Settings) collection.
 
-**Note** _All page types can also have extra functionality added by the developer by adding a php page corresponding with the page's [name field](Pages#name)._
+**Note->** _All page types can also have extra functionality added by the developer by adding a php page corresponding with the page's [name field](Pages#name)._
 
 # Section
 The section page type allows you to create a [Page](Pages) made of [sections](Sections) of various types and content.
@@ -53,14 +53,14 @@ The section page type allows you to create a [Page](Pages) made of [sections](Se
     - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
     - Click Save.
 
-**Note** _Landing Pages have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
+**Note->** _Landing Pages have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
 
-**Note** _The [Home Page Sections](Basic-Collections#home-page-sections) collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
+**Note->** _The [Home Page Sections](Basic-Collections#home-page-sections) collection in the [Basic Collection](Basic-Collections) is a collection with sections defaults since the home page usually has [sections](Sections)._
 
 # Google Map
 The Google Map page type adds a google map using the [main location](Locations#main-location) as the center, [Google Map Styles](Website-Settings#google-map-styles), and the [Google Map Zoom](Website-Settings#google-map-zoom). Each location from the [Locations](Locations) collection is added to the map using the [Map Marker](Assets#map-marker) asset. Markers are clickable opening up an info window with a clickale address.
 
-**Note** _If no [Map Marker](Assets#map-marker) asset is found the default google map marker is used._
+**Note->** _If no [Map Marker](Assets#map-marker) asset is found the default google map marker is used._
 
 ## Google Map Page Example:
 <http://starter.modiphy.com/contact>
@@ -79,7 +79,7 @@ The Google Map page type adds a google map using the [main location](Locations#m
     - Select `google-map` in the [Type](Pages#type) dropdown field.
     - Click Save.
 
-**Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
+**Note->** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
 
 # Photo Gallery
 The photo gallery page type allows you to create a [Page](Pages) with a photo gallery. The default behavior is to only have one collection of images. Currently thinking if we should have a *Photo Album* type for one collection and a *Photo Gallery* type for multiple collections.
@@ -105,7 +105,7 @@ Certain albums are ignored by default including:
     - Profile Pictures
     - Gallery
 
-> **Note** _The *Timeline Photos* album is included by default.  This album and any other albums can be blacklisted or whitelisted by notifying the developer._
+> **Note->** _The *Timeline Photos* album is included by default.  This album and any other albums can be blacklisted or whitelisted by notifying the developer._
 
 ## Facebook Gallery Page Example:
 <http://starter.modiphy.com/galleries/fb-gallery>
@@ -116,9 +116,9 @@ Certain albums are ignored by default including:
     - Add the Facebook Page Id to the [Facebook Id](Pages#facebook-id) field.
     - Click Save.
 
-> **Note** _If the [Facebook Id](Pages#facebook-id) field is left blank then the [Facebook Feed Id](Website-Settings#facebook-feed-id) website settings field will be used._
+> **Note->** _If the [Facebook Id](Pages#facebook-id) field is left blank then the [Facebook Feed Id](Website-Settings#facebook-feed-id) website settings field will be used._
 
-> **Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
+> **Note->** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
 
 # Facebook Album
 The Facebook Album page type allows you to create a [Page](Pages) that reads in a single Facebook Album
@@ -132,9 +132,9 @@ The Facebook Album page type allows you to create a [Page](Pages) that reads in 
     - Add the Facebook Album Id to the [Facebook Id](Pages#facebook-id) field.
     - Click Save.
 
-> **Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
+> **Note->** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
 
-> **Note** _Any Facebook album can be used not just albums associated with Facebook page determined by the [Facebook Feed Id](Website-Settings#facebook-feed-id) in the Website Settings collection._
+> **Note->** _Any Facebook album can be used not just albums associated with Facebook page determined by the [Facebook Feed Id](Website-Settings#facebook-feed-id) in the Website Settings collection._
 
 # Facebook Feed
 The Facebook Feed page type allows you to create a [Page](Pages) with a Facebook Feed generated by the Facebook page's timeline.
@@ -148,9 +148,9 @@ The Facebook Feed page type allows you to create a [Page](Pages) with a Facebook
     - Add the Facebook Page Id to the [Facebook Id](Pages#facebook-id) field.
     - Click Save.
 
-> **Note** _If the [Facebook Id](Pages#facebook-id) field is left blank then the [Facebook Feed Id](Website-Settings#facebook-feed-id) website settings field will be used._
+> **Note->** _If the [Facebook Id](Pages#facebook-id) field is left blank then the [Facebook Feed Id](Website-Settings#facebook-feed-id) website settings field will be used._
 
-> **Note** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
+> **Note->** _The [Content](Pages#content) field is not used because the content is loaded in from Facebook._
 
 # Accordion
 The accordion page type allows you to create a [Page](Pages) with an accordion with expandable items.
@@ -169,7 +169,7 @@ The accordion page type allows you to create a [Page](Pages) with an accordion w
     - Select the the collection that you created in step 1 in the [Content](Pages#content) dropdown field.
     - Click Save.
 
-> **Note** _The image field is optional._
+> **Note->** _The image field is optional._
 
 # Blog
 The blog page type allows you to create a [Page](Pages) with a blog. The blogposts will be added to an [HTML Pages]() collection with default Blog [default](Flux-CMS-Basics#default) fields. Blog post pages are automatically created from the Blog collection and given url safe [slugs](https://en.wikipedia.org/wiki/Semantic_URL#Slug) generated from the Blog Post's name field.
@@ -223,7 +223,7 @@ The vlog page type allows you to create a [Page](Pages) with a vlog. The vlog po
     - Add the youtube playlist id to the [Youtube Id](Pages#youtube-id) field.
     - Click Save.
 
-> **Note** _If the [Youtube Id](Pages#youtube-id) field is left blank then the [Modiphy youtube playlist](https://www.youtube.com/watch?v=AjP5KtztgOA&list=PL16B23533EE0B3B41) will be used to load in the videos._
+> **Note->** _If the [Youtube Id](Pages#youtube-id) field is left blank then the [Modiphy youtube playlist](https://www.youtube.com/watch?v=AjP5KtztgOA&list=PL16B23533EE0B3B41) will be used to load in the videos._
 
 # Events
 The events page type allows you to create a [Page](Pages) that displays a collection of events. The individual event pages will be added to a [Generic Items]() collection with default Events [default](Flux-CMS-Basics#default) fields. Event pages are automatically created with url safe [slugs](https://en.wikipedia.org/wiki/Semantic_URL#Slug) generated from the Event's name field.
@@ -241,7 +241,7 @@ Start Date of the event. Used to determine whether the post is visible on the we
 ### End Date
 Optional End date of the event.
 
-> **Note** _The end date is not checked or used to determine the visiblity of the event._
+> **Note->** _The end date is not checked or used to determine the visiblity of the event._
 
 ### Description
 HTML field that contains the description for the event.
@@ -304,7 +304,7 @@ Example Url: `/team/daenerys-targaryen`
 ## Team Member Page Example:
 <http://starter.modiphy.com/team/daenerys-targaryen>
 
-> **Note** _This is the default implementation of a team page. Customization of fields, adding contact info fields,  and using multiple collections is possible allowing the team page to be tailored to an individual site's needs._
+> **Note->** _This is the default implementation of a team page. Customization of fields, adding contact info fields,  and using multiple collections is possible allowing the team page to be tailored to an individual site's needs._
 
 ## Team Default Fields
 
@@ -317,7 +317,7 @@ Image for the team member that will be displayed on the Team Page, Team Member P
 ### Group
 Dropdown field that can be used to group team members is different categories such as `Executives` or `Staff`. Default implementation is to have team members grouped under their corresponding 'Group' heading.
 
-> **Note** _If no group is selected or if all the members are in the same group the group headings will not be shown._
+> **Note->** _If no group is selected or if all the members are in the same group the group headings will not be shown._
 
 
 ## Follow these steps to create a page of `team` type.
@@ -331,4 +331,4 @@ Dropdown field that can be used to group team members is different categories su
     - Click Save.
 3. Start Adding team members to the team collection you created in step 1!
 
-> **Note** _This is the default implementation of a team page. Customization of fields, adding contact info fields,  and using multiple collections is possible allowing the team page to be tailored to an individual site's needs._
+> **Note->** _This is the default implementation of a team page. Customization of fields, adding contact info fields,  and using multiple collections is possible allowing the team page to be tailored to an individual site's needs._
