@@ -68,8 +68,8 @@ Outputs [Main Location's](Locations#main-location) [Hours](Locations#fax) multil
 Outputs HTML link prepended with `mailto:` to to the [Main Location's](Locations#main-location) [email address](Locations#email).
 
 ```html
-<a href="mailto:{{ app('main-location')->email }}">
-    {{ app('main-location')->email }}
+<a href="mailto:{{ $mainLocation->email }}">
+    {{ $mainLocation->email }}
 </a>
 ```
 
