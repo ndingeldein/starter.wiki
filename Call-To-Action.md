@@ -52,4 +52,4 @@ On <http://starter.modiphy.com/> the **CTA form** button links to the form secti
 
 Notice the [Link Url](#link-url) field has the value `#cta-form` which matches the section slug based on the section's name. In this example `CTA Form` is converted to `cta-form`. The [Link Text](#link-text) field is left blank so the section button does not show.
 
-**Note** _Button in corresponding Call to Action section will only show if both [Link Url](#link-url) and [Link Text](#link-text) fields are not blank._
+**Note->** _Button in corresponding Call to Action section will only show if both [Link Url](#link-url) and [Link Text](#link-text) fields are not blank._
