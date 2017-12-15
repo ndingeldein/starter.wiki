@@ -74,7 +74,7 @@ Outputs HTML link prepended with `mailto:` to to the [Main Location's](Locations
 ```
 
 ### Social
-Uses the [Social Media](Social-Media) collection to output a nav. Does not rely on the [Main Location](Locations#main-location)
+Uses the [Social Media](Social-Media) collection to output a nav. Does not rely on the [Main Location](Locations#main-location) content.
 
 ```html
 <nav class="social-nav" itemscope itemtype="http://schema.org/Organization">
