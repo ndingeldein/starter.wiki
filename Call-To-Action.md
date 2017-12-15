@@ -47,7 +47,7 @@ If blank there will be no Call to Action header button for this item.
 ### Linking header button to section
 You can have the header button link to the corresponding section by adding a `#` plus the [section slug class](Sections#section-classes) based on the section's name to this field. You would also leave the [Link Text](#link-text) field blank so the section button does not appear.
 
-#### *Linking to section Example*
+#### **_Linking to section Example_**
 On <http://starter.modiphy.com/> the **CTA form** button links to the form section at the bottom of the page. You can view the item in the flux [here](http://flux.modiphy.com/site/item/196/1739#20529).
 
 Notice the [Link Url](#link-url) field has the value `#cta-form` which matches the section slug based on the section's name. In this example `CTA Form` is converted to `cta-form`. The [Link Text](#link-text) field is left blank so the section button does not show.
