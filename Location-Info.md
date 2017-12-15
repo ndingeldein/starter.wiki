@@ -132,6 +132,7 @@ Only used if the [type](#type) field is set to `custom`. Outputs the HTML to the
                     <!-- Title Field -->
                 </span> 
             </h2>
+        </div>
         <div class="location-info-body">
             <!-- HTML output depends on type field -->                 
         </div>
