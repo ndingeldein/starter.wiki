@@ -49,7 +49,7 @@ Outputs HTML link prepended with `tel:` to to the [Main Location's](Locations#ma
 ```
 
 ### Toll Free
-Outputs HTML link prepended with `tel:` to to the [Main Location's](Locations#main-location) [telephone number](Locations#telephone).
+Outputs HTML link prepended with `tel:` to to the [Main Location's](Locations#main-location) [toll free number](Locations#toll-free).
 
 ```html
 <!-- Telephone link is changed to only use digits -->
