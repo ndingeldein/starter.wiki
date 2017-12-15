@@ -13,7 +13,7 @@ There is an example of the default implmementation at <http://starter.modiphy.co
 Dropdown field that selects information from the [Main Location](Locations#main-location) to be output to the `location-body` element. 
 
 You have the following choices.
-*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
+*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css) for a reference on the implementation of the Location Info items.*
 
 - [Custom](#custom)
 - [Address](#address)
@@ -27,7 +27,7 @@ You have the following choices.
 ### Custom
 Will output the content from the [body](#body) field to the `location-body` element. This allows you to output whatever information is desired regardless of the [Main Location's](Locations#main-location) content.
 
-*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
+*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css) for a reference on the implementation of the Location Info items.*
 
 ### Address
 Outputs [Main Location's](Locations#main-location) [address](Locations#address). Clickable link to the [Main Location's](Locations#main-location) [google map link](Locations#google-map-url).
@@ -101,17 +101,17 @@ Uses the [Social Media](Social-Media) collection to output a nav. Does not rely 
 ## Title
 Multiple Input String field used for the title of the location info item. 
 
-*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
+*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css) for a reference on the implementation of the Location Info items.*
 
 ## Image
 Optional image that appears above the [title](#title). Image should be saved 2x the desired dimensions.
 
-*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
+*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css) for a reference on the implementation of the Location Info items.*
 
 ## Body
 Only used if the [type](#type) field is set to `custom`. Outputs the HTML to the `location-info-body` element.
 
-*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
+*See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css) for a reference on the implementation of the Location Info items.*
 
 # Location Info HTML
 
