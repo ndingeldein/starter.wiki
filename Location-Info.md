@@ -10,7 +10,7 @@ There is an example of the default implmementation at <http://starter.modiphy.co
 # Location Info Fields
 
 ## Type
-Dropdown field used to select which information from the [Main Location](Locations#main-location) is output to the `location-body` element. 
+Dropdown field that selects information from the [Main Location](Locations#main-location) to be output to the `location-body` element. 
 
 You have the following choices.
 *See the [Location Info HTML](#location-info-html) and [Location Info CSS](#location-info-css)for a reference on the implementation of the Location Info items.*
