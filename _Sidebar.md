@@ -28,6 +28,7 @@
 - [CSS](CSS-&-Fonts#css)
 - [Uploads](Uploads)
 - [Locations](Locations)
+- - [Location Info](Location-Info)
 - [Call To Action](Call-To-Action)
 - [Social Media](Social-Media)
 - [Banner Images](Banner-Images)
