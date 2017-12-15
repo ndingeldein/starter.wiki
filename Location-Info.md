@@ -144,6 +144,12 @@ Only used if the [type](#type) field is set to `custom`. Outputs the HTML to the
         ...
     </div>
 
+    <div class="location-info-item">
+        ...
+    </div>
+
+    ...
+
 </div>
 
 ```
@@ -152,7 +158,6 @@ Only used if the [type](#type) field is set to `custom`. Outputs the HTML to the
 ``` css
 
 /*
-
 Location items are displayed vertically until tablet screen
 sizes by default. Content is centered until table screen sizes as well.
 https://www.w3schools.com/css/css3_flexbox.asp
@@ -163,6 +168,13 @@ https://www.w3schools.com/css/css3_flexbox.asp
   align-items: center;
 }
 
+
+/*
+Starting at tablet screen sizes the items are displayed horizontally.
+The "space-between" value is used to evenly distribute the items in the
+available space.
+https://www.w3schools.com/css/css3_flexbox.asp
+ */
 @media screen and (min-width: 768px) {
   .location-info {   
     flex-direction: row;    
@@ -175,13 +187,15 @@ https://www.w3schools.com/css/css3_flexbox.asp
   text-align: center;
 }
 
+/*
+Items content is aligned to the left starting
+when the items are displayed horizontally.
+ */
 @media screen and (min-width: 768px) {
   .location-info-item {
     text-align: left;
   }
 }
-
-
 
 @media screen and (max-width: 767px) {
   .location-info-item:not(:first-child) {
@@ -189,6 +203,9 @@ https://www.w3schools.com/css/css3_flexbox.asp
   }
 }
 
+/*
+Default styles for the title and body elements
+ */
 .location-info-title {
   font-weight: 700;
   text-transform: uppercase;
