@@ -1,7 +1,5 @@
 [Basic collection](Basic-Collections) that contains banner images for the website.
 
-View the [Banner Images](Basic-Collections#banner-images) section on the [Basic Collections](Basic-Collections) page for directions on creating the Banner Images collection.
-
 # On This Page
 - [Implemenation](#implemenation)
 

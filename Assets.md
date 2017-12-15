@@ -1,3 +1,5 @@
+[Basic collection](Basic-Collections) used for to hold website template images such as the logo, watermark, etc.
+
 Listed below are the images that are automatically loaded in based on their name along with their function and any instructions. Extensions are provided when needed otherwise the image MIME type does not matter. Images with the *2x* distinction need to be saved twice the desired display size for retina display devices such as mobile phones. 
 
 # On this page

@@ -1,4 +1,4 @@
-> **Note->** _This page focuses on creating the pages within the HTML Pages collections nested underneath the **Pages**_ Collection.  For instructions on creating the actual **Pages Collections** please refer to the [Pages section](Basic-Collections#pages) on the Basic Collections page.
+> **Note->** _This page focuses on creating the pages within the HTML Pages collections nested underneath the **Pages**_ Collection.
 
 # On This Page
 - [Pages Collection](pages-collection)

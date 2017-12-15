@@ -1,7 +1,5 @@
 [Basic collection](Basic-Collections) that contains Social Media for the website.
 
-View the [Social Media](Basic-Collections#social-media) section on the [Basic Collections](Basic-Collections) page for directions on creating the Social Media collection.
-
 # On this Page
 - [Fields](#fields)
     + [Platform](#platform)

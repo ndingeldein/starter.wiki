@@ -1,7 +1,5 @@
 [Basic collection](Basic-Collections) that contains the items for each location related to the website.
 
-View the [locations](Basic-Collections#locations) section on the [Basic Collections](Basic-Collections) page for directions on creating the locations collection.
-
 # On this Page
 - [Main Location](#main-location)
 - [Fields](#fields)
