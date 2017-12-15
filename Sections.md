@@ -6,6 +6,8 @@ Sections either have a `section` or `banner` class depending on the [Section Typ
 
 _Please view the [Section Type tables](Section-Type#section-type-tables) to see whether the `banner` class is used for specific sections._
 
+There is an example of the a section page at <http://starter.modiphy.com/section>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1762).
+
 # On This Page
 - [Section Classes](#section-classes)
 - [Section Fields](#section-fields)    

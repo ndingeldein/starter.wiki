@@ -4,6 +4,8 @@ The Call to Actions collection is now a [Sections](Sections) collection with the
 
 *Please view the [Sections](#sections) and the [Section Type](Section-Type) pages for reference.*
 
+There is an example of the default implmementation at <http://starter.modiphy.com/default>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1739).
+
 # On This Page
 
 - [Call to Action Header Buttons](#call-to-action-header-buttons)

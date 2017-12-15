@@ -2,6 +2,8 @@
 
 Generic items collection that is used for configuration and other miscellaneous settings.
 
+There is an example of the default implementation for this [basic collection](Basic-Collections) at <http://starter.modiphy.com/default>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1730).
+
 # Default Fields
 Below are the current default fields for the Website Settings collection with an explanation of each
 
@@ -20,13 +22,17 @@ If Checked will specify the site should be a [Starter Site](Starter-Site).  Curr
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=starter-site)
 
 # Show Scroll Logo
+## This field has been deprecated and no longer in use.
+The logo is no longer replaced by the [Call to Action](Call-To-Action) on scroll. Please use this for reference for websites created before **12/1/2017**.
+
+## Deprecated reference for Show Scroll Logo
 If Checked will specify that the Mobile Logo from the [Assets](Assets) collection will show on desktop when scrolling instead of the Call To Action button which is the default behavior.
 
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=check-show-scroll-logo)
 
-## Unchecked
+### Unchecked
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=show-Call-To-Action)
-## Checked
+### Checked
 ![Check Starter Site](http://flux.modiphy.com/api/196?img=show-scroll-logo)
 
 **Note->** _The Call To Action button will still show when scrolling on mobile devices even if `Show Scroll Logo` is checked._

@@ -1,5 +1,7 @@
 [Basic collection](Basic-Collections) that contains the items for each location related to the website.
 
+There is an example of the default implementation for this [basic collection](Basic-Collections) at <http://starter.modiphy.com/default>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1738).
+
 # On this Page
 - [Main Location](#main-location)
 - [Fields](#fields)

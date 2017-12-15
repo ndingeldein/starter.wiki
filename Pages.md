@@ -1,5 +1,7 @@
 > **Note->** _This page focuses on creating the pages within the HTML Pages collections nested underneath the **Pages**_ Collection.
 
+There is an example of the default implementation of the Pages [basic collection](Basic-Collections) at <http://starter.modiphy.com/default>. You can view the navigation collection in the flux that the example is using [here](http://flux.modiphy.com/site/manage/196#1738).
+
 # On This Page
 - [Pages Collection](pages-collection)
 - [Page Layout](#page-layout)
