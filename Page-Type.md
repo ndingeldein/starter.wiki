@@ -6,7 +6,7 @@ With each page type section you will find the following...
 - An example with the following links.
   + Link to live example on <http://starter.modiphy.com>
   + Link to the corresponding page in the [flux starter files website](http://flux.modiphy.com/admin/sites?view=196)
-  + If the page type uses the [content](Sections#content) field, a link to that page's content collection.
+  + If the page type uses the [content](Pages#content) field, a link to that page's content collection.
 
 > **Note->** _Most of page types besides **default** require the [Content field](Pages#content) field to specify which collection contains the extra page content._
 
