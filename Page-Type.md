@@ -85,7 +85,7 @@ The Google Map page type adds a google map using the [main location](Locations#m
 The photo gallery page type allows you to create a [Page](Pages) with a photo gallery. The default behavior is to only have one collection of images. Currently thinking if we should have a *Photo Album* type for one collection and a *Photo Gallery* type for multiple collections.
 
 ## Photo Gallery Page Example:
-<http://starter.modiphy.com/photo-gallery>
+<http://starter.modiphy.com/galleries/photo-gallery>
 
 ## Follow these steps to create a page of `photo-gallery` type.
 1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the photo gallery images.
@@ -268,7 +268,7 @@ Optional Address Field for the location of the event. A Google Map link is autom
 # News
 The news page type allows you to create a [Page](Pages) that displays a collection of news items. The individual news pages will be added to an [HTML Pages]() collection with default News [default](Flux-CMS-Basics#default) fields. News pages are automatically created with url safe [slugs](https://en.wikipedia.org/wiki/Semantic_URL#Slug) generated from the Event's name field.
 
-Example Url: `/recent-news/in-the-north-the-first-direwolf-spotting-in-over-200-years`
+Example Url: `/news/in-the-north-the-first-direwolf-spotting-in-over-200-years`
 
 ## News Page Example:
 <http://starter.modiphy.com/news>
