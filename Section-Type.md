@@ -535,29 +535,81 @@ Facebook Feed
 # Video Playlist
 
 # Section Type Examples
-- [Default](#default) - <http://starter.modiphy.com/sections/default#default>
-- [Page HTML](#page-html) - <http://starter.modiphy.com/sections/default#page-html>
-- [Image Series](#image-series) - <http://starter.modiphy.com/sections/default#image-series>
-- [Banner](#banner) - <http://starter.modiphy.com/sections/banner-hero#banner>
-- [Banner Medium](#banner-medium) - <http://starter.modiphy.com/sections/banner-hero#banner-medium>
-- [Banner Fullheight](#banner-fullheight) - <http://starter.modiphy.com/sections/banner-hero#banner-fullheight>
-- [Hero Video](#hero-video) - <http://starter.modiphy.com/sections/banner-hero#hero-video>
-- [Hero Image Series](#hero-image-series) - <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
-- [Hero Image Tag Series](#hero-image-tag-series) - <http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
-- [Hero Custom](#hero-custom) - No example because this depends on the design
-- [Image Left](#image-left) - <http://starter.modiphy.com/sections/two-columns#image-left>
-- [Image Right](#image-left) - <http://starter.modiphy.com/sections/two-columns#image-right>
-- [Image Left Series](#image-left-series) - <http://starter.modiphy.com/sections/two-columns#image-left-series>
-- [Image Right Series](#image-right-series) - <http://starter.modiphy.com/sections/two-columns#image-right-series>
-- [Facebook Feed](#facebook-feed) - <http://starter.modiphy.com/sections/gallery#facebook-feed>
-- [Facebook Album](#facebook-album) - <http://starter.modiphy.com/sections/gallery#facebook-album>
-- [Grid 2 Column](#grid-2-column) - <http://starter.modiphy.com/sections/grid-columns#grid-2-column>
-- [Grid 3 Column](#grid-3-column) - <http://starter.modiphy.com/sections/grid-columns#grid-3-column>
-- [Grid 4 Column](#grid-4-column) - <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
-- [Accordion](#accordion) - <http://starter.modiphy.com/sections/default#accordion>
-- [Photo Gallery](#photo-gallery) - <http://starter.modiphy.com/sections/gallery#photo-gallery>
-- [Column Left](#column-left) - <http://starter.modiphy.com/sections/two-columns#column-left>
-- [Column Right](#column-right) - <http://starter.modiphy.com/sections/two-columns#column-right>
-- [Video Left](#video-left) - <http://starter.modiphy.com/sections/two-columns#video-left>
-- [Video Right](#video-right) - <http://starter.modiphy.com/sections/two-columns#video-right>
-- [Video Playlist](#video-playlist) - <http://starter.modiphy.com/sections/gallery#video-playlist>
+## Default
+<http://starter.modiphy.com/sections/default#default>
+
+## Page HTML
+<http://starter.modiphy.com/sections/default#page-html>
+
+## Image Series
+<http://starter.modiphy.com/sections/default#image-series>
+
+## Banner
+<http://starter.modiphy.com/sections/banner-hero#banner>
+
+## Banner Medium
+<http://starter.modiphy.com/sections/banner-hero#banner-medium>
+
+## Banner Fullheight
+<http://starter.modiphy.com/sections/banner-hero#banner-fullheight>
+
+## Hero Video
+<http://starter.modiphy.com/sections/banner-hero#hero-video>
+
+## Hero Image Series
+<http://starter.modiphy.com/sections/banner-hero#hero-image-series>
+
+## Hero Image Tag Series
+<http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
+
+## Hero Custom
+This does not have an example because it changes for each website based on the design.
+
+## Image Left
+<http://starter.modiphy.com/sections/two-columns#image-left>
+
+## Image Right
+<http://starter.modiphy.com/sections/two-columns#image-right>
+
+## Image Left Series
+<http://starter.modiphy.com/sections/two-columns#image-left-series>
+
+## Image Right Series
+<http://starter.modiphy.com/sections/two-columns#image-right-series>
+
+## Facebook Feed
+<http://starter.modiphy.com/sections/gallery#facebook-feed>
+
+## Facebook Album
+<http://starter.modiphy.com/sections/gallery#facebook-album>
+
+## Grid 2 Column
+<http://starter.modiphy.com/sections/grid-columns#grid-2-column>
+
+## Grid 3 Column
+<http://starter.modiphy.com/sections/grid-columns#grid-3-column>
+
+## Grid 4 Column
+<http://starter.modiphy.com/sections/grid-columns#grid-4-column>
+
+## Accordion
+<http://starter.modiphy.com/sections/default#accordion>
+
+## Photo Gallery
+<http://starter.modiphy.com/sections/gallery#photo-gallery>
+
+## Column Left
+<http://starter.modiphy.com/sections/two-columns#column-left>
+
+## Column Right
+<http://starter.modiphy.com/sections/two-columns#column-right>
+
+## Video Left
+<http://starter.modiphy.com/sections/two-columns#video-left>
+
+## Video Right
+<http://starter.modiphy.com/sections/two-columns#video-right>
+
+## Video Playlist
+<http://starter.modiphy.com/sections/gallery#video-playlist>
+
