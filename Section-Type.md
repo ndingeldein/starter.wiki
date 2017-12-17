@@ -536,13 +536,13 @@ Facebook Feed
 
 # Section Type Examples
 ## Default
-<http://starter.modiphy.com/sections/default#default>
+<http://starter.modiphy.com/sections/default-sections#default>
 
 ## Page HTML
-<http://starter.modiphy.com/sections/default#page-html>
+<http://starter.modiphy.com/sections/default-sections#page-html>
 
 ## Image Series
-<http://starter.modiphy.com/sections/default#image-series>
+<http://starter.modiphy.com/sections/default-sections#image-series>
 
 ## Banner
 <http://starter.modiphy.com/sections/banner-hero#banner>
@@ -593,7 +593,7 @@ This does not have an example because it changes for each website based on the d
 <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
 
 ## Accordion
-<http://starter.modiphy.com/sections/default#accordion>
+<http://starter.modiphy.com/sections/default-sections#accordion>
 
 ## Photo Gallery
 <http://starter.modiphy.com/sections/gallery#photo-gallery>
