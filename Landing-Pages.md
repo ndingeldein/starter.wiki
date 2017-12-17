@@ -12,6 +12,9 @@ Just like regular websites landing pages will load in the [custom CSS](Fonts-&-C
 - [Landing Page Fields](#landing-page-fields)
     + [Link Text](#link-text)
     + [Form Type](#form-type)
+      * [page-body-form](#page-body-form)
+      * [banner-form](#banner-form)
+      * [section-form](#section-form)
     + [Form](#form)
     + [Form Image](#form-image)
     + [Banner Title](#banner-title)
@@ -57,6 +60,9 @@ There are 3 options
 Displays the [featured banner](#featured-banner) at the top of the page.
 Displays the [form](#form) in a column to the right of the page content. The form is displayed below the page content on mobile screen sizes (less than 768px).
 
+#### page-body-form example
+<http://starter.modiphy.promo/page-body-form>
+
 #### page-body-form HTML
 A column with the `is-5` helper class is added. This creates a column using 5 out of the 12 grid columns. The page body content will fill the rest of the horizontal space.
 
@@ -99,6 +105,9 @@ If you create a [page-html](Sections#page-html) section the form will be added s
 ### banner-form
 Displays the [featured banner](#featured-banner) above the [form banner](#form-banner).
 
+#### banner-form example
+<http://starter.modiphy.promo/banner-form>
+
 #### banner-form CSS
 This is the CSS applied to the container of the form iframe.
 ``` css
@@ -132,6 +141,9 @@ This is the html applied to the container of the [form](#form).
 
 ### section-form
 Displays the [form section](#form-section) at the top of the layout instead of the [featured banner](#featured-banner).
+
+#### section-form example
+<http://starter.modiphy.promo/section-form>
 
 #### section-form CSS
 This is the CSS applied to the container of the form iframe.
