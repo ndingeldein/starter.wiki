@@ -554,7 +554,7 @@ Facebook Feed
 <http://starter.modiphy.com/sections/banner-hero#banner-fullheight>
 
 ## Hero Video
-<http://starter.modiphy.com/sections/banner-hero#hero-video>
+Coming Soon!
 
 ## Hero Image Series
 <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
