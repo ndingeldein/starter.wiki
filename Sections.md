@@ -26,6 +26,7 @@ There is an example of the a section page at <http://starter.modiphy.com>. You c
     - [Facebook Id](#facebook-id)
     - [Youtube Id](#youtube-id)
     - [Responsive Helper](#responsive-helper)
+    - [Extra Body](#extra-body)
 
 # Section Classes
 
@@ -556,3 +557,7 @@ Dropdown field that adds the selected responsive helper class to the section to 
 
 ### **PROTIP->**_These responsive helper classes can be added to any html element on the website._
 
+## Extra Body
+Rich Text field that is used on [Column Left](Section-Type#column-left) and [Column Right](Sections#column-right) section types.
+
+Displayed above normal section content on mobile screen sizes. Displayed in a column to the left or right of the normal section content on tablet secreen sizes and above.

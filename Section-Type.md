@@ -29,8 +29,8 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 | Default | is-default | yes image | yes video | yes body
 | Page HTML | is-page-html | no image | no video | no body
 | Image Series | is-image-series | yes image | no video | yes body
-| Image Left | is-image-left | yes image | no video | yes body
-| Image Right | is-image-right | yes image | no video | yes body
+| Image Left | is-image-left | yes image | yes video | yes body
+| Image Right | is-image-right | yes image | yes video | yes body
 | Image Right Series | is-image-right-series | no image | yes video | yes body
 | Image Left Series | is-image-left-series | no image | yes video | yes body
 | Facebook Feed | is-facebook-feed | yes image | no video | yes body
@@ -39,7 +39,7 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 | Grid 3 Column | is-grid-3-column | yes image | no video | yes body
 | Grid 4 Column | is-grid-4-column | yes image | no video | yes body
 | Accordion | is-accordion | yes image | no video | yes body
-| Photo Gallery | is-photo-gallery image | yes video | no | yes body
+| Photo Gallery | is-photo-gallery image | yes video | no video | yes body
 | Video Left | is-video-left image | no | yes video | yes body
 | Video Right | is-video-right image | no | yes video | yes body
 
@@ -58,9 +58,12 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 Listed below are the default section types that are available with sites that are created with the Starter Files. 
 
 With each section type you will find the following...
-- A brief description
+- A brief description. If the section type uses the [content](Sections#content) field then there will be a reference for the content collection fields.
 - Directions for setting up a [Section](Sections) of that [Type](Sections#type)
-- A link to an example on <http://starter.modiphy.com>
+- An example with the following links.
+  + Link to live example on <http://starter.modiphy.com>
+  + Link to the corresponding section in the [flux starter files website](http://flux.modiphy.com/admin/sites?view=196)
+  + If the uses the [content](Sections#content) field, a link to that section's content collection.
 
 > **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
 
@@ -97,6 +100,16 @@ With each section type you will find the following...
 
 # Default
 The default section has a class of `section` and `.is-default`. The `default` type is used if no type is selected in the dropdown. This type provides the blueprint for all the other section types.
+
+## Follow these steps to create a section of `default` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `default` section.
+    - Select `default` in the [Type](Sections#type) dropdown field.
+    - Optionally add content using the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+    - Click Save.
+
+## Default Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#default>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21270>
 
 ## Default HTML
 Example of the HTML for a [section](Sections) with the default type.
@@ -209,7 +222,17 @@ View the [BG Image field](Sections#BG-Image) reference on the [Sections](Section
 # Page HTML
 The `page-html` section has a class of `section` and `.is-page-html`. The `page-html` type will load the HTML from the parent [section page](Page-Type#section) [Rich Text Editor](Pages#rich-text-editor).
 
-This section type does does utilized any of the other [Section Fields](Sections#section-fields).
+This section type does does utilize any of the other [Section Fields](Sections#section-fields).
+
+## Follow these steps to create a section of `page-html` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `page-html` section.
+    - Select `page-html` in the [Type](Sections#type) dropdown field.
+    - Click Save.
+2. Add content to the [section page's](Page-Type#section) [Rich Text Editor](Pages#rich-text-editor).
+
+## Page HTML Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#page-html>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21271>
 
 # Image Series
 `image-series` section has a class of `section` and `is-image-series`. The `image-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
@@ -223,11 +246,26 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save on the collection.
 2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` section.
     - Select `image-series` in the [Type](Sections#type) dropdown field.
-    - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
 
+## Image Series Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#image-series>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21272>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1887>
+
 # Banner
-The `banner` type has a class of `section`, `banner` and `is-banner`.
+The `banner` type has a class of `section`, `banner` and `is-banner`. Adds a banner section with the centered content on all screen sizes.
+
+## Follow these steps to create a section of `banner` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `banner` section.
+    - Select `banner` in the [Type](Sections#type) dropdown field.
+    - Optionally add content using the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+    - Click Save.
+
+## Banner Example
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21286>
 
 ## Banner HTML
 The `banner` html is similar to the [default](#default) type but replacing the classes `section-` prefix with `banner-`.
@@ -378,6 +416,20 @@ If you want to increase the padding add a `banner-content` style in the [custom 
 # Banner Medium
 Banner section with class `banner`, `is-medium`, and `is-banner-medium`.
 
+Identical to [banner](Sections#banner) section type except `banner-content` and `banner-title` top and bottom padding is increased from 1.25em to 3em.
+
+If the the first section is a [banner-medium](Sections#banner-medium) section then a [scroll down arrow](Assets#scroll-arrow) will be added.
+
+## Follow these steps to create a section of `banner-medium` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `banner-medium` section.
+    - Select `banner-medium` in the [Type](Sections#type) dropdown field.
+    - Optionally add content using the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+    - Click Save.
+
+## Banner Medium Example
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner-medium>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21287>
+
 ## Banner Medium CSS
 ``` css
 
@@ -395,7 +447,24 @@ _Please view [BG color section field](Sections#BG-color) for a reference on how 
 > **Note->** _If the banner is the first section then a scroll arrow will be added beneath the content._
 
 # Banner Fullheight
-Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`. This banner type will set the height to 100% of the viewport height at destop widths (1024px) and above.
+Banner section with class `banner`, `is-fullheight`, and `is-banner-fullheight`.
+
+Identical to [banner-medium](Sections#banner-medium) section type except height of banner is set to 100% of the viewport height on screens 1024px wide and above. The content is centered vertically.
+
+On screen sizes less that 1024px the banner has a top and bottom padding of `3em`, the same as the the [banner-medium](Sections#banner-medium) section type.
+
+Like the [banner-medium](Sections#banner-medium) section type if this is the first section then a [scroll down arrow](Assets#scroll-arrow) will be added.
+
+
+## Follow these steps to create a section of `banner-fullheight` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `banner-fullheight` section.
+    - Select `banner-fullheight` in the [Type](Sections#type) dropdown field.
+    - Optionally add content using the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+    - Click Save.
+
+## Banner Fullheight Example
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner-fullheight>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21288>
 
 ## Banner Fullheight CSS
 ``` css
@@ -445,6 +514,10 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save.
 3. Upload images to the Images collection you created in step 1. 
 
+## Hero Image Series Example
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21289>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1889>
 
 # Hero Image Tag Series
 `hero-image-tag-series` section has a class of `section` and `is-hero-image-tag-series`. The `hero-image-tag-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
@@ -462,6 +535,11 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save.
 3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
 
+## Hero Image Tag Series Example
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21290>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1890>
+
 # Hero Custom
 Custom Banner that varies depending on the design. Usually used on the first home page section.
 
@@ -472,12 +550,32 @@ The column content is centered vertically.
 
 On mobile screens sizes the image is displayed above the rest of the content.
 
+## Follow these steps to create a section of `image-left` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `image-left` section.
+    - Select `image-left` in the [Type](Sections#type) dropdown field.
+    - Add an image to the [image](Sections#image) field.
+    - Click Save.
+
+## Image Left Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21293>
+
 # Image Right
 `image-right` section has a class of `section` and `is-image-right`. The `image-right` type adds an image to a column to the right using the [image](Sections#image) field.
 
 The column content is centered vertically.
 
 On mobile screens sizes the image is displayed above the rest of the content.
+
+## Follow these steps to create a section of `image-right` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `image-right` section.
+    - Select `image-right` in the [Type](Sections#type) dropdown field.
+    - Add an image to the [image](Sections#image) field.
+    - Click Save.
+
+## Image Right Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21297>
 
 # Image Left Series
 `is-image-left-series` section has a class of `section` and `is-image-left-series`. The `is-image-left-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field. The image series is added in a column to the left.
@@ -495,9 +593,14 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save on the collection.
 2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-left-series` section.
     - Select `image-left-series` in the [Type](Sections#type) dropdown field.
-    - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
 3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+
+## Image Left Series Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-left-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21294>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1892>
 
 # Image Right Series
 `is-image-right-series` section has a class of `section` and `is-image-right-series`. The `is-image-right-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field. The image series is added in a column to the right.
@@ -515,101 +618,374 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Click Save on the collection.
 2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-right-series` section.
     - Select `image-right-series` in the [Type](Sections#type) dropdown field.
-    - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
 3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
 
+## Image Right Series Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-right-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21297>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1891>
+
 # Facebook Feed
-Facebook Feed
+Uses the [Facebook Id](Sections#facebook-id) field to display the timeline of a Facebook page in a multiline grid. If left blank the [Facebook Feed Id](Website-Settings#facebook-feed-id) field in the [Settings](Website-Settings) collection will be used. If a Facebook post does not have an image the [default](Banner-Images#implementation) image in the [Banner Images](Banner-Images) collection will be used.
+
+Default number of posts shown is 6.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `facebook-feed` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `facebook-feed` section.
+    - Select `facebook-feed` in the [Type](Sections#type) dropdown field.
+    - Enter a valid Facebook Page Id in the [Facebook Id](Sections#facebook-id) field.
+    - Click Save.
+
+## Facebook Feed Example
+- Live Example: <http://starter.modiphy.com/sections/gallery#facebook-feed>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21329>
 
 # Facebook Album
+Uses the [Facebook Id](Sections#facebook-id) field to display a Facebook album in a multiline grid. If left blank then a default section will be used instead. Images are clickable to view the full image in a modal overlay.
+
+Default photo limit is 12.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `facebook-album` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `facebook-album` section.
+    - Select `facebook-album` in the [Type](Sections#type) dropdown field.
+    - Enter a valid Facebook Album Id in the [Facebook Id](Sections#facebook-id) field.
+    - Click Save.
+
+## Facebook Album Example
+- Live Example: <http://starter.modiphy.com/sections/gallery#facebook-album>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21332>
+
 # Grid 2 Column
+Multiline two column grid. Columns are added at 1024px width.
+
+[Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
+
+Content is centered by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `grid-2-column` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-2-column` section.
+    - Select `grid-2-column` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+
+## Grid 2 Column Example
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21325>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1893>
+
 # Grid 3 Column
+Multiline 3 column grid. Columns are added at 1024px width.
+
+[Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
+
+Content is centered by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `grid-3-column` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-3-column` section.
+    - Select `grid-3-column` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+
+## Grid 3 Column Example
+- Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-3-column>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21326>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1894>
+
 # Grid 4 Column
+Multiline 4 column grid. Two Column grid at 768px. Four column grid at 1024px.
+
+[Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
+
+Content is centered by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `grid-4-column` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-4-column` section.
+    - Select `grid-4-column` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+
+## Grid 4 Column Example
+- Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21327>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1895>
+
 # Accordion
+[Content](Sections#content) field is used to select an **HTML Pages** collection to display an accordion with collapsable content. The **HTML Pages** collection can optionally have an **image** field which is loaded above the HTML content for each item.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `accordion` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `HTML Pages` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to add an Image field.
+      + Add a field with a name of `Image`.
+      + Select `File` from the **Type** dropdown.
+      + Click on the ![Gear Icon](http://flux.modiphy.com/resources/layout/default/images/icons/gear.png) on the field you just created.
+      + Select `Images` from the dropdown.
+      + Click Save.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `accordion` section.
+    - Select `accordion` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Add pages to the HTML Pages collection you created in step 1 and add content to the [Rich Text Editor](Pages#rich-text-editor) and **Image** field where applicable.
+
+## Accordion Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#accordion>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21273>
+- Flux Content Collection <http://flux.modiphy.com/site/manage/196#1888>
+
 # Photo Gallery
+Photo Gallery is displayed in multiline grid. Images are clickable to view full sized image in a modal overlay.
+
+[Content](Sections#content) field is used to select an Images collection.  Optionally a caption field can be added to the Images Collection. Captions appear on rollover by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `photo-gallery` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option of adding a Single Line String field with a name of `caption`.    
+      + Add a field with a name of `Caption`.
+      + Select `String (Single Line)` from the `Type` dropdown.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `photo-gallery` section.
+    - Select `photo-gallery` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Upload images to the Images collection you created in step 1 and add content to the `caption` field where applicable.
+
+## Photo Gallery Example
+- Live Example: <http://starter.modiphy.com/sections/gallery#photo-gallery>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21328>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1896>
+
 # Column Left
+Displays [Extra Body](Sections#extra-body) field content in a column on the left and other section content to a column on the right. On mobile screen sizes the [Extra Body](Sections#extra-body) field content is shown above the other section content.
+
+Content is aligned to the top unlike other [column sections](#column-sections) which the content is centered vertically by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+
+## Follow these steps to create a section of `column-left` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `column-left` section.
+    - Select `column-left` in the [Type](Sections#type) dropdown field.
+    - Add content to the [Extra Body](Sections#extra-body) field.
+    - Click Save.
+
+## Column Left Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#column-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21292>
+
 # Column Right
+Displays [Extra Body](Sections#extra-body) field content in a column on the right and other section content to a column on the left. On mobile screen sizes the [Extra Body](Sections#extra-body) field content is shown above the other section content.
+
+Content is aligned to the top unlike other [column sections](#column-sections) which the content is centered vertically by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color) and [youtube id](Sections#youtube-id) fields.
+
+## Follow these steps to create a section of `column-right` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `column-right` section.
+    - Select `column-right` in the [Type](Sections#type) dropdown field.
+    - Add content to the [Extra Body](Sections#extra-body) field.
+    - Click Save.
+
+## Column Right Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#column-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21296>
+
 # Video Left
+Uses the [Youtube Id](Sections#youtube-id) field to display a Youtube Video Embed in a column on the left and other section content to a column on the right. On mobile screen sizes the Youtube Video Embed is shown above the other section content.
+
+The column content is centered vertically.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `video-left` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `video-left` section.
+    - Select `video-left` in the [Type](Sections#type) dropdown field.
+    - Add valid Youtube Video Id to the [Youtube Id](Sections#youtube-id) field.
+    - Click Save.
+
+## Video Left Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#video-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21295>
+
 # Video Right
+Uses the [Youtube Id](Sections#youtube-id) field to display a Youtube Video Embed in a column on the right and other section content to a column on the left. On mobile screen sizes the Youtube Video Embed is shown above the other section content.
+
+The column content is centered vertically.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `video-right` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `video-right` section.
+    - Select `video-right` in the [Type](Sections#type) dropdown field.
+    - Add valid Youtube Video Id to the [Youtube Id](Sections#youtube-id) field.
+    - Click Save.
+
+## Video Right Example
+- Live Example: <http://starter.modiphy.com/sections/two-columns#video-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21299>
+
 # Video Playlist
+[Youtube Id](Sections#youtube-id) field is used to display a multiline grid of youtube video embeds. [Youtube Id](Sections#youtube-id) should be set to a Youtube playlist id.
+
+Maximum 12 videos will be shown by default.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+## Follow these steps to create a section of `video-playlist` type.
+1. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `video-playlist` section.
+    - Select `video-playlist` in the [Type](Sections#type) dropdown field.
+    - Enter a valid Facebook Playlist Id in the [Youtube Id](Sections#youtube-id) field.
+    - Click Save.
+
+## Video Playlist Example
+- Live Example: <http://starter.modiphy.com/sections/gallery#video-playlist>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21331>
 
 # Section Type Examples
 ## Default
-<http://starter.modiphy.com/sections/default-sections#default>
+
+- Live Example: <http://starter.modiphy.com/sections/default-sections#default>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21270>
 
 ## Page HTML
-<http://starter.modiphy.com/sections/default-sections#page-html>
+- Live Example: <http://starter.modiphy.com/sections/default-sections#page-html>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21271>
+
 
 ## Image Series
-<http://starter.modiphy.com/sections/default-sections#image-series>
+- Live Example: <http://starter.modiphy.com/sections/default-sections#image-series>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21272>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1887>
 
 ## Banner
-<http://starter.modiphy.com/sections/banner-hero#banner>
+
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21286>
 
 ## Banner Medium
-<http://starter.modiphy.com/sections/banner-hero#banner-medium>
+
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner-medium>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21287>
 
 ## Banner Fullheight
-<http://starter.modiphy.com/sections/banner-hero#banner-fullheight>
+
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#banner-fullheight>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21288>
 
 ## Hero Video
 Coming Soon!
 
 ## Hero Image Series
-<http://starter.modiphy.com/sections/banner-hero#hero-image-series>
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21289>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1889>
 
 ## Hero Image Tag Series
-<http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
+- Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1883#21290>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1890>
 
 ## Hero Custom
 This does not have an example because it changes for each website based on the design.
 
 ## Image Left
-<http://starter.modiphy.com/sections/two-columns#image-left>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21293>
 
 ## Image Right
-<http://starter.modiphy.com/sections/two-columns#image-right>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21297>
 
 ## Image Left Series
-<http://starter.modiphy.com/sections/two-columns#image-left-series>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-left-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21294>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1892>
 
 ## Image Right Series
-<http://starter.modiphy.com/sections/two-columns#image-right-series>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#image-right-series>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21297>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1891>
 
 ## Facebook Feed
-<http://starter.modiphy.com/sections/gallery#facebook-feed>
+- Live Example: <http://starter.modiphy.com/sections/gallery#facebook-feed>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21329>
 
 ## Facebook Album
-<http://starter.modiphy.com/sections/gallery#facebook-album>
+- Live Example: <http://starter.modiphy.com/sections/gallery#facebook-album>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21332>
 
 ## Grid 2 Column
-<http://starter.modiphy.com/sections/grid-columns#grid-2-column>
+- Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-2-column>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21325>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1893>
 
 ## Grid 3 Column
-<http://starter.modiphy.com/sections/grid-columns#grid-3-column>
+- Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-3-column>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21326>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1894>
 
 ## Grid 4 Column
-<http://starter.modiphy.com/sections/grid-columns#grid-4-column>
+- Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1885#21327>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1895>
 
 ## Accordion
-<http://starter.modiphy.com/sections/default-sections#accordion>
+- Live Example: <http://starter.modiphy.com/sections/default-sections#accordion>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#21273>
+- Flux Content Collection <http://flux.modiphy.com/site/manage/196#1888>
 
 ## Photo Gallery
-<http://starter.modiphy.com/sections/gallery#photo-gallery>
+- Live Example: <http://starter.modiphy.com/sections/gallery#photo-gallery>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21328>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1896>
 
 ## Column Left
-<http://starter.modiphy.com/sections/two-columns#column-left>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#column-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21292>
 
 ## Column Right
-<http://starter.modiphy.com/sections/two-columns#column-right>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#column-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21296>
 
 ## Video Left
-<http://starter.modiphy.com/sections/two-columns#video-left>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#video-left>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21295>
 
 ## Video Right
-<http://starter.modiphy.com/sections/two-columns#video-right>
+- Live Example: <http://starter.modiphy.com/sections/two-columns#video-right>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1884#21299>
 
 ## Video Playlist
-<http://starter.modiphy.com/sections/gallery#video-playlist>
+- Live Example: <http://starter.modiphy.com/sections/gallery#video-playlist>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1886#21331>
 
