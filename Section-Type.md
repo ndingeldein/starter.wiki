@@ -9,7 +9,7 @@ All Sections have a class of `section` and some sections have a class of `banner
 
 The `banner` class is used for all the _Banner_ types and the _Hero_ types. Sections with the `section` class have `section-titles` and sections with the `banner` class use `banner-titles`. Sections with `banner class` will have centered content on all breakpoints where other sections' content is only centered on mobile screen sizes (lesss than 768px).
 
-**Note->** _Some non-banner sections do center the title and content. This will be specified in the reference for the sections that differ from the default implmementation._
+> **Note->** _Some non-banner sections do center the title and content. This will be specified in the reference for the sections that differ from the default implmementation._
 
 The top and bottom padding of a `banner` section is based on the font size of the banner title.
 
@@ -217,7 +217,7 @@ _Please view the [Sections](Sections) to see whether the `section` or `banner` c
 ### Section BG Image
 View the [BG Image field](Sections#BG-Image) reference on the [Sections](Sections) page.
 
-**Note->** _On non [Landing Page](Landing-Pages) websites the default section will vary depending on the design._
+> **Note->** _On non [Landing Page](Landing-Pages) websites the default section will vary depending on the design._
 
 # Page HTML
 The `page-html` section has a class of `section` and `is-page-html`. The `page-html` type will load the HTML from the parent [section page](Page-Type#section) [Rich Text Editor](Pages#rich-text-editor).

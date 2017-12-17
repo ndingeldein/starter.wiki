@@ -544,7 +544,7 @@ Displayed on mobile screen sizes (below 768px). Contains the telephone title, te
 
 Notice the 'cta-button` [button](Button) element is linked to the form.
 
-**Note->** _Will also add a [Section Nav](#navitem-html) to the left of the `telephone` `<div>` element on[section pages](Page-Type#sections) if they contain any items that utilize the [navitem](#navitem) section field._
+> **Note->** _Will also add a [Section Nav](#navitem-html) to the left of the `telephone` `<div>` element on[section pages](Page-Type#sections) if they contain any items that utilize the [navitem](#navitem) section field._
 
 #### Header Info CSS
 ``` css
@@ -798,7 +798,7 @@ Notice the extra classes added with the `form-section-` prefix.
 ## Landing Page Content
 Landing Page body content is determined by the [page type](Pages#type) and [page content](Pages#content) fields of the page. In almost all cases the [page type](Pages#type) will either be [default](Page-Type#default) or [section](Page-Type#section).
 
-**Note->** _Landing Pages with [sections](Sections) have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
+> **Note->** _Landing Pages with [sections](Sections) have extra dedicated [default fields](Flux-CMS-Basics#defaults) that need to be added._
 
 *Please view the [section](Page-Type#section) reference for instructions on creating pages with [sections](Sections)*
 
@@ -843,4 +843,4 @@ The landing pages footer consists of a [Copyright](Copyright).  The copyright te
 
 The code will search for the string '- Landing Pages' and remove it. A website with the name `Back to the Future - Landing Pages` will have copyright text of `Back to the Future`. 
 
-**Note->** _The string is case sensitive and has to be an exact match to be removed._
+> **Note->** _The string is case sensitive and has to be an exact match to be removed._
