@@ -38,7 +38,7 @@ The default page layout will vary from site to site based on the design that has
 The section page type allows you to create a [Page](Pages) made of [sections](Sections) of various types and content.
 
 ## Section Page Example:
-<http://starter.modiphy.com/section>
+<http://starter.modiphy.com>
 
 
 ## Follow these steps to create a page of `section` type.

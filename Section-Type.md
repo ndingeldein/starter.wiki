@@ -29,28 +29,28 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 [The `banner` class is used for all the _Banner_ types and the _Hero_ types.
 
 ### Non-Banner Sections Table
-| Type | Has Banner Class | Type Class | Can Display Image | Can Have Video | Has Body
-|:---|:---:|:---:|:---:|:---:|:---:
-| Default | not banner | is-default | yes image | yes video | yes body
-| Page HTML | not banner | is-page-html | no image | no video | no body
-| Image Series | not banner | is-image-series | yes image | no video | yes body
-| Image Left | not banner | is-image-left | yes image | no video | yes body
-| Image Right | not banner | is-image-right | yes image | no video | yes body
-| Image Right Series | not banner | is-image-right-series | no image | yes video | yes body
-| Image Left Series | not banner | is-image-left-series | no image | yes video | yes body
-| Facebook Feed | not banner | is-facebook-feed | yes image | no video | yes body
-| Facebook Album | not banner | is-facebook-album | yes image | no video | yes body
-| Grid 2 Column | not banner | is-grid-2-column | yes image | no video | yes body
-| Grid 3 Column | not banner | is-grid-3-column | yes image | no video | yes body
-| Grid 4 Column | not banner | is-grid-4-column | yes image | no video | yes body
-| Accordion | not banner | is-accordion | yes image | no video | yes body
-| Photo Gallery | not banner | is-photo-gallery image | yes video | no | yes body
-| Video Left | not banner | is-video-left image | no | yes video | yes body
-| Video Right | not banner | is-video-right image | no | yes video | yes body
+| Type | Type Class | Can Display Image | Can Have Video | Has Body
+|:---|:---:|:---:|:---:|:---:
+| Default | is-default | yes image | yes video | yes body
+| Page HTML | is-page-html | no image | no video | no body
+| Image Series | is-image-series | yes image | no video | yes body
+| Image Left | is-image-left | yes image | no video | yes body
+| Image Right | is-image-right | yes image | no video | yes body
+| Image Right Series | is-image-right-series | no image | yes video | yes body
+| Image Left Series | is-image-left-series | no image | yes video | yes body
+| Facebook Feed | is-facebook-feed | yes image | no video | yes body
+| Facebook Album | is-facebook-album | yes image | no video | yes body
+| Grid 2 Column | is-grid-2-column | yes image | no video | yes body
+| Grid 3 Column | is-grid-3-column | yes image | no video | yes body
+| Grid 4 Column | is-grid-4-column | yes image | no video | yes body
+| Accordion | is-accordion | yes image | no video | yes body
+| Photo Gallery | is-photo-gallery image | yes video | no | yes body
+| Video Left | is-video-left image | no | yes video | yes body
+| Video Right | is-video-right image | no | yes video | yes body
 
 ### Banner Sections Table
 | Type | Type Class | Can Display Image | Can Have Video | Has Body
-|:---|:---:|:---:|:---:|:---:|:---:
+|:---|:---:|:---:|:---:|:---:
 | Banner | is-banner | yes image | yes video | yes body
 | Banner Medium | is-banner-medium | yes image | yes video | yes body
 | Banner Fullheight | is-banner-fullheight | yes image | yes video | yes body
@@ -309,7 +309,7 @@ Another difference between `banner` section class types is the padding of the se
 }
 
 .banner-content {
-  padding: 1em 0;
+  padding: 1.25em 0;
 }
 
 .banner-title {
@@ -374,7 +374,7 @@ Banner section with class `banner`, `is-medium`, and `is-banner-medium`.
 }
 
 ```
-This will simply increase the padding to `3em` from `1em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
+This will simply increase the padding to `3em` from `1.25em` set in the normal [banner CSS](#banner-css) and will proportionally increase along with the `banner-content` and `banner-title` font size.
 
 _Please view [BG color section field](Sections#BG-color) for a reference on how to change the background color of sections._
 
