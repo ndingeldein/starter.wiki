@@ -1,13 +1,8 @@
-Listed below are the default section types that are available with sites that are created with the Starter Files. 
+# On This Page
 
-With each section type you will find the following...
-- A brief description
-- Directions for setting up a [Section](Sections) of that [Type](Sections#type)
-- A link to an example on <http://starter.modiphy.com>
-
-> **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
-
-> **Note->** _Custom section types can be added to sites on an individual basis._
+- [Sections and Banners explained](#section-and-banners-explained)
+- [Section Types](#section-types)
+- [Section Type Examples](#section-type-examples)
 
 # Sections and Banners explained
 All Sections have a class of `section` and some sections have a class of `banner` depending on the type. The following table declares which section types have the `banner` class as well as whether the [image](Sections#image), [youtube id](Sections#youtube-id), and [body](Sections#body) fields are utilized.
@@ -60,6 +55,18 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 | Hero Custom | is-hero-custom | maybe image | maybe video | maybe body
 
 # Section Types
+Listed below are the default section types that are available with sites that are created with the Starter Files. 
+
+With each section type you will find the following...
+- A brief description
+- Directions for setting up a [Section](Sections) of that [Type](Sections#type)
+- A link to an example on <http://starter.modiphy.com>
+
+> **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
+
+> **Note->** _Custom section types can be added to sites on an individual basis._
+
+
 - [Default](#default)
 - [Page HTML](#page-html)
 - [Image Series](#image-series)
@@ -81,6 +88,11 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 - [Grid 4 Column](#grid-4-column)
 - [Accordion](#accordion)
 - [Photo Gallery](#photo-gallery)
+- [Column Left](#column-left)
+- [Column Right](#column-right)
+- [Video Left](#video-left)
+- [Video Right](#video-right)
+- [Video Playlist](#video-playlist)
 
 
 # Default
@@ -209,7 +221,7 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` page.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` section.
     - Select `image-series` in the [Type](Sections#type) dropdown field.
     - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
@@ -419,18 +431,133 @@ There is actually some more CSS that is included to so fullheight sections that 
 Coming Soon!
 
 # Hero Image Series
+`hero-image-series` section has a class of `section` and `is-hero-image-series`. The `hero-image-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
+
+If used the [image](Sections#image), [title](Sections#title), and [body](Sections#body) fields will be displayed in that order similarly to the [default](#default) type.
+
+## Follow these steps to create a section of `hero-image-series` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.    
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-series` section.
+    - Select `hero-image-series` in the [Type](Sections#type) dropdown field.
+    - Select the Images collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Upload images to the Images collection you created in step 1. 
 
 
 # Hero Image Tag Series
+`hero-image-tag-series` section has a class of `section` and `is-hero-image-tag-series`. The `hero-image-tag-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
+
+If used the [image](Sections#image), [title](Sections#title), and [body](Sections#body) fields will be displayed in that order similarly to the [default](#default) type.
+
+## Follow these steps to create a section of `hero-image-tag-series` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-tag-series` section.
+    - Select `hero-image-tag-series` in the [Type](Sections#type) dropdown field.
+    - Select the Images collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+
 # Hero Custom
+Custom Banner that varies depending on the design. Usually used on the first home page section.
+
 # Image Left
+`image-left` section has a class of `section` and `is-image-left`. The `image-left` type adds an image to a column to the left using the [image](Sections#image) field.
+
+The column content is centered vertically.
+
+On mobile screens sizes the image is displayed above the rest of the content.
+
 # Image Right
-# Image Right Series
+`image-right` section has a class of `section` and `is-image-right`. The `image-right` type adds an image to a column to the right using the [image](Sections#image) field.
+
+The column content is centered vertically.
+
+On mobile screens sizes the image is displayed above the rest of the content.
+
 # Image Left Series
+`is-image-left-series` section has a class of `section` and `is-image-left-series`. The `is-image-left-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field. The image series is added in a column to the left.
+
+The column content is centered vertically.
+
+On mobile screens sizes the image series is displayed above the rest of the content.
+
+If used the [image](Sections#image), [title](Sections#title), and [body](Sections#body) fields will be displayed in that order similarly to the [default](#default) type.
+
+## Follow these steps to create a section of `image-left-series` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-left-series` section.
+    - Select `image-left-series` in the [Type](Sections#type) dropdown field.
+    - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+
+# Image Right Series
+`is-image-right-series` section has a class of `section` and `is-image-right-series`. The `is-image-right-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field. The image series is added in a column to the right.
+
+The column content is centered vertically.
+
+On mobile screens sizes the image series is displayed above the rest of the content.
+
+If used the [image](Sections#image), [title](Sections#title), and [body](Sections#body) fields will be displayed in that order similarly to the [default](#default) type.
+
+## Follow these steps to create a section of `image-right-series` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
+    - Click Save on the collection.
+2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-right-series` section.
+    - Select `image-right-series` in the [Type](Sections#type) dropdown field.
+    - Select the the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+
 # Facebook Feed
+Facebook Feed
+
 # Facebook Album
 # Grid 2 Column
 # Grid 3 Column
 # Grid 4 Column
 # Accordion
 # Photo Gallery
+# Column Left
+# Column Right
+# Video Left
+# Video Right
+# Video Playlist
+
+# Section Type Examples
+- [Default](#default) - <http://starter.modiphy.com/sections/default#default>
+- [Page HTML](#page-html) - <http://starter.modiphy.com/sections/default#page-html>
+- [Image Series](#image-series) - <http://starter.modiphy.com/sections/default#image-series>
+- [Banner](#banner) - <http://starter.modiphy.com/sections/banner-hero#banner>
+- [Banner Medium](#banner-medium) - <http://starter.modiphy.com/sections/banner-hero#banner-medium>
+- [Banner Fullheight](#banner-fullheight) - <http://starter.modiphy.com/sections/banner-hero#banner-fullheight>
+- [Hero Video](#hero-video) - <http://starter.modiphy.com/sections/banner-hero#hero-video>
+- [Hero Image Series](#hero-image-series) - <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
+- [Hero Image Tag Series](#hero-image-tag-series) - <http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
+- [Hero Custom](#hero-custom) - No example because this depends on the design
+- [Image Left](#image-left) - <http://starter.modiphy.com/sections/two-columns#image-left>
+- [Image Right](#image-left) - <http://starter.modiphy.com/sections/two-columns#image-right>
+- [Image Left Series](#image-left-series) - <http://starter.modiphy.com/sections/two-columns#image-left-series>
+- [Image Right Series](#image-right-series) - <http://starter.modiphy.com/sections/two-columns#image-right-series>
+- [Facebook Feed](#facebook-feed) - <http://starter.modiphy.com/sections/gallery#facebook-feed>
+- [Facebook Album](#facebook-album) - <http://starter.modiphy.com/sections/gallery#facebook-album>
+- [Grid 2 Column](#grid-2-column) - <http://starter.modiphy.com/sections/grid-columns#grid-2-column>
+- [Grid 3 Column](#grid-3-column) - <http://starter.modiphy.com/sections/grid-columns#grid-3-column>
+- [Grid 4 Column](#grid-4-column) - <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
+- [Accordion](#accordion) - <http://starter.modiphy.com/sections/default#accordion>
+- [Photo Gallery](#photo-gallery) - <http://starter.modiphy.com/sections/gallery#photo-gallery>
+- [Column Left](#column-left) - <http://starter.modiphy.com/sections/two-columns#column-left>
+- [Column Right](#column-right) - <http://starter.modiphy.com/sections/two-columns#column-right>
+- [Video Left](#video-left) - <http://starter.modiphy.com/sections/two-columns#video-left>
+- [Video Right](#video-right) - <http://starter.modiphy.com/sections/two-columns#video-right>
+- [Video Playlist](#video-playlist) - <http://starter.modiphy.com/sections/gallery#video-playlist>
