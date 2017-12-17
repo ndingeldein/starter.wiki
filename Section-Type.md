@@ -63,7 +63,7 @@ With each section type you will find the following...
 - An example with the following links.
   + Link to live example on <http://starter.modiphy.com>
   + Link to the corresponding section in the [flux starter files website](http://flux.modiphy.com/admin/sites?view=196)
-  + If the uses the [content](Sections#content) field, a link to that section's content collection.
+  + If the section type uses the [content](Sections#content) field, a link to that section's content collection.
 
 > **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
 
@@ -220,7 +220,7 @@ View the [BG Image field](Sections#BG-Image) reference on the [Sections](Section
 **Note->** _On non [Landing Page](Landing-Pages) websites the default section will vary depending on the design._
 
 # Page HTML
-The `page-html` section has a class of `section` and `.is-page-html`. The `page-html` type will load the HTML from the parent [section page](Page-Type#section) [Rich Text Editor](Pages#rich-text-editor).
+The `page-html` section has a class of `section` and `is-page-html`. The `page-html` type will load the HTML from the parent [section page](Page-Type#section) [Rich Text Editor](Pages#rich-text-editor).
 
 This section type does does utilize any of the other [Section Fields](Sections#section-fields).
 
@@ -628,6 +628,8 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1891>
 
 # Facebook Feed
+The `facebook-feed` section has a class of `section` and `is-facebook-feed`.
+
 Uses the [Facebook Id](Sections#facebook-id) field to display the timeline of a Facebook page in a multiline grid. If left blank the [Facebook Feed Id](Website-Settings#facebook-feed-id) field in the [Settings](Website-Settings) collection will be used. If a Facebook post does not have an image the [default](Banner-Images#implementation) image in the [Banner Images](Banner-Images) collection will be used.
 
 Default number of posts shown is 6.
@@ -645,6 +647,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1886#21329>
 
 # Facebook Album
+The `facebook-album` section has a class of `section` and `is-facebook-album`.
+
 Uses the [Facebook Id](Sections#facebook-id) field to display a Facebook album in a multiline grid. If left blank then a default section will be used instead. Images are clickable to view the full image in a modal overlay.
 
 Default photo limit is 12.
@@ -662,6 +666,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1886#21332>
 
 # Grid 2 Column
+The `grid-2-column` section has a class of `section` and `is-grid-2-column`.
+
 Multiline two column grid. Columns are added at 1024px width.
 
 [Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
@@ -686,6 +692,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1893>
 
 # Grid 3 Column
+The `grid-3-column` section has a class of `section` and `is-grid-3-column`.
+
 Multiline 3 column grid. Columns are added at 1024px width.
 
 [Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
@@ -711,6 +719,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1894>
 
 # Grid 4 Column
+The `grid-4-column` section has a class of `section` and `is-grid-4-column`.
+
 Multiline 4 column grid. Two Column grid at 768px. Four column grid at 1024px.
 
 [Content](Sections#content) field is used to select a **Generic Items** collection with the **Default Collection** default which adds optional **image**, **description**, and **link** fields. Items use the `item`, `item-title`, `item-figure`, `item-image`, `item-description`, `item-button` classes.
@@ -736,6 +746,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1895>
 
 # Accordion
+The `accordion` section has a class of `section` and `is-accordion`.
+
 [Content](Sections#content) field is used to select an **HTML Pages** collection to display an accordion with collapsable content. The **HTML Pages** collection can optionally have an **image** field which is loaded above the HTML content for each item.
 
 Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
@@ -762,6 +774,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection <http://flux.modiphy.com/site/manage/196#1888>
 
 # Photo Gallery
+The `photo-gallery` section has a class of `section` and `is-photo-gallery`.
+
 Photo Gallery is displayed in multiline grid. Images are clickable to view full sized image in a modal overlay.
 
 [Content](Sections#content) field is used to select an Images collection.  Optionally a caption field can be added to the Images Collection. Captions appear on rollover by default.
@@ -787,6 +801,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1896>
 
 # Column Left
+The `column-left` section has a class of `section` and `is-column-left`.
+
 Displays [Extra Body](Sections#extra-body) field content in a column on the left and other section content to a column on the right. On mobile screen sizes the [Extra Body](Sections#extra-body) field content is shown above the other section content.
 
 Content is aligned to the top unlike other [column sections](#column-sections) which the content is centered vertically by default.
@@ -804,6 +820,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1884#21292>
 
 # Column Right
+The `column-right` section has a class of `section` and `is-column-right`.
+
 Displays [Extra Body](Sections#extra-body) field content in a column on the right and other section content to a column on the left. On mobile screen sizes the [Extra Body](Sections#extra-body) field content is shown above the other section content.
 
 Content is aligned to the top unlike other [column sections](#column-sections) which the content is centered vertically by default.
@@ -821,6 +839,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1884#21296>
 
 # Video Left
+The `video-left` section has a class of `section` and `is-video-left`.
+
 Uses the [Youtube Id](Sections#youtube-id) field to display a Youtube Video Embed in a column on the left and other section content to a column on the right. On mobile screen sizes the Youtube Video Embed is shown above the other section content.
 
 The column content is centered vertically.
@@ -838,6 +858,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1884#21295>
 
 # Video Right
+The `video-right` section has a class of `section` and `is-video-right`.
+
 Uses the [Youtube Id](Sections#youtube-id) field to display a Youtube Video Embed in a column on the right and other section content to a column on the left. On mobile screen sizes the Youtube Video Embed is shown above the other section content.
 
 The column content is centered vertically.
@@ -855,6 +877,8 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1884#21299>
 
 # Video Playlist
+The `video-playlist` section has a class of `section` and `is-video-playlist`.
+
 [Youtube Id](Sections#youtube-id) field is used to display a multiline grid of youtube video embeds. [Youtube Id](Sections#youtube-id) should be set to a Youtube playlist id.
 
 Maximum 12 videos will be shown by default.
