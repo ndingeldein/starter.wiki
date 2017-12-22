@@ -10,8 +10,8 @@ Listed below are the images that are automatically loaded in based on their name
     + [logo-2x](#logo-2x)*
     + [mobile-logo](#mobile-logo)
     + [mobile-logo-2x](#mobile-logo-2x)*
-    + [favicon.png](#favicon-png)
-    + [apple-touch-icon.png](#apple-touch-icon-png)
+    + [favicon.png](#faviconpng)
+    + [apple-touch-icon.png](#apple-touch-iconpng)
     + [og](#og)
     + [map-marker](#map-marker)
     + [up](#up)*
@@ -26,7 +26,7 @@ Listed below are the images that are automatically loaded in based on their name
 ## logo
 Logo that appears in header
 
-## logo-2x.png
+## logo-2x
 - Used instead of [logo](#logo) on retina displays. S
 - 2x - Should be saved twice the size of the [logo](#logo).
 
