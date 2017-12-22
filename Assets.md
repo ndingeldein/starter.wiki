@@ -2,20 +2,40 @@
 
 There is an example of the default implementation for this [basic collection](Basic-Collections) at <http://starter.modiphy.com/default>. You can view the flux collection the example is using [here](http://flux.modiphy.com/site/manage/196#1735).
 
-Listed below are the images that are automatically loaded in based on their name along with their function and any instructions. Extensions are provided when needed otherwise the image MIME type does not matter. Images with the *2x* distinction need to be saved twice the desired display size for retina display devices such as mobile phones. 
+Listed below are the images that are automatically loaded in based on their name along with their function and any instructions. Extensions are provided when needed otherwise the image MIME type does not matter.
 
 # On this page
-- [Assets listed by filename](#assets-listed-by-filename)
-- [Renaming Items](#renaming-items)
+- [Assets](#assets)
+    + [logo](#logo)
+    + [logo-2x](#logo-2x)*
+    + [mobile-logo](#mobile-logo)
+    + [mobile-logo-2x](#mobile-logo-2x)*
+    + [favicon.png](#favicon.png)
+    + [apple-touch-icon.png](#apple-touch-icon.png)
+    + [og](#og)
+    + [map-marker](#map-marker)
+    + [up](#up)*
+    + [watermark](#watermark)
+    + [scroll-arrow](#scroll-arrow)
+    + [Renaming Items](#renaming-items)
 
-# Assets listed by filename
+* _Specifies the asset should be saved twice the desired display size for retina display devices._
 
-## logo.png
+# Assets
+
+## logo
 Logo that appears in header
 
+## logo-2x.png
+- Used instead of [logo](#logo) on retina displays. S
+- 2x - Should be saved twice the size of the [logo](#logo).
+
 ## mobile-logo
-- Logo that appears in header on small screen sizes and optionally when scrolling on desktop
-- 2x
+- Logo that appears in header on small screen sizes and when scrolling on desktop
+
+## mobile-logo-2x
+- Used instead of [mobile-logo](#mobile-logo) on retina displays.
+- 2x - Should be saved twice the size of the [mobile-logo](#mobile-logo).
 
 ## favicon.png
 - Icon that appears in the browser tab
