@@ -71,8 +71,8 @@ Select from the desired layout from the Page Nav Type dropdown.
 - grid-4-column
 
 #### Page Nav Type Example
-**Website Example**: http://starter.modiphy.com/galleries
-**Flux Website Settings Example**: http://flux.modiphy.com/site/item/196/1730#20482
+- **Website Example**: http://starter.modiphy.com/galleries
+- **Flux Website Settings Example**: http://flux.modiphy.com/site/item/196/1730#20482
 
 ### list
 Simply lists the items one on top of the other. [Banner Body](Pages#banner-body) field value will be displayed below the page name. If the [Banner Body](Pages#banner-body) field is empty then the [Meta Description](Pages#meta-description) field will be displayed.
