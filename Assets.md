@@ -10,8 +10,8 @@ Listed below are the images that are automatically loaded in based on their name
     + [logo-2x](#logo-2x)*
     + [mobile-logo](#mobile-logo)
     + [mobile-logo-2x](#mobile-logo-2x)*
-    + [favicon.png](#favicon.png)
-    + [apple-touch-icon.png](#apple-touch-icon.png)
+    + [favicon.png](#favicon)
+    + [apple-touch-icon.png](#apple-touch-icon)
     + [og](#og)
     + [map-marker](#map-marker)
     + [up](#up)*
