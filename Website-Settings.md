@@ -73,7 +73,7 @@ Select from the desired layout from the Page Nav Type dropdown.
 ![Page Nav Type Dropdown](http://flux.modiphy.com/api/196?img=page-nav-type)
 
 ### list
-Simply lists the items one on top of the other.
+Simply lists the items one on top of the other. [Banner Body](Pages#banner-body) field value will be displayed below the page name. If the [Banner Body](Pages#banner-body) field is empty then the [Meta Description](Pages#meta-description) field will be displayed.
 
 ![Page Nav Type Dropdown](http://flux.modiphy.com/api/196?img=page-nav-list)
 

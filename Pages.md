@@ -22,7 +22,9 @@ There is an example of the default implementation of the Pages [basic collection
     - [Content](#content)
     - [Active](#active)
     - [Icon](#icon)
+    - [Banner Body](#banner-body)
     - [Banner Size](#banner-size)
+    - [Banner BG Color]($banner-bg-color)
     - [Hide Banner](#hide-banner)
     - [Hide Call to Action](#hide-Call-To-Action)
     - [Hide Footer](#hide-footer)
@@ -142,7 +144,7 @@ Sets the [target](https://www.w3schools.com/tags/att_a_target.asp) for navigatio
 ## Meta Description
 - Sets the Meta Description that is read in by search engines.
 - If blank a Meta Description will not be read in.
-- This text will also be used in other places on the website including but not limited to the [Page Nav](Page-Nav).
+- This text will also be used in the [Page Nav](Page-Nav) if the [Banner Body](#banner-body) field is blank.
 
 > **Note->** _The home page should always have a meta description._
 
@@ -167,6 +169,9 @@ Toggle button field that specifies whether the page is [active](#activating-page
 ## Icon
 Optional image that appears for this item in the [Page Nav](Page-Nav).
 
+## Banner Body
+HTML field that is displayed in the [banner](Banner) below the page title in the `banner-body` element using the `content` helper class.
+
 ## Banner Size
 Specifies the Banner Size of the [Banner](Banner) that appears on the top of this page.
 
@@ -182,7 +187,47 @@ _There are 4 sizes to chose from..._
 #### `is-default` changed to `is-default-size`
 `is-default` was changed to `is-default-size` because banners now have the `section` class and this would conflict with the [default section type](Section-Type#default) which has the `is-default` class applied based on its [type](Section-Type). On [landing pages](Landing-Pages) created before this change, if `is-default` is selected in the dropdown then it will be converted to `is-default-size`.
 
+## Banner BG Color
+Dropdown field that changes the background color of the [banner](Banner).
 
+You have the following choices:
+
+- `is-primary`
+- `is-secondary`
+- `is-tertiary`
+- `is-transparent`
+
+Your selection will apply the corresponding class to the [banner](Banner). Will default to `is-primary`. By default any option other than `is-transparent` will **change the font color to white**.
+
+*The banner is a [section](Sections) and the styles are applied similarly to the [BG Color](Sections#bg-color) section field. The main difference is that the Banner BG Color field defaults to `is-primary` instead of `is-transparent`.*
+
+> **Note->** _If you set [Banner BG Color](#banner-bg-color) to `is-primary`, `is-secondary`, or `is-tertiary` and want the color of the the [banner title](Banner#banner-title) or [Banner Body](Banner#banner-title) to not inherit the color the banner section (Default is white) then you need to explicitly add a style._
+
+``` css
+
+/*
+Default styles
+ */
+
+.section.is-primary, .section.is-secondary, .section.is-tertiary {
+  color: #fff;
+}
+
+.is-primary .banner-title,
+.is-secondary .banner-title,
+.is-tertiary .banner-title {
+  color: inherit;
+}
+
+/*
+Set banner title to red instead of white when Banner BG Color is set to 'is-tertiary'
+ */
+.is-tertiary .banner-title {
+    color: red;
+}
+```
+
+If not explicitly set then the `banner-title` class will inherit the `color:` value from the `section.is-tertiary` style.
 
 ## Hide Banner
 If Checked will hide the [Banner](Banner) that appears on the top of this page.
