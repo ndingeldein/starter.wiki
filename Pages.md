@@ -173,8 +173,8 @@ Optional image that appears for this item in the [Page Nav](Page-Nav).
 HTML field that is displayed in the [banner](Banner) below the page title in the `banner-body` element using the `content` helper class.
 
 ### Banner Body Example
-**Website Example:** http://starter.modiphy.com/galleries/photo-gallery
-**Flux HTML Page Example:** http://flux.modiphy.com/site/item/196/1732#20494
+- **Website Example:** http://starter.modiphy.com/galleries/photo-gallery
+- **Flux HTML Page Example:** http://flux.modiphy.com/site/item/196/1732#20494
 
 ## Banner Size
 Specifies the Banner Size of the [Banner](Banner) that appears on the top of this page.
