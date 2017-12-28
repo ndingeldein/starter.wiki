@@ -1,6 +1,6 @@
 Landing Pages websites are created with the [Landing Pages Template](http://flux.modiphy.com/admin/sites?view=229) in the flux. The landing pages have all the [default](Flux-CMS-Basics#defaults) [page fields](Pages#page-fields) and their own extra [landing page specific fields](#landing-page-fields).
 
-[Section Pages](Page-Type#section) created on Landing Page websites also have [landng page specifc fields](#landing-page-section-fields) in addition to the normal website [section fields](Sections#section-fields).
+[Section Pages](Page-Type#section) created on Landing Page websites also have [landing page specific fields](#landing-page-section-fields) in addition to the normal website [section fields](Sections#section-fields).
 
 Landing Pages websites use the same [assets](Assets) except there is only one logo named `logo` used for all screen sizes.
 
