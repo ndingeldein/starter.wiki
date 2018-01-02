@@ -65,7 +65,7 @@ With each section type you will find the following...
   + Link to the corresponding section in the [flux starter files website](http://flux.modiphy.com/admin/sites?view=196)
   + If the section type uses the [content](Sections#content) field, a link to that section's content collection.
 
-> **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content._
+> **Note->** _Many of the section types besides **default** require the [Content](Sections#content) field to specify which collection contains the extra section content. These content collections need to be nested underneath the corresponding page's sections collection in the [Change Website](Change-Website) view._
 
 > **Note->** _Custom section types can be added to sites on an individual basis._
 
@@ -244,7 +244,8 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` section.
     - Select `image-series` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
@@ -508,11 +509,12 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
 1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.    
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-series` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-series` section.
     - Select `hero-image-series` in the [Type](Sections#type) dropdown field.
     - Select the Images collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Upload images to the Images collection you created in step 1. 
+4. Upload images to the Images collection you created in step 1. 
 
 ## Hero Image Series Example
 - Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-series>
@@ -529,11 +531,12 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-tag-series` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `hero-image-tag-series` section.
     - Select `hero-image-tag-series` in the [Type](Sections#type) dropdown field.
     - Select the Images collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+4. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
 
 ## Hero Image Tag Series Example
 - Live Example: <http://starter.modiphy.com/sections/banner-hero#hero-image-tag-series>
@@ -591,11 +594,12 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-left-series` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-left-series` section.
     - Select `image-left-series` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+4. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
 
 ## Image Left Series Example
 - Live Example: <http://starter.modiphy.com/sections/two-columns#image-left-series>
@@ -616,11 +620,12 @@ If used the [image](Sections#image), [title](Sections#title), and [body](Section
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-right-series` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-right-series` section.
     - Select `image-right-series` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
+4. Upload images to the Images collection you created in step 1 and add content to the title, description, and link fields for each item where applicable.
 
 ## Image Right Series Example
 - Live Example: <http://starter.modiphy.com/sections/two-columns#image-right-series>
@@ -681,11 +686,12 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
     - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-2-column` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-2-column` section.
     - Select `grid-2-column` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+4. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
 
 ## Grid 2 Column Example
 - Flux Section: <http://flux.modiphy.com/site/item/196/1885#21325>
@@ -707,11 +713,12 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
     - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-3-column` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-3-column` section.
     - Select `grid-3-column` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+4. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
 
 ## Grid 3 Column Example
 - Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-3-column>
@@ -734,11 +741,12 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
     - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
     - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Default Collection [default](Flux-CMS-Basics#default) fields including an **image**, **description**, and **link**.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-4-column` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `grid-4-column` section.
     - Select `grid-4-column` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
+4. Add items to the Generic Items collection you created in step 1 and add content to the **image**, **description**, and **link** fields for each item where applicable.
 
 ## Grid 4 Column Example
 - Live Example: <http://starter.modiphy.com/sections/grid-columns#grid-4-column>
@@ -762,11 +770,12 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
       + Select `Images` from the dropdown.
       + Click Save.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `accordion` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `accordion` section.
     - Select `accordion` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Add pages to the HTML Pages collection you created in step 1 and add content to the [Rich Text Editor](Pages#rich-text-editor) and **Image** field where applicable.
+4. Add pages to the HTML Pages collection you created in step 1 and add content to the [Rich Text Editor](Pages#rich-text-editor) and **Image** field where applicable.
 
 ## Accordion Example
 - Live Example: <http://starter.modiphy.com/sections/default-sections#accordion>
@@ -789,11 +798,12 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
       + Add a field with a name of `Caption`.
       + Select `String (Single Line)` from the `Type` dropdown.
     - Click Save on the collection.
-2. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `photo-gallery` section.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `photo-gallery` section.
     - Select `photo-gallery` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
-3. Upload images to the Images collection you created in step 1 and add content to the `caption` field where applicable.
+4. Upload images to the Images collection you created in step 1 and add content to the `caption` field where applicable.
 
 ## Photo Gallery Example
 - Live Example: <http://starter.modiphy.com/sections/gallery#photo-gallery>
