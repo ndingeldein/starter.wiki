@@ -29,6 +29,7 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 | Default | is-default | yes image | yes video | yes body
 | Page HTML | is-page-html | no image | no video | no body
 | Image Series | is-image-series | yes image | no video | yes body
+| Image Series | is-image-tag-series | yes image | no video | yes body
 | Image Left | is-image-left | yes image | yes video | yes body
 | Image Right | is-image-right | yes image | yes video | yes body
 | Image Right Series | is-image-right-series | no image | yes video | yes body
@@ -40,8 +41,10 @@ There are two tables. One for [non-banner sections](#non-banner-sections-table) 
 | Grid 4 Column | is-grid-4-column | yes image | no video | yes body
 | Accordion | is-accordion | yes image | no video | yes body
 | Photo Gallery | is-photo-gallery image | yes video | no video | yes body
-| Video Left | is-video-left image | no | yes video | yes body
-| Video Right | is-video-right image | no | yes video | yes body
+| Video Left | is-video-left | yes image | yes video | yes body
+| Video Right | is-video-right | yes image | yes video | yes body
+| Video Playlist | is-video-playlist | yes image | yes video | yes body
+| Reviews | is-reviews | yes image | yes video | yes body
 
 ### Banner Sections Table
 | Type | Type Class | Can Display Image | Can Have Video | Has Body
@@ -73,6 +76,7 @@ With each section type you will find the following...
 - [Default](#default)
 - [Page HTML](#page-html)
 - [Image Series](#image-series)
+- [Image Tag Series](#image-tag-series)
 - [Banner](#banner)
 - [Banner Medium](#banner-medium)
 - [Banner Fullheight](#banner-fullheight)
@@ -96,6 +100,7 @@ With each section type you will find the following...
 - [Video Left](#video-left)
 - [Video Right](#video-right)
 - [Video Playlist](#video-playlist)
+- [Reviews](#reviews)
 
 
 # Default
@@ -237,23 +242,52 @@ This section type does does utilize any of the other [Section Fields](Sections#s
 # Image Series
 `image-series` section has a class of `section` and `is-image-series`. The `image-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
 
-If used the [image](Sections#image), [title](Sections#title), and [body](Sections#body) fields will be displayed in that order similarly to the [default](#default) type.
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+Will display the corresponding item content below the image carousel.
 
 ## Follow these steps to create a section of `image-series` type.
 1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
     - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
-    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images. Displayed below the image carousel.
     - Click Save on the collection.
 2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
 3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-series` section.
     - Select `image-series` in the [Type](Sections#type) dropdown field.
     - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
     - Click Save.
+4. Add content to the Images collection from step 1.
 
 ## Image Series Example
 - Live Example: <http://starter.modiphy.com/sections/default-sections#image-series>>
 - Flux Section: <http://flux.modiphy.com/site/item/196/1882#21272>
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1887>
+
+# Image Tag Series
+`image-tag-series` section has a class of `section` and `is-image-tag-series`. The `image-tag-series` type adds an Image Series using an *Images* collection referenced with the [content](Sections#content) field.
+
+This is identical to the [Image Series](#image-series) section type except the content for each item is displayed on top of each image instead of below the image carousel.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), and [bg color](Sections#bg-color) fields.
+
+Will display the corresponding item content within the image carousel.
+
+## Follow these steps to create a section of `image-tag-series` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Images` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - You have the option to click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Image Tag Series [default](Flux-CMS-Basics#default) fields which rotate content with the images. Displayed within the image carousel.
+    - Click Save on the collection.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make an `image-tag-series` section.
+    - Select `image-tag-series` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+4. Add content to the Images collection from step 1.
+
+## Image Tag Series Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#image-tag-series>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#22810>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#2078>
 
 # Banner
 The `banner` type has a class of `section`, `banner` and `is-banner`. Adds a banner section with the centered content on all screen sizes.
@@ -905,6 +939,30 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Live Example: <http://starter.modiphy.com/sections/gallery#video-playlist>
 - Flux Section: <http://flux.modiphy.com/site/item/196/1886#21331>
 
+# Reviews
+The `reviews` section has a class of `section` and `is-reviews`.
+
+[Content](Sections#content) field is used to select a **Generic Items** collection to display a carousel of reviews. The **Generic Items** uses the Reviews/Testimonials collection default to optionally have an image, organization, review rating, and review body.
+
+Optionally uses the [title](Sections#title), [body](Sections#body), [link text](Sections#body), [link url](Sections#body), [link target](Sections#body), [image](Sections#body), [bg image](Sections#body), [bg color](Sections#bg-color), and [Youtube Id](Sections#youtube-id) fields.
+
+## Follow these steps to create a section of `reviews` type.
+1. Create a new collection from the [main website view](Flux-CMS-Basics#creating-collections) that will contain the images.
+    - Select `Generic Items` from the [type](Flux-CMS-Basics#type) dropdown field.
+    - Click on the ![Down Arrow](http://flux.modiphy.com/resources/layout/default/images/icons/arrow-down.png) to load in the Reviews/Testimonials [default](Flux-CMS-Basics#default) fields.
+    - Click Save on the collection.
+2. Nest the new collection from step 1 underneath the corresponding page's section collection in the [Change Website](Change-Website) view.
+3. Create a new section or select an existing section in the [CMS](Flux-CMS-Basics#cms) that you want to make a `reviews` section.
+    - Select `reviews` in the [Type](Sections#type) dropdown field.
+    - Select the collection that you created in step 1 in the [Content](Sections#content) dropdown field.
+    - Click Save.
+4. Add items to the Generic Items collection you created in step 1 and add content to the image, organization, review rating, and review body fields where applicable.
+
+## Reviews Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#reviews>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#22805>
+- Flux Content Collection <http://flux.modiphy.com/site/manage/196#2077>
+
 # Section Type Examples
 ## Default
 
@@ -920,6 +978,11 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Live Example: <http://starter.modiphy.com/sections/default-sections#image-series>>
 - Flux Section: <http://flux.modiphy.com/site/item/196/1882#21272>
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1887>
+
+## Image Tag Series Example
+- Live Example: <http://starter.modiphy.com/sections/default-sections#image-tag-series>>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#22810>
+- Flux Content Collection: <http://flux.modiphy.com/site/manage/196#2078>
 
 ## Banner
 
