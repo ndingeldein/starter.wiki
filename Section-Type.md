@@ -964,6 +964,36 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Content Collection <http://flux.modiphy.com/site/manage/196#2077>
 
 # Section Type Examples
+
+- [Default](#default-1)
+- [Page HTML](#page-html-1)
+- [Image Series](#image-series-1)
+- [Image Tag Series](#image-tag-series-1)
+- [Banner](#banner-1)
+- [Banner Medium](#banner-medium-1)
+- [Banner Fullheight](#banner-fullheight-1)
+- [Hero Video](#hero-video-1)
+- [Hero Image Series](#hero-image-series-1)
+- [Hero Image Tag Series](#hero-image-tag-series-1)
+- [Hero Custom](#hero-custom-1)
+- [Image Left](#image-left-1)
+- [Image Right](#image-left-1)
+- [Image Right Series](#image-right-series-1)
+- [Image Left Series](#image-left-series-1)
+- [Facebook Feed](#facebook-feed-1)
+- [Facebook Album](#facebook-album-1)
+- [Grid 2 Column](#grid-2-column-1)
+- [Grid 3 Column](#grid-3-column-1)
+- [Grid 4 Column](#grid-4-column-1)
+- [Accordion](#accordion-1)
+- [Photo Gallery](#photo-gallery-1)
+- [Column Left](#column-left-1)
+- [Column Right](#column-right-1)
+- [Video Left](#video-left-1)
+- [Video Right](#video-right-1)
+- [Video Playlist](#video-playlist-1)
+- [Reviews](#reviews-1)
+
 ## Default
 
 - Live Example: <http://starter.modiphy.com/sections/default-sections#default>
