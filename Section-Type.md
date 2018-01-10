@@ -1009,7 +1009,7 @@ Optionally uses the [title](Sections#title), [body](Sections#body), [link text](
 - Flux Section: <http://flux.modiphy.com/site/item/196/1882#21272>
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#1887>
 
-## Image Tag Series Example
+## Image Tag Series
 - Live Example: <http://starter.modiphy.com/sections/default-sections#image-tag-series>>
 - Flux Section: <http://flux.modiphy.com/site/item/196/1882#22810>
 - Flux Content Collection: <http://flux.modiphy.com/site/manage/196#2078>
@@ -1116,3 +1116,7 @@ This does not have an example because it changes for each website based on the d
 - Live Example: <http://starter.modiphy.com/sections/gallery#video-playlist>
 - Flux Section: <http://flux.modiphy.com/site/item/196/1886#21331>
 
+## Reviews
+- Live Example: <http://starter.modiphy.com/sections/default-sections#reviews>
+- Flux Section: <http://flux.modiphy.com/site/item/196/1882#22805>
+- Flux Content Collection <http://flux.modiphy.com/site/manage/196#2077>
